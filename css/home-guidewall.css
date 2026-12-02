@@ -405,7 +405,9 @@
 
 /* ECHOES pairs with REIGN as a regular tile. */
 .dd-home .g-echoes h2 { font-family: Georgia, serif; letter-spacing: .1em; }
-.dd-home .g-echoes { --orange: #c9ae6a; }
+.dd-home .g-echoes { --orange: #2c4437; }
+/* Leaf green is too dark for a focus ring on the dark page; parchment keeps focus visible. */
+.dd-home .g-echoes :focus-visible, .dd-home .g-echoes .tile h2 a:focus-visible::after { outline-color: #eee9d9; }
 /* Card buttons keep the shared orange so Install, Overview and Mod Download match the other tiles */
 .dd-home .g-echoes .links { --orange: #f27c11; }
 @media (hover: hover) and (pointer: fine) {
