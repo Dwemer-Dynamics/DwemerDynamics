@@ -27,7 +27,7 @@ import build_mod_catalog
 
 ROOT = Path(__file__).resolve().parent
 ENTRIES = [
-    "chim", "css", "custom-mods", "data", "dialectic", "dwemerdistro", "font", "img", "js",
+    "chim", "css", "custom-mods", "data", "dialectic", "dwemerdistro", "echoes", "font", "img", "js",
     "lorkhan", "other-projects", "reign", "stobe",
     "index.html", "styles.css", "CNAME", ".nojekyll", "THIRD_PARTY_NOTICES.md",
 ]

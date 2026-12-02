@@ -12,6 +12,10 @@ The build generates `data/reign-search.json` from the HTML topic sections and th
 
 Reign's homepage banner and transparent icon come from the DwemerDistro launcher catalog: `Assets/ReignLogo.png` and `Assets/GameCenter/reign-icon.png`. The web copies are `img/reign/banner.webp` and `img/reign/icon.png`, resized without cropping. Use the regular product-guide presentation; keep version-specific feature limitations in their topics and Guide notes rather than repeating development-edition labels across the site.
 
+## ECHOES guide
+
+`echoes/` is the player guide for Mirthwood: Echoes, from the [mirthwood-echoes](https://github.com/Dwemer-Dynamics/mirthwood-echoes) repository: an overview and an install page on the shared `guide-outline` layout with the `echoes-theme` accent. The repository README is the full feature reference; keep these pages short and link to it. Installation goes through the DwemerDistro launcher's ECHOES panel, so keep its button names (**Install ECHOES**, **Open ECHOES**, **Update ECHOES to latest Main**) in step with the launcher. The homepage banner and icon come from the launcher's `Assets/GameCenter/echoes-hero.jpg` and `echoes-icon.png`, copied to `img/echoes/banner.webp` and `img/echoes/icon.png` without cropping.
+
 ## KAGRENAC AI Mod Maker Guide
 
 `custom-mods/` is the author guide for KAGRENAC AI Mod Maker, a toolkit for authoring AI NPC mods from the public [Kagrenac](https://github.com/Dwemer-Dynamics/Kagrenac) repository: the KagrenacServer component at the repository root and the KagrenacClient console client in `client/`. The folder name stays `custom-mods/` so existing links keep working. Its pages share `css/custom-mods.css` and the `customMods` sidebar in `js/javascript.js`, selected by the `custom-mods-theme` body class. The repository holds the canonical reference docs, including `docs/getting-started.md` and the staged porting kit (`docs/agent-playbook.md`, `docs/engine-packs/ENGINE_PACK.md`, `docs/feature-recipes/PORT_RECIPES.md`); keep these pages task-focused and link to them.
