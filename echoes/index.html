@@ -6,7 +6,7 @@
     <title>ECHOES | Mirthwood | Dwemer Dynamics</title>
     <meta name="description" content="Remembered conversations, character journals and voiced replies with the residents of Mirthwood.">
     <link rel="icon" type="image/png" href="../img/echoes/icon.png">
-    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
 </head>
 <body class="guide-outline echoes-theme">
     <script src="../js/guide-outline.js"></script>
@@ -25,20 +25,33 @@
                 <a class="lo-install" href="./installation.html">Install</a>
                 <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
             </div>
-            <ul>
-                <li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li>
-                <li>
-                    <div class="lo-current"><a class="lo-item" href="./index.html" aria-current="page"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Overview sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
-                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-                        <li><a href="#what-echoes-does">What ECHOES does</a></li>
-                        <li><a href="#in-mirthwood">In Mirthwood</a></li>
-                        <li><a href="#character-journal">Character journal</a></li>
-                        <li><a href="#voices">Voices</a></li>
-                        <li><a href="#providers">Text providers</a></li>
-                    </ol>
-                </li>
-                <li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and setup</a></li>
-            </ul>
+            <p class="echoes-game">Mirthwood</p>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-start">Start here</p>
+<ul aria-labelledby="lo-g-start">
+<li><div class="lo-current"><a class="lo-item" href="./index.html" aria-current="page"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Overview sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#what-echoes-does">What ECHOES does</a></li>
+<li><a href="#how-it-fits-together">How it fits together</a></li>
+<li><a href="#where-to-start">Where to start</a></li>
+</ol></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and updates</a></li>
+<li><a class="lo-item" href="./first-session.html"><span class="lo-ico" aria-hidden="true">🚩</span>First session</a></li>
+</ul>
+<p class="lo-group" id="lo-g-play">Playing</p>
+<ul aria-labelledby="lo-g-play">
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
+<li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
+<li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
+</ul>
+<p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
+<ul aria-labelledby="lo-g-page">
+<li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
+<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a></li>
+<li><a class="lo-item" href="./voices.html"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a></li>
+<li><a class="lo-item" href="./settings.html"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a></li>
+</ul>
             <ul class="lo-ext" aria-label="Links">
                 <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
                 <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
@@ -52,51 +65,32 @@
                     <h1>ECHOES</h1>
                     <p class="lo-standfirst">Remembered conversations, character journals and voiced replies with the residents of Mirthwood.</p>
                 </header>
-                <figure class="guide-figure"><img src="../img/echoes/banner.webp" alt="Mirthwood: Echoes title art: two villagers look out over a valley village at dusk." width="1216" height="684" decoding="async"></figure>
-
-                <section class="lo-section" id="what-echoes-does" tabindex="-1">
-                    <h2>What ECHOES does</h2>
-                    <p>ECHOES (Mirthwood: Echoes) lets you talk to Mirthwood's residents in your own words. They answer in character, remember what you said and did, and keep a journal you can read in your browser.</p>
-                    <p>It has two parts. A game module, which ECHOES installs into Mirthwood for you, and a server that runs in DwemerDistro. The server serves the ECHOES webpage at <code>http://127.0.0.1:17841/</code>. It starts with DwemerDistro and stops when DwemerDistro shuts down.</p>
-                    <p>You need Mirthwood on Steam for Windows, DwemerDistro and an account with a text provider. See <a href="./installation.html">Install and setup</a>.</p>
-                </section>
-
-                <section class="lo-section" id="in-mirthwood" tabindex="-1">
-                    <h2>In Mirthwood</h2>
-                    <ul>
-                        <li><b>Talk.</b> Choose <b>Talk</b> whenever a resident offers ordinary chat, then type into the bubble above your character. Typing pauses the clock. <b>Greet</b> and <b>Jeer</b> still give quick gestures.</li>
-                        <li><b>Follow-ups.</b> After a gift, a hire, a delivery or a warning, the resident can say a short line. Press <b>Enter</b> to answer, or keep walking.</li>
-                        <li><b>Quests.</b> When a resident offers a quest, choose <b>Speak</b>. Ask about the job, accept it or turn it down in your own words. Mirthwood still handles the quest journal, markers and relationship changes.</li>
-                        <li><b>Group Talk.</b> Press <b>T</b> near two or three residents to start a group conversation. Start a question with someone's name to address them directly.</li>
-                        <li><b>World awareness.</b> Residents know the season, the time of day, local landmarks, posted events such as the Grand Joust, and what they have seen or heard from others.</li>
-                    </ul>
-                    <p>ECHOES saves a history marker with your game. If you load an earlier save, residents remember only what had happened up to that point.</p>
-                </section>
-
-                <section class="lo-section" id="character-journal" tabindex="-1">
-                    <h2>Character journal</h2>
-                    <p>The <b>Characters</b> tab on the ECHOES webpage is a journal for each save. Search by resident, town or occupation, then open a resident to see:</p>
-                    <ul>
-                        <li>Their profile, temperament, interests, gifts, relationships and an optional generated backstory.</li>
-                        <li>Interactions, conversations and daily history. Each day's conversations are condensed into a recap when the day changes.</li>
-                        <li>What they know about you and other residents, and the promises made on both sides.</li>
-                        <li>How their personality has developed from repeated social choices.</li>
-                    </ul>
-                </section>
-
-                <section class="lo-section" id="voices" tabindex="-1">
-                    <h2>Voices</h2>
-                    <p>ECHOES comes with 32 voices. Each resident gets their own voice and keeps it across saves. Preview voices and pick your character's voice under <b>VOICE TTS</b>.</p>
-                    <p>For spoken replies, start <b>Pocket-TTS (GPU / audio.cpp)</b> in DwemerDistro. ECHOES connects to it on port 8086. Without it, replies appear as text.</p>
-                </section>
-
-                <section class="lo-section" id="providers" tabindex="-1">
-                    <h2>Text providers</h2>
-                    <p>New setups start with <a href="https://ploofy.ai/" target="_blank" rel="noopener noreferrer">Ploofy</a> and its <b>Swift</b> model. You can also choose NanoGPT, OpenRouter, Ollama Cloud, any OpenAI-compatible service, or a Codex subscription. Set this up under <b>LLM Provider / Models</b> on the ECHOES webpage. Each provider's own charges and limits apply.</p>
-                    <p>The <a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes#readme" target="_blank" rel="noopener noreferrer">ECHOES README</a> has the full details on every feature.</p>
-                </section>
-
-                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="../index.html" rel="prev">&larr; Home</a><a class="lo-next" href="./installation.html" rel="next">Next: Install and setup &rarr;</a></nav>
+<figure class="guide-figure"><img src="../img/echoes/banner.webp" alt="Mirthwood: Echoes title art: two villagers look out over a valley village at dusk." width="1216" height="684" decoding="async"></figure>
+<section class="lo-section" id="what-echoes-does" tabindex="-1">
+<h2>What ECHOES does</h2>
+<p>ECHOES (Mirthwood: Echoes) lets you talk to Mirthwood's residents in your own words. They answer in character, remember what you said and did, and keep a journal you can read in your browser.</p>
+<p>Mirthwood still runs the game. Gifts, hires, quests, relationships and the quest journal work as they normally do. ECHOES adds the words around them.</p>
+</section>
+<section class="lo-section" id="how-it-fits-together" tabindex="-1">
+<h2>How it fits together</h2>
+<ul>
+<li><b>Game module.</b> A BepInEx plugin inside Mirthwood. ECHOES installs and updates it for you.</li>
+<li><b>ECHOES server.</b> Runs in DwemerDistro and stores each campaign's journals in PostgreSQL.</li>
+<li><b>ECHOES webpage.</b> Opens at <code>http://127.0.0.1:17841/</code>. It starts with DwemerDistro and stops when DwemerDistro shuts down.</li>
+<li><b>Text provider.</b> Writes the replies. New setups use Ploofy. See <a href="./providers.html">Text providers</a>.</li>
+<li><b>Pocket-TTS (optional).</b> Speaks the replies in the ECHOES cast's voices. See <a href="./voices.html">Voices</a>.</li>
+</ul>
+</section>
+<section class="lo-section" id="where-to-start" tabindex="-1">
+<h2>Where to start</h2>
+<ol>
+<li><a href="./installation.html">Install and updates</a>: install ECHOES with the DwemerDistro launcher.</li>
+<li><a href="./first-session.html">First session</a>: choose a text provider and start the game.</li>
+<li><a href="./talking.html">Talking to residents</a>: what to press in Mirthwood.</li>
+</ol>
+<p>The <a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes#readme" target="_blank" rel="noopener noreferrer">ECHOES README</a> is the full reference for every feature.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="../index.html" rel="prev">&larr; Home</a><a class="lo-next" href="./installation.html" rel="next">Next: Install and updates &rarr;</a></nav>
                 <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
             </article>
         </main>

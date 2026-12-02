@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Diagnostics and help | ECHOES | Dwemer Dynamics</title>
+    <meta name="description" content="Check that ECHOES is connected, and fix common problems.">
+    <link rel="icon" type="image/png" href="../img/echoes/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
+</head>
+<body class="guide-outline echoes-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="ECHOES guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <p class="echoes-game">Mirthwood</p>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-start">Start here</p>
+<ul aria-labelledby="lo-g-start">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and updates</a></li>
+<li><a class="lo-item" href="./first-session.html"><span class="lo-ico" aria-hidden="true">🚩</span>First session</a></li>
+</ul>
+<p class="lo-group" id="lo-g-play">Playing</p>
+<ul aria-labelledby="lo-g-play">
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
+<li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
+<li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
+</ul>
+<p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
+<ul aria-labelledby="lo-g-page">
+<li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
+<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a></li>
+<li><a class="lo-item" href="./voices.html"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a></li>
+<li><a class="lo-item" href="./settings.html"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./troubleshooting.html" aria-current="page"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Diagnostics and help sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#diagnostics">The Diagnostics tab</a></li>
+<li><a href="#common-problems">Common problems</a></li>
+<li><a href="#logs">Log files</a></li>
+<li><a href="#help">Getting help</a></li>
+</ol></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+                <header class="lo-intro">
+                    <h1>Diagnostics and help</h1>
+                    <p class="lo-standfirst">Check that ECHOES is connected, and fix common problems.</p>
+                </header>
+<section class="lo-section" id="diagnostics" tabindex="-1">
+<h2>The Diagnostics tab</h2>
+<ul>
+<li><b>Game module</b>: whether the module is installed and matches this release.</li>
+<li><b>Live game</b>: whether the running game is in contact, its loaded release and observation hooks.</li>
+<li><b>Campaign records</b>: database counts for characters, observations and open promises.</li>
+<li><b>Conversation</b>: completed turns and how long the last reply took to start and finish.</li>
+</ul>
+<p><b>In-game checks</b> run a test inside the running game: the loaded plugin and hooks, the in-game interface and reply stream, or the loaded character and save. The world and interface checks need a loaded save with a resident on screen.</p><figure class="guide-figure"><a href="../img/echoes/diagnostics.webp" aria-label="Open larger: The Diagnostics tab showing Game module, Live game, Campaign records and Conversation panels."><img src="../img/echoes/diagnostics.webp" width="1280" height="760" loading="lazy" decoding="async" alt="The Diagnostics tab showing Game module, Live game, Campaign records and Conversation panels."></a><figcaption>The Diagnostics tab on a PC without Mirthwood installed.</figcaption></figure>
+</section>
+<section class="lo-section" id="common-problems" tabindex="-1">
+<h2>Common problems</h2>
+<ul>
+<li><b>The page doesn't open.</b> Make sure DwemerDistro is running, then choose <b>Open ECHOES</b> in the launcher.</li>
+<li><b>"Server is off".</b> Turn on the <b>Server</b> switch, or choose <b>Start Game</b>.</li>
+<li><b>"Game not installed".</b> Install Mirthwood through Steam, then choose <b>Install ECHOES</b> in the launcher again.</li>
+<li><b>"Module update available".</b> Close Mirthwood, then choose <b>Update module</b>.</li>
+<li><b>A companion window owns ECHOES.</b> Close the ECHOES desktop window, then open ECHOES again to use your browser.</li>
+<li><b>Residents don't answer.</b> Check the key and model under <b>LLM Provider / Models</b>. An error such as "returned HTTP 401" means the key or model was refused.</li>
+<li><b>No voices.</b> Start Pocket-TTS in DwemerDistro and check the <b>VOICE TTS</b> tab.</li>
+</ul>
+</section>
+<section class="lo-section" id="logs" tabindex="-1">
+<h2>Log files</h2>
+<ul>
+<li><b>Game module</b>: <code>BepInEx/LogOutput.log</code> in your Mirthwood folder.</li>
+<li><b>ECHOES server</b>: <code>/run/mirthwood-echoes/backend.log</code> inside DwemerDistro.</li>
+<li><b>ECHOES webpage</b>: <code>/run/mirthwood-echoes/web.log</code> inside DwemerDistro.</li>
+</ul>
+<p>The DwemerDistro files are cleared when ECHOES or DwemerDistro restarts, so collect them right after a problem.</p>
+</section>
+<section class="lo-section" id="help" tabindex="-1">
+<h2>Getting help</h2>
+<p>Ask on <a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a>. Include your ECHOES version from the launcher, what you did, and a screenshot of the <b>Diagnostics</b> tab.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./settings.html" rel="prev">&larr; Options and controls</a></nav>
+                <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

@@ -39,6 +39,8 @@
 .guide-outline.dialectic-theme { --lo-accent: #ffb641; --lo-cta: #ffb641; --lo-bar: #ffb641; --lo-title: "Monofonto", Arial, sans-serif; }
 .guide-outline.custom-mods-theme { --lo-accent: #e2cc96; --lo-cta: #b8955a; --lo-bar: #b8955a; }
 .guide-outline.echoes-theme { --lo-accent: #d8c08a; --lo-cta: #b89a52; --lo-bar: #b89a52; --lo-title: var(--lo-serif); }
+.guide-outline.echoes-theme .lo-section h2 { font: 600 1.375rem/1.3 var(--lo-sans); margin: 0 0 .75rem; }
+.guide-outline.echoes-theme .echoes-game { margin: -.4rem .5rem 1.2rem; color: var(--lo-muted); font-size: .75rem; }
 .guide-outline.reign-theme { --lo-accent: #c9a227; --lo-cta: #c9a227; --lo-bar: #c9a227; --lo-title: var(--lo-serif); }
 .guide-outline.stobe-theme .lo-brand b { letter-spacing: .5px; }
 .guide-outline.dialectic-theme .lo-brand b { letter-spacing: 0; }

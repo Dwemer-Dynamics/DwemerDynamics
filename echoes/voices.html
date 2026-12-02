@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Voices | ECHOES | Dwemer Dynamics</title>
+    <meta name="description" content="Hear residents, your character and the narrator speak.">
+    <link rel="icon" type="image/png" href="../img/echoes/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
+</head>
+<body class="guide-outline echoes-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="ECHOES guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <p class="echoes-game">Mirthwood</p>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-start">Start here</p>
+<ul aria-labelledby="lo-g-start">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and updates</a></li>
+<li><a class="lo-item" href="./first-session.html"><span class="lo-ico" aria-hidden="true">🚩</span>First session</a></li>
+</ul>
+<p class="lo-group" id="lo-g-play">Playing</p>
+<ul aria-labelledby="lo-g-play">
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
+<li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
+<li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
+</ul>
+<p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
+<ul aria-labelledby="lo-g-page">
+<li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
+<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./voices.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Voices sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#live-speech">Turn on spoken replies</a></li>
+<li><a href="#the-cast">The cast</a></li>
+<li><a href="#your-voice">Choose your character's voice</a></li>
+<li><a href="#moving-pcs">Moving to another PC</a></li>
+</ol></li>
+<li><a class="lo-item" href="./settings.html"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+                <header class="lo-intro">
+                    <h1>Voices</h1>
+                    <p class="lo-standfirst">Hear residents, your character and the narrator speak.</p>
+                </header>
+<section class="lo-section" id="live-speech" tabindex="-1">
+<h2>Turn on spoken replies</h2>
+<p>Start <b>Pocket-TTS (GPU / audio.cpp)</b> in DwemerDistro. ECHOES connects to it on port 8086. The <b>VOICE TTS</b> tab shows whether it's ready.</p>
+<p>Residents and your character speak their own words. A separate narrator reads actions between single asterisks. The whole line stays on screen while an underline follows the spoken word. If Pocket-TTS is offline, replies appear as text only.</p><figure class="guide-figure"><a href="../img/echoes/voices.webp" aria-label="Open larger: The VOICE TTS tab with voice playback enabled, player character and voice choices, a pitch slider and Play sample."><img src="../img/echoes/voices.webp" width="1280" height="760" loading="lazy" decoding="async" alt="The VOICE TTS tab with voice playback enabled, player character and voice choices, a pitch slider and Play sample."></a><figcaption>The VOICE TTS tab. Here Pocket-TTS is offline, so only the samples play.</figcaption></figure>
+</section>
+<section class="lo-section" id="the-cast" tabindex="-1">
+<h2>The cast</h2>
+<p>ECHOES includes 32 voices: six American men and six American women, plus two men and two women for each of the British, Spanish, German, Russian and Chinese English accents.</p>
+<p>Each campaign deals resident voices from the cast, and every voice is used once before any repeats. A resident keeps the same voice and pitch when you reload or switch saves.</p>
+</section>
+<section class="lo-section" id="your-voice" tabindex="-1">
+<h2>Choose your character's voice</h2>
+<ol>
+<li>Under <b>Player character</b>, pick a save, or <b>Default for player characters</b>.</li>
+<li>Pick a <b>Voice</b>, or leave <b>Automatic from the matching cast</b>.</li>
+<li>Move <b>Pitch</b> (two semitones lower to two higher) and choose <b>Play sample</b> to listen.</li>
+<li>Choose <b>Save player voice</b>. <b>Use default</b> clears a save's own choice.</li>
+</ol>
+<p>Untick <b>Enable voice playback</b> to turn speech off.</p>
+</section>
+<section class="lo-section" id="moving-pcs" tabindex="-1">
+<h2>Moving to another PC</h2>
+<p>Resident voice assignments are stored in <code>%LOCALAPPDATA%\MirthwoodEchoes\ResidentVoices</code>. Copy that folder along with your saves to keep everyone's voice.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./providers.html" rel="prev">&larr; Text providers</a><a class="lo-next" href="./settings.html" rel="next">Next: Options and controls &rarr;</a></nav>
+                <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

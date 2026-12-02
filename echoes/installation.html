@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Install and setup | ECHOES | Dwemer Dynamics</title>
-    <meta name="description" content="Install Mirthwood: Echoes with the DwemerDistro launcher, choose a text provider and start playing.">
+    <title>Install and updates | ECHOES | Dwemer Dynamics</title>
+    <meta name="description" content="Install ECHOES with the DwemerDistro launcher, then keep it up to date.">
     <link rel="icon" type="image/png" href="../img/echoes/icon.png">
-    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
 </head>
 <body class="guide-outline echoes-theme">
     <script src="../js/guide-outline.js"></script>
@@ -25,20 +25,35 @@
                 <a class="lo-install" href="./installation.html">Install</a>
                 <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
             </div>
-            <ul>
-                <li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li>
-                <li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
-                <li>
-                    <div class="lo-current"><a class="lo-item" href="./installation.html" aria-current="page"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and setup</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Install and setup sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
-                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-                        <li><a href="#before-you-start">Before you start</a></li>
-                        <li><a href="#install">Install with the launcher</a></li>
-                        <li><a href="#first-launch">First launch</a></li>
-                        <li><a href="#updates">Updates and channels</a></li>
-                        <li><a href="#troubleshooting">Troubleshooting</a></li>
-                    </ol>
-                </li>
-            </ul>
+            <p class="echoes-game">Mirthwood</p>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-start">Start here</p>
+<ul aria-labelledby="lo-g-start">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./installation.html" aria-current="page"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and updates</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Install and updates sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#before-you-start">Before you start</a></li>
+<li><a href="#install">Install with the launcher</a></li>
+<li><a href="#from-a-package">Install from a package file</a></li>
+<li><a href="#without-the-game">Installing before the game</a></li>
+<li><a href="#updates">Updates and channels</a></li>
+</ol></li>
+<li><a class="lo-item" href="./first-session.html"><span class="lo-ico" aria-hidden="true">🚩</span>First session</a></li>
+</ul>
+<p class="lo-group" id="lo-g-play">Playing</p>
+<ul aria-labelledby="lo-g-play">
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
+<li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
+<li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
+</ul>
+<p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
+<ul aria-labelledby="lo-g-page">
+<li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
+<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a></li>
+<li><a class="lo-item" href="./voices.html"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a></li>
+<li><a class="lo-item" href="./settings.html"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a></li>
+</ul>
             <ul class="lo-ext" aria-label="Links">
                 <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
                 <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
@@ -49,61 +64,45 @@
         <main class="lo-main" id="lo-main" tabindex="-1">
             <article class="lo-article content">
                 <header class="lo-intro">
-                    <h1>Install and setup</h1>
-                    <p class="lo-standfirst">Install ECHOES with the DwemerDistro launcher, choose a text provider and start playing.</p>
+                    <h1>Install and updates</h1>
+                    <p class="lo-standfirst">Install ECHOES with the DwemerDistro launcher, then keep it up to date.</p>
                 </header>
-
-                <section class="lo-section" id="before-you-start" tabindex="-1">
-                    <h2>Before you start</h2>
-                    <ul>
-                        <li><b>Mirthwood</b> installed through Steam on Windows (64-bit), in one Steam library.</li>
-                        <li><b>DwemerDistro</b> installed, with launcher 3.4.16 or newer. <a href="../dwemerdistro/index.html">Set up DwemerDistro</a> first if you haven't already.</li>
-                        <li>An account with a text provider. New setups use <a href="https://ploofy.ai/" target="_blank" rel="noopener noreferrer">Ploofy</a>.</li>
-                    </ul>
-                    <p>You don't need to download ECHOES yourself. The launcher downloads it from the <a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes/releases/latest" target="_blank" rel="noopener noreferrer">ECHOES releases page</a> and checks the file before installing it.</p>
-                </section>
-
-                <section class="lo-section" id="install" tabindex="-1">
-                    <h2>Install with the launcher</h2>
-                    <ol>
-                        <li>Open the DwemerDistro launcher and choose <b>ECHOES</b> (Mirthwood: Echoes) from the games list.</li>
-                        <li>Optional: choose <b>Check prerequisites</b>. It checks Steam and DwemerDistro and changes nothing.</li>
-                        <li>Leave the release set to <b>Main</b> and choose <b>Install ECHOES</b>. The launcher downloads the newest Main release and installs it into DwemerDistro.</li>
-                        <li>When it finishes, the status shows the installed version, for example <b>Installed 0.9.0 (Main)</b>. A <b>Mirthwood: Echoes</b> shortcut is also added to your desktop.</li>
-                    </ol>
-                    <p>If you were given a package file, use <b>Install from package…</b> and choose the <code>Mirthwood-Echoes-Server</code> ZIP instead.</p>
-                    <p>ECHOES installs even if Mirthwood isn't installed yet, but you can't play until you install the game and then install ECHOES again.</p>
-                </section>
-
-                <section class="lo-section" id="first-launch" tabindex="-1">
-                    <h2>First launch</h2>
-                    <ol>
-                        <li>Choose <b>Open ECHOES</b> in the launcher, or double-click the desktop shortcut. The ECHOES webpage opens in your browser at <code>http://127.0.0.1:17841/</code>. If DwemerDistro isn't running, the launcher offers to start it.</li>
-                        <li>Open <b>LLM Provider / Models</b>. Select the Ploofy logo to get a key, paste it in and choose <b>Save changes</b>. To use a different provider, pick it here instead.</li>
-                        <li>Optional: start <b>Pocket-TTS (GPU / audio.cpp)</b> in DwemerDistro for spoken replies.</li>
-                        <li>Choose <b>Start Game</b>. ECHOES starts its server, checks the game module and opens Mirthwood through Steam. Your browser may ask before opening Steam.</li>
-                    </ol>
-                    <p>To read the journal or change settings without playing, use the <b>Server</b> switch at the top of the page. Closing the browser tab leaves ECHOES running. <b>Exit</b> turns off the ECHOES server but keeps the page available.</p>
-                </section>
-
-                <section class="lo-section" id="updates" tabindex="-1">
-                    <h2>Updates and channels</h2>
-                    <p>To update, choose <b>Update ECHOES to latest Main</b> in the launcher. Your saves, settings and other mods are kept. If Mirthwood is running, the game module updates after you close the game.</p>
-                    <p><b>Main</b> is the regular release. <b>Beta</b> carries changes for testing before they reach Main. Choose Beta only if you want to help test.</p>
-                </section>
-
-                <section class="lo-section" id="troubleshooting" tabindex="-1">
-                    <h2>Troubleshooting</h2>
-                    <ul>
-                        <li><b>The page doesn't open.</b> Make sure DwemerDistro is running, then choose <b>Open ECHOES</b> again.</li>
-                        <li><b>"Mirthwood is not installed."</b> Install Mirthwood through Steam, then choose <b>Install ECHOES</b> again.</li>
-                        <li><b>A companion window owns ECHOES.</b> Close the ECHOES desktop window, then open ECHOES again to use your browser.</li>
-                        <li><b>No replies or errors in game.</b> Open <b>Diagnostics</b> on the ECHOES webpage. It shows the installation, the module connection and the last reply times.</li>
-                    </ul>
-                    <p>For more help, ask on <a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a>.</p>
-                </section>
-
-                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./index.html" rel="prev">&larr; Overview</a></nav>
+<section class="lo-section" id="before-you-start" tabindex="-1">
+<h2>Before you start</h2>
+<ul>
+<li><b>Mirthwood</b> installed through Steam on Windows (64-bit), in one Steam library.</li>
+<li><b>DwemerDistro</b> installed, with launcher 3.4.16 or newer. <a href="../dwemerdistro/index.html">Set up DwemerDistro</a> first if you haven't already.</li>
+<li>An account with a text provider. New setups use <a href="https://ploofy.ai/" target="_blank" rel="noopener noreferrer">Ploofy</a>.</li>
+</ul>
+<p>You don't need to download ECHOES yourself. The launcher downloads it from the <a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes/releases/latest" target="_blank" rel="noopener noreferrer">ECHOES releases page</a> and checks the file before installing it.</p>
+</section>
+<section class="lo-section" id="install" tabindex="-1">
+<h2>Install with the launcher</h2>
+<ol>
+<li>Open the DwemerDistro launcher and choose <b>ECHOES</b> (Mirthwood: Echoes) from the games list.</li>
+<li>Optional: choose <b>Check prerequisites</b>. It checks Steam and DwemerDistro and changes nothing.</li>
+<li>Leave the release set to <b>Main</b> and choose <b>Install ECHOES</b>. The launcher downloads the newest Main release and installs it into DwemerDistro.</li>
+<li>When it finishes, the status shows the installed version, for example <b>Installed 0.9.0 (Main)</b>. A <b>Mirthwood: Echoes</b> shortcut is also added to your desktop.</li>
+</ol>
+<p>Next, follow <a href="./first-session.html">First session</a>.</p>
+</section>
+<section class="lo-section" id="from-a-package" tabindex="-1">
+<h2>Install from a package file</h2>
+<p>If you were given a package, choose <b>Install from package…</b> and pick the <code>Mirthwood-Echoes-Server</code> ZIP, or <code>Update-Server.ps1</code> inside an extracted package. The launcher checks that the package really is ECHOES before installing it.</p>
+</section>
+<section class="lo-section" id="without-the-game" tabindex="-1">
+<h2>Installing before the game</h2>
+<p>ECHOES installs and opens even if Mirthwood isn't installed yet. You can't play until you install the game through Steam and then choose <b>Install ECHOES</b> again, so ECHOES can find the game and add its module.</p>
+</section>
+<section class="lo-section" id="updates" tabindex="-1">
+<h2>Updates and channels</h2>
+<p>To update, choose <b>Update ECHOES to latest Main</b> in the launcher. Your saves, journals, settings and other mods are kept. If Mirthwood is running, the game module updates after you close the game.</p>
+<ul>
+<li><b>Main</b> is the regular release.</li>
+<li><b>Beta</b> carries changes for testing before they reach Main. Choose it only if you want to help test.</li>
+</ul>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./index.html" rel="prev">&larr; Overview</a><a class="lo-next" href="./first-session.html" rel="next">Next: First session &rarr;</a></nav>
                 <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
             </article>
         </main>
