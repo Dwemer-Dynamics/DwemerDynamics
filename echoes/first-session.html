@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>First session | ECHOES | Dwemer Dynamics</title>
-    <meta name="description" content="Open the ECHOES webpage, choose a text provider and start Mirthwood.">
+    <meta name="description" content="Open the ECHOES page, connect an AI service, and start the game.">
     <link rel="icon" type="image/png" href="../img/echoes/icon.png">
     <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
 </head>
@@ -33,25 +33,25 @@
 <li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and updates</a></li>
 <li><div class="lo-current"><a class="lo-item" href="./first-session.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🚩</span>First session</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="First session sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
 <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-<li><a href="#open-the-page">Open the ECHOES webpage</a></li>
-<li><a href="#choose-a-provider">Choose a text provider</a></li>
+<li><a href="#open-the-page">Open the ECHOES page</a></li>
+<li><a href="#connect-ai">Connect an AI service</a></li>
 <li><a href="#start-the-game">Start the game</a></li>
-<li><a href="#server-and-module">The server switch and game module</a></li>
+<li><a href="#buttons">What the buttons do</a></li>
 </ol></li>
 </ul>
 <p class="lo-group" id="lo-g-play">Playing</p>
 <ul aria-labelledby="lo-g-play">
-<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to villagers</a></li>
 <li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
 <li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
 </ul>
 <p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
 <ul aria-labelledby="lo-g-page">
 <li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
-<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a></li>
+<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>AI services</a></li>
 <li><a class="lo-item" href="./voices.html"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a></li>
 <li><a class="lo-item" href="./settings.html"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a></li>
-<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Help and troubleshooting</a></li>
 </ul>
             <ul class="lo-ext" aria-label="Links">
                 <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
@@ -64,37 +64,38 @@
             <article class="lo-article content">
                 <header class="lo-intro">
                     <h1>First session</h1>
-                    <p class="lo-standfirst">Open the ECHOES webpage, choose a text provider and start Mirthwood.</p>
+                    <p class="lo-standfirst">Open the ECHOES page, connect an AI service, and start the game.</p>
                 </header>
 <section class="lo-section" id="open-the-page" tabindex="-1">
-<h2>Open the ECHOES webpage</h2>
-<p>Choose <b>Open ECHOES</b> in the launcher, or double-click the <b>Mirthwood: Echoes</b> desktop shortcut. The page opens in your browser at <code>http://127.0.0.1:17841/</code>. If DwemerDistro isn't running, the launcher offers to start it.</p>
-<p>The page has five tabs: <b>Options</b>, <b>LLM Provider / Models</b>, <b>VOICE TTS</b>, <b>Characters</b> and <b>Diagnostics</b>. <b>Start Game</b> and <b>Exit</b> sit in the top-right corner.</p>
+<h2>Open the ECHOES page</h2>
+<p>Click <b>Open ECHOES</b> in the launcher, or double-click the <b>Mirthwood: Echoes</b> shortcut on your desktop. ECHOES opens as a page in your web browser. If DwemerDistro isn't running yet, the launcher offers to start it.</p>
+<p>Along the top you'll see five tabs: <b>Options</b>, <b>LLM Provider / Models</b>, <b>VOICE TTS</b>, <b>Characters</b> and <b>Diagnostics</b>. <b>Start Game</b> and <b>Exit</b> are in the top-right corner.</p>
 </section>
-<section class="lo-section" id="choose-a-provider" tabindex="-1">
-<h2>Choose a text provider</h2>
+<section class="lo-section" id="connect-ai" tabindex="-1">
+<h2>Connect an AI service</h2>
 <ol>
-<li>Turn on the <b>Server</b> switch under the tabs. The tabs need the server to be on.</li>
-<li>Open <b>LLM Provider / Models</b>. To get a Ploofy key, select the Ploofy logo beside the heading.</li>
-<li>Paste the key into <b>API key</b> and choose <b>Save changes</b>.</li>
+<li>Turn on the <b>Server</b> switch just under the tabs.</li>
+<li>Open <b>LLM Provider / Models</b>.</li>
+<li>Click the Ploofy logo to sign up and get a key, then paste the key into <b>API key</b>.</li>
+<li>Click <b>Save changes</b>.</li>
 </ol>
-<p>Ploofy's <b>Swift</b> model is filled in for you. To use a different service, see <a href="./providers.html">Text providers</a>.</p>
+<p>That's it. The model is already filled in. Want to use a different service? See <a href="./providers.html">AI services</a>.</p>
 </section>
 <section class="lo-section" id="start-the-game" tabindex="-1">
 <h2>Start the game</h2>
-<p>Choose <b>Start Game</b> or press <b>Enter</b> when the page opens. ECHOES turns on its server, checks the game module and asks Steam to open Mirthwood. Your browser may ask before opening Steam.</p>
-<p>While the game runs, the button shows <b>Game running</b>. Load a save, walk up to a resident and choose <b>Talk</b>. See <a href="./talking.html">Talking to residents</a>.</p>
+<p>Click <b>Start Game</b>. ECHOES gets itself ready and opens Mirthwood through Steam. Your browser may ask if it's OK to open Steam; say yes.</p>
+<p>Load a save, walk up to a villager and choose <b>Talk</b>. See <a href="./talking.html">Talking to villagers</a> for what to do next.</p>
 </section>
-<section class="lo-section" id="server-and-module" tabindex="-1">
-<h2>The server switch and game module</h2>
+<section class="lo-section" id="buttons" tabindex="-1">
+<h2>What the buttons do</h2>
 <ul>
-<li><b>Server.</b> Turns the ECHOES server on or off. Use it to read journals or change settings without starting the game.</li>
-<li><b>Module status.</b> Beside the switch, ECHOES shows whether its game module is installed and current. The button reads <b>Install module</b>, <b>Update module</b> or <b>Check module</b> to match. ECHOES never replaces module files while Mirthwood is running; an update waits until you close the game.</li>
-<li><b>Exit.</b> Turns the ECHOES server off. The page stays available, and <b>Start Game</b> or the switch turns it on again.</li>
+<li><b>Server switch</b>: turns ECHOES on or off. Turn it on to read the journal or change settings without playing.</li>
+<li><b>Check module</b> (next to the switch): makes sure the in-game part of ECHOES is installed. If it says <b>Update module</b>, close Mirthwood and click it.</li>
+<li><b>Exit</b>: turns ECHOES off. The page stays open, and <b>Start Game</b> turns it back on.</li>
 </ul>
-<p>Closing the browser tab leaves ECHOES running. It stops with DwemerDistro.</p>
+<p>You can close the browser tab at any time. ECHOES keeps running until you shut down DwemerDistro.</p>
 </section>
-                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./installation.html" rel="prev">&larr; Install and updates</a><a class="lo-next" href="./talking.html" rel="next">Next: Talking to residents &rarr;</a></nav>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./installation.html" rel="prev">&larr; Install and updates</a><a class="lo-next" href="./talking.html" rel="next">Next: Talking to villagers &rarr;</a></nav>
                 <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
             </article>
         </main>
