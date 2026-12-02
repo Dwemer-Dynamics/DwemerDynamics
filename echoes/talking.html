@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Talking to residents | ECHOES | Dwemer Dynamics</title>
+    <meta name="description" content="Talk, gestures, follow-ups and quest offers in Mirthwood.">
+    <link rel="icon" type="image/png" href="../img/echoes/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
+</head>
+<body class="guide-outline echoes-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="ECHOES guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <p class="echoes-game">Mirthwood</p>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-start">Start here</p>
+<ul aria-labelledby="lo-g-start">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and updates</a></li>
+<li><a class="lo-item" href="./first-session.html"><span class="lo-ico" aria-hidden="true">🚩</span>First session</a></li>
+</ul>
+<p class="lo-group" id="lo-g-play">Playing</p>
+<ul aria-labelledby="lo-g-play">
+<li><div class="lo-current"><a class="lo-item" href="./talking.html" aria-current="page"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Talking to residents sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#talk">Talk</a></li>
+<li><a href="#gestures">Greet and Jeer</a></li>
+<li><a href="#follow-ups">Follow-ups after an action</a></li>
+<li><a href="#first-impressions">What residents notice about you</a></li>
+<li><a href="#quests">Quest offers</a></li>
+</ol></li>
+<li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
+<li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
+</ul>
+<p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
+<ul aria-labelledby="lo-g-page">
+<li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
+<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a></li>
+<li><a class="lo-item" href="./voices.html"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a></li>
+<li><a class="lo-item" href="./settings.html"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+                <header class="lo-intro">
+                    <h1>Talking to residents</h1>
+                    <p class="lo-standfirst">Talk, gestures, follow-ups and quest offers in Mirthwood.</p>
+                </header>
+<section class="lo-section" id="talk" tabindex="-1">
+<h2>Talk</h2>
+<p>Choose <b>Talk</b> whenever a resident offers ordinary chat. Type your words into the brown bubble above your character and press <b>Enter</b>. The bubble grows as you type, and the campaign clock pauses while you write.</p>
+<ul>
+<li>Put actions or gestures between single asterisks, such as <code>*bows*</code>. They are shown in italics and read by the narrator voice.</li>
+<li>On a crowded menu, <b>Next</b> and <b>Back</b> reach the remaining actions.</li>
+<li><b>Rumors</b>, <b>Complain</b> and <b>Cheer Up</b> work in free text when the resident's own cards offer them.</li>
+</ul>
+<p>Mirthwood still scores each exchange and decides when the resident wants to stop talking, as it normally would. The old "Strike Up A Conversation" topic screens stay hidden while ECHOES is on.</p>
+</section>
+<section class="lo-section" id="gestures" tabindex="-1">
+<h2>Greet and Jeer</h2>
+<p>Choose <b>Greet</b> or <b>Jeer</b> for a quick gesture as you pass. The resident reacts at once, and Mirthwood applies its usual cooldown.</p>
+</section>
+<section class="lo-section" id="follow-ups" tabindex="-1">
+<h2>Follow-ups after an action</h2>
+<p>When a gift changes hands, a worker hands over goods, or you hire someone or give a warning, the resident can say a short line above their head. Press <b>Enter</b> to reply, choose <b>Talk</b>, or keep walking.</p>
+<p>The game still carries out the gift, payment, hand-in or warning at its usual time. ECHOES only adds the conversation.</p>
+</section>
+<section class="lo-section" id="first-impressions" tabindex="-1">
+<h2>What residents notice about you</h2>
+<p>A resident who knows you can draw on your public title and their own history with you. A stranger can place a well-known name when you introduce yourself. Ask what you are wearing and they can describe your visible clothing, including a vanity outfit worn over armor.</p>
+</section>
+<section class="lo-section" id="quests" tabindex="-1">
+<h2>Quest offers</h2>
+<p>When a resident offers a quest, choose <b>Speak</b>. The resident asks for your help in their own words, with the original offer in the portrait.</p>
+<ul>
+<li>Ask about the job, accept it on the stated terms, or turn it down.</li>
+<li><b>Quest details</b> brings back the original wording while you decide.</li>
+<li>Asking what a job pays is fine. The first attempt to change the deal gets a polite refusal, and a second ends the discussion as a decline.</li>
+<li><b>Esc</b> leaves the offer undecided.</li>
+</ul>
+<p>Mirthwood still handles the quest journal, map markers and relationship changes. Other scripted scenes, turn-ins and multi-stage choices keep their original dialogue.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./first-session.html" rel="prev">&larr; First session</a><a class="lo-next" href="./group-talk.html" rel="next">Next: Group Talk &rarr;</a></nav>
+                <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

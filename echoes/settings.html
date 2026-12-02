@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Options and controls | ECHOES | Dwemer Dynamics</title>
+    <meta name="description" content="Conversation settings on the ECHOES webpage, and the game&#x27;s own config file.">
+    <link rel="icon" type="image/png" href="../img/echoes/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
+</head>
+<body class="guide-outline echoes-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="ECHOES guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/echoes/icon.png" alt="" width="32" height="32"><b>ECHOES</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <p class="echoes-game">Mirthwood</p>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-start">Start here</p>
+<ul aria-labelledby="lo-g-start">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and updates</a></li>
+<li><a class="lo-item" href="./first-session.html"><span class="lo-ico" aria-hidden="true">🚩</span>First session</a></li>
+</ul>
+<p class="lo-group" id="lo-g-play">Playing</p>
+<ul aria-labelledby="lo-g-play">
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
+<li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
+<li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
+</ul>
+<p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
+<ul aria-labelledby="lo-g-page">
+<li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
+<li><a class="lo-item" href="./providers.html"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a></li>
+<li><a class="lo-item" href="./voices.html"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./settings.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Options and controls sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#options">The Options tab</a></li>
+<li><a href="#game-config">The game config file</a></li>
+</ol></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mirthwood-echoes" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+                <header class="lo-intro">
+                    <h1>Options and controls</h1>
+                    <p class="lo-standfirst">Conversation settings on the ECHOES webpage, and the game's own config file.</p>
+                </header>
+<section class="lo-section" id="options" tabindex="-1">
+<h2>The Options tab</h2>
+<ul>
+<li><b>Spoken reply target</b>: how long replies are, from 32 to 256 tokens. The default is 96.</li>
+<li><b>Daily activity window</b>: how many in-game days of recent activity residents draw on, from 1 to 7. The default is 2 (today and yesterday).</li>
+<li><b>Minimum desire loss in a positive conversation</b>: in Mirthwood, every exchange uses up some of a resident's wish to keep talking. Positive reactions lower that cost down to this share. The default is 25%. Choose 100% for Mirthwood's usual cost.</li>
+</ul>
+<p>Choose <b>Save changes</b> to apply.</p><figure class="guide-figure"><a href="../img/echoes/options.webp" aria-label="Open larger: The Options tab showing Spoken reply target 96, Daily activity window 2 and the desire loss slider at 25%."><img src="../img/echoes/options.webp" width="1280" height="760" loading="lazy" decoding="async" alt="The Options tab showing Spoken reply target 96, Daily activity window 2 and the desire loss slider at 25%."></a><figcaption>The Options tab with the default settings.</figcaption></figure>
+</section>
+<section class="lo-section" id="game-config" tabindex="-1">
+<h2>The game config file</h2>
+<p>The game module's settings are in <code>BepInEx/config/mirthwood.echoes.cfg</code> in your Mirthwood folder. Edit it with Mirthwood closed.</p>
+<ul>
+<li><code>[Controls] GroupTalk</code>: the key that starts <a href="./group-talk.html">Group Talk</a>. The default is <b>T</b>.</li>
+<li><code>[Audio] OriginalVoices</code>: plays the ECHOES cast for resident and player chat reactions. The default is <code>true</code>.</li>
+</ul>
+<p>Your other plugins and settings in that folder are left alone when ECHOES updates its module.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./voices.html" rel="prev">&larr; Voices</a><a class="lo-next" href="./troubleshooting.html" rel="next">Next: Diagnostics and help &rarr;</a></nav>
+                <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>
