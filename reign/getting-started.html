@@ -129,7 +129,7 @@
 </section>
 
 <section class="topic lo-section" id="your-first-session" tabindex="-1"><header><h2>Your first session</h2><a aria-label="Link to Your first session" class="permalink" href="#your-first-session">#</a></header>
-<ol><li>Use the installed Reign launcher and its managed server controls. Start the local server and open the Control Center. Check its health before loading a campaign.</li>
+<ol><li>Start DwemerDistro from the DwemerDistro launcher. The Reign server starts with it. Open the Control Center and check its health before loading a campaign.</li>
 <li>In the Bannerlord launcher, enable ReignBeta and the required installed dependencies: Harmony, ButterLib, UIExtenderEx, and Mod Configuration Menu, alongside the required native modules. Use the dependency ordering shown by your installed package. Arena Overhaul belongs to Reign's module; avoid enabling a second standalone copy alongside it.</li>
 <li>In the Control Center, confirm your selected dialogue provider is configured. Configure image generation separately if you want it. A local server does not by itself make cloud AI requests free or offline.</li>
 <li>Load your campaign. Let Reign finish its preparation screen. If a stage fails, use <strong>Retry</strong>; the preparation records completed work.</li>
@@ -137,7 +137,7 @@
 <li>Save with the server running. Pay attention to any Save Sync warning. Keep a matching campaign backup and native save before major changes.</li>
 </ol>
 
-<p>The current launcher-facing local address is <strong>http://127.0.0.1:8089</strong>. Keep the URL selected by your installation; older instructions referring to a standalone Windows server or a different port may be out of date. The server now runs in its dedicated ReignServer WSL environment, managed by the launcher. Ordinary players do not need to run development commands.</p>
+<p>The current launcher-facing local address is <strong>http://127.0.0.1:8089</strong>. Keep the URL selected by your installation; older instructions referring to a standalone Windows server or a different port may be out of date. The server runs inside DwemerDistro and starts when DwemerDistro starts. Install and update it from the DwemerDistro launcher. Ordinary players do not need to run development commands.</p>
 
 <p>The preparation process connects the native save with Reign's matching history, prepares characters and households, and restores ongoing systems. New campaigns have an opening grace period before the autonomous world becomes busy. An initially quiet world does not mean the mod has failed.</p>
 </section>
