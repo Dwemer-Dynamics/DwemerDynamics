@@ -7,7 +7,7 @@ BEFORE CHANGING ANYTHING
 - If this is already a healthy, current installation, verify it instead of reinstalling.
 
 DOWNLOAD AND CHECK
-- Get the current stable DwemerDistroInstaller.exe from the official GitHub release of Dwemer-Dynamics/DwemerDistro-Launcher (https://github.com/Dwemer-Dynamics/DwemerDistro-Launcher/releases). Record the release tag.
+- Get the current stable DwemerDistroInstaller.exe from the official GitHub release of Dwemer-Dynamics/DwemerDistro-Installer (https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest). Record the release tag.
 - Verify the file's SHA-256 against the digest in the GitHub release metadata for that asset. If it does not match, or no digest is available, stop and tell me.
 - Back up any Windows installation files that will be replaced, including the existing installer archive if it needs keeping. The installer (v3.4.14) removes its extracted TAR after the install or import-skip step.
 - After the download and any backups, at least 15 GiB must still be free on the install drive, plus headroom for temporary files. Do not delete unrelated files to make room.
