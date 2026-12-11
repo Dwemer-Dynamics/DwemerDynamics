@@ -9,6 +9,9 @@
 .reign-theme .topic > header h2 { flex: 1; }
 .reign-theme .callout { margin: 1.5rem 0; padding: 1rem 1.2rem; border-left: 2px solid var(--lo-accent); background: var(--lo-raise); font-size: .94rem; }
 .reign-theme .callout p:last-child { margin-bottom: 0; }
+.reign-theme .guide-video { aspect-ratio: 16 / 9; margin: 1.1rem 0 .5rem; overflow: hidden; border: 1px solid var(--lo-line2); border-radius: 4px; background: #000; }
+.reign-theme .guide-video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.reign-theme .guide-video-link { margin-top: .5rem; font-size: .88rem; }
 .reign-theme .badge { color: var(--lo-accent); font: 400 .68rem/1.4 var(--lo-sans); white-space: nowrap; }
 .reign-theme .table-wrap { overflow-x: auto; margin: 1.2rem 0; }
 .reign-theme table { width: 100%; border-collapse: collapse; font-size: .88rem; }
