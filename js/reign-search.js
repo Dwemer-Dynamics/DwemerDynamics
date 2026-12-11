@@ -146,7 +146,7 @@
                 var li = document.createElement("li");
                 var meta = document.createElement("p");
                 meta.className = "reign-result-meta";
-                meta.textContent = item.chapter + (item.preview ? " · Preview included" : "");
+                meta.textContent = item.chapter;
                 var heading = document.createElement("h2");
                 var link = document.createElement("a");
                 link.href = item.url;
