@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Troubleshooting C3 | MechWarrior 5: Mercenaries | Dwemer Dynamics</title>
+    <meta name="description" content="Start with “Form on me” in a single-player mission. This checks voice input without needing a particular target or waypoint.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+</ul>
+<p class="lo-group" id="lo-g-orders">Playing</p>
+<ul aria-labelledby="lo-g-orders">
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Voice orders</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./troubleshooting.html" aria-current="page"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Troubleshooting sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#startup">C3 is missing or silent</a></li>
+<li><a href="#microphone">Microphone and Left Alt</a></li>
+<li><a href="#missed">Only some orders work</a></li>
+<li><a href="#report">Report a problem</a></li>
+</ol></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+                <header class="lo-intro">
+                    <h1>Troubleshooting C3</h1>
+                    <p class="lo-standfirst">Start with “Form on me” in a single-player mission. This checks voice input without needing a particular target or waypoint.</p>
+                </header>
+<section class="lo-section" id="startup" tabindex="-1">
+<h2>C3 is missing or silent</h2>
+<p>If C3 is missing from <b>Mods</b>, check the <a href="./installation.html#install">folder layout</a>. If it is listed, make sure it is enabled and restart the game.</p>
+<p>The speech helper starts when a mission loads. It won’t respond in the hangar or menus. Both C3 processes close when you exit the game.</p>
+</section>
+<section class="lo-section" id="microphone" tabindex="-1">
+<h2>Microphone and Left Alt</h2>
+<ul>
+<li><b>Wrong input device?</b> Select the microphone you want as the Windows default input.</li>
+<li><b>Microphone disconnected?</b> Release Left Alt, reconnect the microphone and press the key again to start a new recording.</li>
+<li><b>Left Alt also activates MASC?</b> Change the MASC key binding in the game.</li>
+<li><b>Long order?</b> Keep it under five seconds. Release the key between orders.</li>
+</ul>
+</section>
+<section class="lo-section" id="missed" tabindex="-1">
+<h2>Only some orders work</h2>
+<p>Try a slot number instead of a callsign. Check that the waypoint is active or that you have the right unit selected. For an escort, select a friendly first. See <a href="./orders.html#targets">selected target or crosshair</a> if a pilot goes after the wrong enemy.</p>
+</section>
+<section class="lo-section" id="report" tabindex="-1">
+<h2>Report a problem</h2>
+<ol>
+<li>Double-click <b>C3 Diagnostics.cmd</b> in the <code>MechWarriorC3</code> folder.</li>
+<li>Open the <b>C3-Report</b> ZIP on your desktop and review <code>diagnostics.txt</code>. The standard report excludes recordings, transcripts and battle snapshots.</li>
+<li>Share the ZIP in the <a href="https://discord.com/channels/1109612896482246826/1578193567757901935">C3 Discord channel</a>. Include what you said, the pilot slot, what you selected and what happened. If you need access, <a href="https://discord.gg/NDn9qud2ug">join the server</a> first.</li>
+</ol>
+<p>For startup problems, you can also check <code>%LOCALAPPDATA%\MW5Mercs\Saved\C3Voice\lifecycle.log</code>.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./orders.html" rel="prev">&larr; Voice orders</a><a class="lo-next" href="./index.html" rel="next">Overview &rarr;</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>
