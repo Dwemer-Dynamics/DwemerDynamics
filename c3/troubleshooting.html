@@ -3,10 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Troubleshooting C3 | MechWarrior 5: Mercenaries | Dwemer Dynamics</title>
-    <meta name="description" content="Start with “Form on me” in a single-player mission. This checks voice input without needing a particular target or waypoint.">
+    <title>Troubleshooting | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Start with a simple call in the cockpit, then check which pilot or target C3 heard.">
     <link rel="icon" type="image/png" href="../img/c3/icon.png">
     <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
 </head>
 <body class="guide-outline c3-theme">
     <script src="../js/guide-outline.js"></script>
@@ -30,17 +32,30 @@
 <ul aria-labelledby="lo-g-index">
 <li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
 <li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a></li>
+<li><a class="lo-item" href="./topics.html"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
 </ul>
-<p class="lo-group" id="lo-g-orders">Playing</p>
-<ul aria-labelledby="lo-g-orders">
-<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Voice orders</a></li>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><a class="lo-item" href="./pilots.html"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a></li>
+<li><a class="lo-item" href="./movement.html"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><a class="lo-item" href="./targets.html"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a></li>
+<li><a class="lo-item" href="./chassis.html"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
 <li><div class="lo-current"><a class="lo-item" href="./troubleshooting.html" aria-current="page"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Troubleshooting sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
 <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-<li><a href="#startup">C3 is missing or silent</a></li>
+<li><a href="#startup">No response in the cockpit</a></li>
 <li><a href="#microphone">Microphone and Left Alt</a></li>
-<li><a href="#missed">Only some orders work</a></li>
+<li><a href="#missed">The wrong pilot, target or result</a></li>
 <li><a href="#report">Report a problem</a></li>
 </ol></li>
+<li><a class="lo-item" href="./support.html"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a></li>
 </ul>
             <ul class="lo-ext" aria-label="Links">
                 <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
@@ -51,16 +66,24 @@
         </nav>
         <main class="lo-main" id="lo-main" tabindex="-1">
             <article class="lo-article content">
-                <header class="lo-intro">
-                    <h1>Troubleshooting C3</h1>
-                    <p class="lo-standfirst">Start with “Form on me” in a single-player mission. This checks voice input without needing a particular target or waypoint.</p>
-                </header>
-<section class="lo-section" id="startup" tabindex="-1">
-<h2>C3 is missing or silent</h2>
-<p>If C3 is missing from <b>Mods</b>, check the <a href="./installation.html#install">folder layout</a>. If it is listed, make sure it is enabled and restart the game.</p>
-<p>The speech helper starts when a mission loads. It won’t respond in the hangar or menus. Both C3 processes close when you exit the game.</p>
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<header class="lo-intro">
+<h1>Troubleshooting</h1>
+<p class="lo-standfirst">Start with a simple call in the cockpit, then check which pilot or target C3 heard.</p>
+</header>
+<section class="lo-section topic" id="startup" tabindex="-1">
+<h2>No response in the cockpit</h2>
+<ol><li><strong>Check the mod.</strong> Confirm the <a href="./installation.html#install">folder path</a> and the check mark in Mods. Restart MW5 after applying the change. The mod needs its <strong>Speech</strong> folder and bundled files.</li>
+<li><strong>Check the mission.</strong> Enter a single-player cockpit with at least one active AI pilot. Keep MW5 in focus. Give the helper time to start. No separate launch is needed.</li>
+
+
+</ol><p>If the mod is running, check your microphone and key binding below, then repeat the <a href="./installation.html#test">movement test</a>.</p>
 </section>
-<section class="lo-section" id="microphone" tabindex="-1">
+<section class="lo-section topic" id="microphone" tabindex="-1">
 <h2>Microphone and Left Alt</h2>
 <ul>
 <li><b>Wrong input device?</b> Select the microphone you want as the Windows default input.</li>
@@ -69,20 +92,15 @@
 <li><b>Long order?</b> Keep it under five seconds. Release the key between orders.</li>
 </ul>
 </section>
-<section class="lo-section" id="missed" tabindex="-1">
-<h2>Only some orders work</h2>
-<p>Try a slot number instead of a callsign. Check that the waypoint is active or that you have the right unit selected. For an escort, select a friendly first. See <a href="./orders.html#targets">selected target or crosshair</a> if a pilot goes after the wrong enemy.</p>
+<section class="lo-section topic" id="missed" tabindex="-1">
+<h2>The wrong pilot, target or result</h2>
+<dl class="orders"><div><dt>Wrong pilot</dt><dd>Use the fixed Alpha slot first. Check that the pilot is still in the mission. Give each pilot a separate press.</dd></div><div><dt>Wrong enemy</dt><dd>Select the hostile again. Use <q>Attack my target</q> for that lock or <q>Attack that</q> for a direct crosshair hit. For a named ’Mech, shorten the name and check visibility.</dd></div><div><dt>Nobody moves</dt><dd>Try reachable ground clear of objects. Check the waypoint is still active. An accepted order can still be delayed by terrain or the game’s AI.</dd></div><div><dt>Nobody fires</dt><dd>Try <q>Weapons free</q>. Permission lets pilots choose when to fire. For one enemy, select it and say <q>Attack my target</q>.</dd></div><div><dt>Nothing changes</dt><dd>A pilot may already have the requested setting, lack ECM or be unavailable. <q>Cancel orders</q> only dismisses the menu.</dd></div><div><dt>Still unsure</dt><dd>Make one short test call, note the time and <a href="./support.html#reports">save a report</a>.</dd></div></dl>
 </section>
 <section class="lo-section" id="report" tabindex="-1">
 <h2>Report a problem</h2>
-<ol>
-<li>Double-click <b>C3 Diagnostics.cmd</b> in the <code>MechWarriorC3</code> folder.</li>
-<li>Open the <b>C3-Report</b> ZIP on your desktop and review <code>diagnostics.txt</code>. The standard report excludes recordings, transcripts and battle snapshots.</li>
-<li>Share the ZIP in the <a href="https://discord.com/channels/1109612896482246826/1578193567757901935">C3 Discord channel</a>. Include what you said, the pilot slot, what you selected and what happened. If you need access, <a href="https://discord.gg/NDn9qud2ug">join the server</a> first.</li>
-</ol>
-<p>For startup problems, you can also check <code>%LOCALAPPDATA%\MW5Mercs\Saved\C3Voice\lifecycle.log</code>.</p>
+<p>For startup problems, check <code>%LOCALAPPDATA%\MW5Mercs\Saved\C3Voice\lifecycle.log</code>. You can also <a href="./support.html#reports">save a diagnostic report</a> and <a href="./support.html#discord">ask for help on Discord</a>.</p>
 </section>
-                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./orders.html" rel="prev">&larr; Voice orders</a><a class="lo-next" href="./index.html" rel="next">Overview &rarr;</a></nav>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./controls.html" rel="prev">&larr; ECM and orders menu</a><a class="lo-next" href="./support.html" rel="next">Privacy and support &rarr;</a></nav>
                 <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
             </article>
         </main>

@@ -1,0 +1,200 @@
+{
+  "requirements": [
+    "Compatibility",
+    "Co-op",
+    "Requirements",
+    "Windows"
+  ],
+  "install": [
+    "Install",
+    "Mod folder",
+    "Mods menu"
+  ],
+  "test": [
+    "First test",
+    "Left Alt",
+    "Push-to-talk",
+    "Timing"
+  ],
+  "wording": [
+    "Alternate wording",
+    "English",
+    "Natural speech",
+    "Phrasing",
+    "Recognition"
+  ],
+  "limits": [
+    "Combined orders",
+    "Corrections",
+    "Repeats"
+  ],
+  "lance": [
+    "All units",
+    "Everyone",
+    "Lance",
+    "Squad"
+  ],
+  "slots": [
+    "AI Pilot",
+    "Alpha One",
+    "Alpha Two",
+    "Alpha Three",
+    "Alpha Four",
+    "Slot numbers"
+  ],
+  "names": [
+    "Callsigns",
+    "Duplicate names",
+    "Pilot names"
+  ],
+  "follow": [
+    "Follow",
+    "Formation",
+    "Recall",
+    "Regroup"
+  ],
+  "stop": [
+    "Halt",
+    "Hold position",
+    "Stay put",
+    "Stop moving"
+  ],
+  "terrain": [
+    "Crosshair movement",
+    "Ground",
+    "Location",
+    "Move there",
+    "Terrain"
+  ],
+  "waypoint": [
+    "Checkpoint",
+    "HUD markers",
+    "Nav point",
+    "Numbered markers",
+    "Waypoints"
+  ],
+  "defend": [
+    "Charlie",
+    "Defend waypoint",
+    "Guard a place",
+    "Secure"
+  ],
+  "permission": [
+    "Attack alone",
+    "Cease fire",
+    "Fire at will",
+    "Hold fire",
+    "Stop shooting",
+    "Weapons free"
+  ],
+  "toggle": [
+    "Fire mode",
+    "Toggle fire"
+  ],
+  "lock": [
+    "Attack my target",
+    "Enemy selection",
+    "Lock",
+    "Selected target"
+  ],
+  "aim": [
+    "Aim assist",
+    "Attack that",
+    "Buildings",
+    "Crosshair",
+    "Reticle",
+    "Tank",
+    "Vehicles",
+    "VTOL"
+  ],
+  "family": [
+    "Atlas",
+    "Centurion",
+    "Chassis",
+    "Closest",
+    "Named targets",
+    "Nearest",
+    "UrbanMech"
+  ],
+  "variant": [
+    "IIC",
+    "Model codes",
+    "Variants",
+    "Warhammer"
+  ],
+  "next": [
+    "Another",
+    "Jenner",
+    "Next target",
+    "Switch targets"
+  ],
+  "selected": [
+    "Friendly selection",
+    "Guard",
+    "Protect",
+    "Selected friendly"
+  ],
+  "buddy": [
+    "Buddy",
+    "Escort by name",
+    "Escort by slot"
+  ],
+  "relieve": [
+    "Cancel escort",
+    "End escort",
+    "Recall an escort"
+  ],
+  "ecm": [
+    "Countermeasures",
+    "ECM"
+  ],
+  "close": [
+    "Cancel orders",
+    "Close menu",
+    "Dismiss",
+    "Lance selector"
+  ],
+  "startup": [
+    "Startup",
+    "No response",
+    "Audio",
+    "Hotkey"
+  ],
+  "microphone": [
+    "Microphone",
+    "MASC",
+    "Rebind",
+    "Input device"
+  ],
+  "missed": [
+    "Missed orders",
+    "Troubleshooting",
+    "Wrong target"
+  ],
+  "updates": [
+    "Remove",
+    "Uninstall",
+    "Update",
+    "Watcher"
+  ],
+  "privacy": [
+    "Command history",
+    "Local storage",
+    "Privacy",
+    "Recordings",
+    "Enable transcripts"
+  ],
+  "reports": [
+    "C3-Report",
+    "Diagnostics",
+    "Report ZIP",
+    "Transcripts"
+  ],
+  "discord": [
+    "Bug reports",
+    "Discord",
+    "Dwemer Dynamics",
+    "Feedback",
+    "Support"
+  ]
+}

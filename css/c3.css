@@ -1,0 +1,63 @@
+/* C3 uses the shared guide navigation and search controls. */
+.c3-theme .reign-search { margin-bottom: 1.5rem; }
+.c3-theme .reign-search :is(label, p), .c3-theme .reign-result-meta {
+    display: block; margin: .35rem 0; font-size: .82rem; color: var(--lo-muted);
+}
+.c3-theme .reign-search-row, .c3-theme .alphabet, .c3-theme .phrases {
+    display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem;
+}
+.c3-theme input, .c3-theme .lo-article button {
+    background: var(--lo-raise); color: var(--lo-text); padding: .6rem .85rem;
+    border: 1px solid var(--lo-line2); border-radius: 4px; font: inherit;
+}
+.c3-theme input { flex: 1 1 12rem; min-width: 0; }
+.c3-theme .lo-article button { color: var(--lo-accent); cursor: pointer; }
+.c3-theme .lo-article button:hover { border-color: currentColor; }
+.c3-theme .alphabet a { padding: .5rem; }
+.c3-theme .index-letter { scroll-margin-top: 5rem; }
+.c3-theme .index-letter ul { columns: 14rem; list-style: none; padding: 0; }
+.c3-theme .index-letter li { break-inside: avoid; margin-bottom: .55rem; }
+.c3-theme #reign-results { padding-left: 1.4rem; }
+.c3-theme #reign-results h2 { font-size: 1.2rem; margin: .25rem 0; }
+.c3-theme mark { background: var(--lo-accent); color: #111; }
+.c3-theme .hint, .c3-theme blockquote, .c3-theme .reminder {
+    padding: .8rem 1rem; border-left: 2px solid var(--lo-accent); margin: 1rem 0; background: var(--lo-raise);
+}
+.c3-theme .orders > div, .c3-theme .row {
+    display: grid; grid-template-columns: 1fr 2fr; gap: 1rem;
+    padding: .7rem 0; border-bottom: 1px solid var(--lo-line2);
+}
+.c3-theme .row { grid-template-columns: 1fr 1fr; text-decoration: none; }
+.c3-theme .row span { color: var(--lo-text); }
+.c3-theme .row:hover q { text-decoration: underline; }
+.c3-theme .orders dt { font-weight: 600; }
+.c3-theme .orders dd, .c3-theme .diagram { margin: 0; }
+.c3-theme :is(.parts, .slots, .timing, .targets) {
+    display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0;
+}
+.c3-theme :is(.parts, .slots, .timing, .targets) > *, .c3-theme .phrases q {
+    background: var(--lo-raise); padding: .55rem .8rem; border-radius: 4px; color: var(--lo-accent);
+}
+.c3-theme :is(.parts, .slots, .timing, .targets) > * { flex: 1 1 7rem; }
+.c3-theme :is(.slots, .timing, .targets) b, .c3-theme .lo-section small, .c3-theme .timing span {
+    display: block; font-size: .85rem; color: var(--lo-muted);
+}
+.c3-theme .targets svg { width: 3rem; fill: none; stroke: currentColor; stroke-width: 3; }
+.c3-theme kbd { font: 600 1em var(--lo-mono); }
+@media screen and (max-width: 600px) {
+    .c3-theme .orders > div, .c3-theme .row { grid-template-columns: 1fr; gap: .2rem; }
+}
+@media print {
+    .c3-theme .reign-search, .c3-theme .lo-article button, .c3-card .lo-standfirst,
+    .c3-card .lo-footer { display: none; }
+    .c3-card, .c3-card .lo-article * {
+        color: black !important; background: white !important; font: 10pt/1.2 sans-serif;
+        margin: 0 !important; padding: 0 !important; border: 0 !important;
+    }
+    .c3-card .lo-article h1 { font: bold 16pt/1.2 sans-serif; }
+    .c3-card .lo-article h1::before { content: "C3 · "; }
+    .c3-card .lo-section h2 { font: bold 11pt/1.6 sans-serif; }
+    .c3-card .lo-section a.row { text-decoration: none; }
+    .c3-card .row q { font-weight: bold; }
+    .c3-card .lo-article .reminder { margin-top: 6pt !important; }
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Choose a target | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Your selected enemy and the one under your crosshair can be different. Choose the phrase that matches the one you mean.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a></li>
+<li><a class="lo-item" href="./topics.html"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
+</ul>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><a class="lo-item" href="./pilots.html"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a></li>
+<li><a class="lo-item" href="./movement.html"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./targets.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Choose a target sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#lock">Your lock and your crosshair can differ</a></li>
+<li><a href="#aim">Point at a hostile</a></li>
+</ol></li>
+<li><a class="lo-item" href="./chassis.html"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+<li><a class="lo-item" href="./support.html"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<header class="lo-intro">
+<h1>Choose a target</h1>
+<p class="lo-standfirst">Your selected enemy and the one under your crosshair can be different. Choose the phrase that matches the one you mean.</p>
+</header>
+<section class="lo-section topic" id="lock" tabindex="-1">
+<h2>Your lock and your crosshair can differ</h2>
+<p>Select a hostile in MW5 and keep it selected until release. <q>Attack my target</q> assigns that enemy even if you are looking at another one. <q>Engage my target</q>, <q>Attack my lock</q> and <q>Attack target</q> use the same selection.</p>
+<figure class="diagram"><figcaption>Example   /   Hunchback selected, Atlas in the crosshair</figcaption>
+<div class="targets"><div><svg aria-hidden="true" viewBox="0 0 80 64"><path d="M23 8H9v15M57 8h14v15M9 41v15h14M71 41v15H57"></path><path d="M40 16l16 16-16 16-16-16z"></path></svg><div><small>Selected enemy</small><b>Hunchback</b><q>Attack my target</q></div></div>
+<div><svg aria-hidden="true" viewBox="0 0 80 64"><circle cx="40" cy="32" r="21"></circle><path d="M40 2v18M40 44v18M10 32h18M52 32h18"></path><circle cx="40" cy="32" r="2"></circle></svg><div><small>Under the crosshair</small><b>Atlas</b><q>Attack that</q></div></div></div></figure>
+<p>To send only one pilot, say <q>Alpha Two, attack my target</q>. If you lose the hostile selection, select it again and retry. To recall the pilot, use <q>Alpha Two, follow me</q>.</p>
+</section>
+<section class="lo-section topic" id="aim" tabindex="-1">
+<h2>Point at a hostile</h2>
+<dl class="orders"><div><dt>Crosshair only</dt><dd><q>Attack that</q> or <q>Attack that thing</q> requires a visible enemy directly under the crosshair at release. An empty crosshair gives no target.</dd></div><div><dt>Crosshair first, then lock</dt><dd><q>Attack that target</q> or <q>Attack the target</q> prefers the visible hostile under the crosshair. Only an empty crosshair allows your selected hostile as a fallback. A friendly in the way blocks it.</dd></div><div><dt>Direct ’Mech only</dt><dd><q>Attack the mech under my crosshair</q> or <q>Attack the mech under my reticle</q> requires an enemy ’Mech directly under the center.</dd></div><div><dt>A little leeway</dt><dd><q>Attack that mech</q> or <q>Hit that mech</q> prefers a direct match. With a clear crosshair, C3 can pick a visible ’Mech very close to the center of your screen. A friendly or another unit under the crosshair blocks this help.</dd></div><div><dt>Vehicle or VTOL</dt><dd><q>Attack that vehicle</q> or <q>Attack that tank</q> requires a direct hostile vehicle under the crosshair. The game groups tanks and VTOLs together.</dd></div><div><dt>Building</dt><dd><q>Attack that building</q> or <q>Attack that structure</q> requires a targetable hostile building directly under the crosshair. Ordinary scenery won’t work.</dd></div></dl><aside class="hint"><b>One word changes the choice.</b> <q>Attack target</q> follows the lock. <q>Attack the target</q> tries the crosshair first. When you want the lock, <q>Attack my target</q> is clearer.</aside>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./fire.html" rel="prev">&larr; Fire control</a><a class="lo-next" href="./chassis.html" rel="next">Chassis and variants &rarr;</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

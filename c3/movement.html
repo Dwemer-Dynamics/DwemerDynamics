@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Move, stop and regroup | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Send your pilots to open ground or a waypoint, leave one behind or call everyone back.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a></li>
+<li><a class="lo-item" href="./topics.html"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
+</ul>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><a class="lo-item" href="./pilots.html"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./movement.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Movement sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#follow">Bring them back to you</a></li>
+<li><a href="#stop">Stop where they are</a></li>
+<li><a href="#terrain">Send pilots to a spot you can see</a></li>
+<li><a href="#waypoint">Send pilots to a mission waypoint</a></li>
+<li><a href="#defend">Defend a waypoint</a></li>
+</ol></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><a class="lo-item" href="./targets.html"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a></li>
+<li><a class="lo-item" href="./chassis.html"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+<li><a class="lo-item" href="./support.html"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<header class="lo-intro">
+<h1>Move, stop and regroup</h1>
+<p class="lo-standfirst">Send your pilots to open ground or a waypoint, leave one behind or call everyone back.</p>
+</header>
+<section class="lo-section topic" id="follow" tabindex="-1">
+<h2>Bring them back to you</h2>
+<div class="phrases"><q>Form on me</q> <q>Follow me</q> <q>Regroup</q> <q>Fall in</q></div><p>MW5 tells the addressed pilots to rejoin and follow your ’Mech. <q>Come on back to me</q> and <q>Stick with me</q> work too. Use a slot to recall just one pilot from a move, attack or escort. <q>Alpha Two, regroup</q> leaves the others on their jobs.</p>
+</section>
+<section class="lo-section topic" id="stop" tabindex="-1">
+<h2>Stop where they are</h2>
+<div class="phrases"><q>Hold position</q> <q>Stop</q> <q>Hold your ground</q> <q>Stay put</q></div><p>Each addressed pilot gets their own current spot on reachable ground. They stay where <em>they</em> are, even when you move away. C3 leaves their firing permission alone.</p>
+<p>Call <q>Follow me</q> to bring them back or issue a new move order. To stop shooting as well, use a separate <q>Hold fire</q> call.</p>
+</section>
+<section class="lo-section topic" id="terrain" tabindex="-1">
+<h2>Send pilots to a spot you can see</h2>
+<div class="phrases"><q>Move where I’m pointing</q> <q>Go to this location</q> <q>Move to my crosshair</q> <q>Go there</q></div><p>Put the center of the crosshair on open, reachable ground and keep it there as you release the key. <q>Alpha Two, move there</q> sends only slot two. The game needs a place a ’Mech can walk to.</p>
+<p>A unit, a wall, the sky or an unreachable slope can block the order. Try a nearby patch of flatter ground. Use <q>Hold position</q> to stop each pilot short or <q>Form on me</q> to call them back.</p>
+</section>
+<section class="lo-section topic" id="waypoint" tabindex="-1">
+<h2>Send pilots to a mission waypoint</h2>
+<div class="phrases"><q>Go to Alpha</q> <q>Proceed to waypoint Bravo</q> <q>Go to waypoint Charlie</q></div><p>Use the radio name of an active waypoint on your cockpit display (HUD). You can look elsewhere while you speak. C3 assigns names from Alpha through Zulu, then numbers from 27 onward. A mission objective’s full title is not its radio name.</p><dl class="orders"><div><dt>Letter names</dt><dd><q>Head checkpoint Alpha</q>, <q>Proceed to nav Charlie</q> and the short call <q>Nav Charlie</q> use the named marker.</dd></div><div><dt>Standard nav points</dt><dd>Markers 1 through 8 usually correspond to Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf and Hotel. For the seventh, try <q>Go to waypoint Golf</q>.</dd></div><div><dt>Later numbers</dt><dd>Only if a marker has the radio label 27, say <q>Go to nav two seven</q> or <q>Go to waypoint twenty seven</q>.</dd></div></dl><p><q>Alpha Three, go to waypoint Charlie</q> sends slot three there without asking for a fire change. A missing, inactive or duplicate marker can prevent the move. Point to nearby ground instead if you can see it.</p>
+</section>
+<section class="lo-section topic" id="defend" tabindex="-1">
+<h2>Defend a waypoint</h2>
+<div class="phrases"><q>Defend waypoint Charlie</q> <q>Go defend Alpha</q> <q>Hold checkpoint Bravo</q></div><p>Defense combines a move to an active marker with <strong>weapons free</strong>. The pilots can engage on the way. Use <q>Alpha Three, defend waypoint Charlie</q> to send just slot three.</p>
+<p>For a quiet approach, give <q>Hold fire</q> and then <q>Go to waypoint Charlie</q> on separate presses. To leave the defense, give a new movement order. If you want them to stop firing, also say <q>Hold fire</q>.</p><aside class="hint"><b>Two Charlies?</b> A pilot and a waypoint can share a name. <q>Escort Charlie</q> means the pilot. <q>Defend waypoint Charlie</q> means the place. A vague request to cover Charlie can be skipped.</aside>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./pilots.html" rel="prev">&larr; Choose a pilot</a><a class="lo-next" href="./fire.html" rel="next">Fire control &rarr;</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

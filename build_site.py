@@ -117,7 +117,7 @@ def rewrite_url(url, page, pages):
     target = clean_pages.get("/" + target.rstrip("/") + "/", target)
     path = clean_path(target) if target in pages else "/" + target
     query = parts.query
-    if target in ("js/guide-outline.js", "js/javascript.js", "js/reign-search.js", "css/reign.css",
+    if target in ("js/guide-outline.js", "js/javascript.js", "js/reign-search.js", "css/reign.css", "css/c3.css",
                   "js/mod-browser.js", "css/mod-browser.css"):
         version = hashlib.sha256((ROOT / target).read_bytes()).hexdigest()[:12]
         query = urlencode([(k, v) for k, v in parse_qsl(query, keep_blank_values=True) if k != "v"]
@@ -230,7 +230,7 @@ def validate(out):
     return errors, missing_anchors
 
 
-class ReignTopics(HTMLParser):
+class GuideTopics(HTMLParser):
     """Read searchable topic text from the same HTML players read, without a second prose source."""
 
     def __init__(self):
@@ -247,7 +247,7 @@ class ReignTopics(HTMLParser):
         attrs = dict(attrs)
         if attrs.get("id"):
             if attrs["id"] in self.ids:
-                raise ValueError("Duplicate Reign ID: " + attrs["id"])
+                raise ValueError("Duplicate guide ID: " + attrs["id"])
             self.ids.add(attrs["id"])
         if tag == "h1":
             self.title_tag = "h1"
@@ -284,21 +284,21 @@ class ReignTopics(HTMLParser):
                 self.topic = None
 
 
-def build_reign_search(out, pages):
+def build_guide_search(out, pages, guide):
     """Generate clean topic URLs and fail the build if aliases or topic IDs have drifted."""
-    aliases = json.loads((ROOT / "data/reign-aliases.json").read_text(encoding="utf-8"))
+    aliases = json.loads((ROOT / f"data/{guide}-aliases.json").read_text(encoding="utf-8"))
     records, seen = [], set()
-    for page in sorted(p for p in pages if p.startswith("reign/")):
-        parser = ReignTopics()
+    for page in sorted(p for p in pages if p.startswith(guide + "/")):
+        parser = GuideTopics()
         parser.feed((ROOT / page).read_text(encoding="utf-8"))
         for topic in parser.topics:
             ident = topic["id"]
             if ident in seen:
-                raise ValueError("Duplicate Reign topic: " + ident)
+                raise ValueError(f"Duplicate {guide} topic: " + ident)
             seen.add(ident)
             names = aliases.get(ident)
             if not isinstance(names, list) or not all(isinstance(name, str) for name in names):
-                raise ValueError("Missing or invalid Reign aliases: " + ident)
+                raise ValueError(f"Missing or invalid {guide} aliases: " + ident)
             records.append({
                 "id": ident, "url": clean_path(page) + "#" + quote(ident),
                 "title": " ".join(topic["title"]).strip(),
@@ -307,8 +307,8 @@ def build_reign_search(out, pages):
                 "aliases": names, "preview": topic["preview"],
             })
     if seen != set(aliases):
-        raise ValueError("Reign alias/topic mismatch: " + ", ".join(sorted(set(aliases) ^ seen)))
-    (out / "data/reign-search.json").write_text(
+        raise ValueError(f"{guide} alias/topic mismatch: " + ", ".join(sorted(set(aliases) ^ seen)))
+    (out / f"data/{guide}-search.json").write_text(
         json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
@@ -342,7 +342,8 @@ def build(out):
             legacy = out / rel
             legacy.write_text(legacy_page(rel, title.group(1).strip() if title else "Dwemer Dynamics"),
                               encoding="utf-8", newline="")
-    build_reign_search(out, pages)
+    build_guide_search(out, pages, "reign")
+    build_guide_search(out, pages, "c3")
     check_mod_catalog(out)
     return pages
 

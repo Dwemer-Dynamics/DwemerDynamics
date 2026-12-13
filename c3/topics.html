@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Search and A–Z | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Find an order by what you want a pilot to do or by the words you remember.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a></li>
+<li><a class="lo-item" href="./topics.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
+</ul>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><a class="lo-item" href="./pilots.html"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a></li>
+<li><a class="lo-item" href="./movement.html"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><a class="lo-item" href="./targets.html"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a></li>
+<li><a class="lo-item" href="./chassis.html"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+<li><a class="lo-item" href="./support.html"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+<header class="lo-intro">
+<h1>Search and A–Z</h1>
+<p class="lo-standfirst">Find an order by what you want a pilot to do or by the words you remember.</p>
+</header>
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<p id="reign-search-status" role="status" aria-live="polite" aria-atomic="true"></p>
+<ol id="reign-results"></ol>
+<h2>A–Z topic index</h2>
+<nav class="alphabet" aria-label="Jump to a letter"><a href="#index-A">A</a><a href="#index-B">B</a><a href="#index-C">C</a><a href="#index-D">D</a><a href="#index-E">E</a><a href="#index-F">F</a><a href="#index-G">G</a><a href="#index-H">H</a><a href="#index-I">I</a><a href="#index-J">J</a><a href="#index-L">L</a><a href="#index-M">M</a><a href="#index-N">N</a><a href="#index-O">O</a><a href="#index-P">P</a><a href="#index-R">R</a><a href="#index-S">S</a><a href="#index-T">T</a><a href="#index-U">U</a><a href="#index-V">V</a><a href="#index-W">W</a></nav>
+<section class="index-letter" id="index-A"><h2>A</h2>
+<ul>
+<li><a href="./pilots.html#slots">AI Pilot</a></li>
+<li><a href="./targets.html#aim">Aim assist</a></li>
+<li><a href="./pilots.html#lance">All units</a></li>
+<li><a href="./pilots.html#slots">Alpha Four</a></li>
+<li><a href="./pilots.html#slots">Alpha One</a></li>
+<li><a href="./pilots.html#slots">Alpha Three</a></li>
+<li><a href="./pilots.html#slots">Alpha Two</a></li>
+<li><a href="./radio.html#wording">Alternate wording</a></li>
+<li><a href="./chassis.html#next">Another</a></li>
+<li><a href="./chassis.html#family">Atlas</a></li>
+<li><a href="./fire.html#permission">Attack alone</a></li>
+<li><a href="./targets.html#lock">Attack my target</a></li>
+<li><a href="./targets.html#aim">Attack that</a></li>
+<li><a href="./troubleshooting.html#startup">Audio</a></li>
+</ul></section>
+<section class="index-letter" id="index-B"><h2>B</h2>
+<ul>
+<li><a href="./escort.html#buddy">Buddy</a></li>
+<li><a href="./support.html#discord">Bug reports</a></li>
+<li><a href="./targets.html#aim">Buildings</a></li>
+</ul></section>
+<section class="index-letter" id="index-C"><h2>C</h2>
+<ul>
+<li><a href="./support.html#reports">C3-Report</a></li>
+<li><a href="./pilots.html#names">Callsigns</a></li>
+<li><a href="./escort.html#relieve">Cancel escort</a></li>
+<li><a href="./controls.html#close">Cancel orders</a></li>
+<li><a href="./fire.html#permission">Cease fire</a></li>
+<li><a href="./chassis.html#family">Centurion</a></li>
+<li><a href="./movement.html#defend">Charlie</a></li>
+<li><a href="./chassis.html#family">Chassis</a></li>
+<li><a href="./movement.html#waypoint">Checkpoint</a></li>
+<li><a href="./controls.html#close">Close menu</a></li>
+<li><a href="./chassis.html#family">Closest</a></li>
+<li><a href="./index.html#requirements">Co-op</a></li>
+<li><a href="./radio.html#limits">Combined orders</a></li>
+<li><a href="./support.html#privacy">Command history</a></li>
+<li><a href="./index.html#requirements">Compatibility</a></li>
+<li><a href="./radio.html#limits">Corrections</a></li>
+<li><a href="./controls.html#ecm">Countermeasures</a></li>
+<li><a href="./targets.html#aim">Crosshair</a></li>
+<li><a href="./movement.html#terrain">Crosshair movement</a></li>
+</ul></section>
+<section class="index-letter" id="index-D"><h2>D</h2>
+<ul>
+<li><a href="./movement.html#defend">Defend waypoint</a></li>
+<li><a href="./support.html#reports">Diagnostics</a></li>
+<li><a href="./support.html#privacy">Disable transcripts</a></li>
+<li><a href="./support.html#discord">Discord</a></li>
+<li><a href="./controls.html#close">Dismiss</a></li>
+<li><a href="./pilots.html#names">Duplicate names</a></li>
+<li><a href="./support.html#discord">Dwemer Dynamics</a></li>
+</ul></section>
+<section class="index-letter" id="index-E"><h2>E</h2>
+<ul>
+<li><a href="./controls.html#ecm">ECM</a></li>
+<li><a href="./escort.html#relieve">End escort</a></li>
+<li><a href="./targets.html#lock">Enemy selection</a></li>
+<li><a href="./radio.html#wording">English</a></li>
+<li><a href="./escort.html#buddy">Escort by name</a></li>
+<li><a href="./escort.html#buddy">Escort by slot</a></li>
+<li><a href="./pilots.html#lance">Everyone</a></li>
+</ul></section>
+<section class="index-letter" id="index-F"><h2>F</h2>
+<ul>
+<li><a href="./support.html#discord">Feedback</a></li>
+<li><a href="./fire.html#permission">Fire at will</a></li>
+<li><a href="./fire.html#toggle">Fire mode</a></li>
+<li><a href="./installation.html#test">First test</a></li>
+<li><a href="./movement.html#follow">Follow</a></li>
+<li><a href="./movement.html#follow">Formation</a></li>
+<li><a href="./escort.html#selected">Friendly selection</a></li>
+</ul></section>
+<section class="index-letter" id="index-G"><h2>G</h2>
+<ul>
+<li><a href="./movement.html#terrain">Ground</a></li>
+<li><a href="./escort.html#selected">Guard</a></li>
+<li><a href="./movement.html#defend">Guard a place</a></li>
+</ul></section>
+<section class="index-letter" id="index-H"><h2>H</h2>
+<ul>
+<li><a href="./movement.html#stop">Halt</a></li>
+<li><a href="./fire.html#permission">Hold fire</a></li>
+<li><a href="./movement.html#stop">Hold position</a></li>
+<li><a href="./troubleshooting.html#startup">Hotkey</a></li>
+<li><a href="./movement.html#waypoint">HUD markers</a></li>
+</ul></section>
+<section class="index-letter" id="index-I"><h2>I</h2>
+<ul>
+<li><a href="./chassis.html#variant">IIC</a></li>
+<li><a href="./troubleshooting.html#startup">Input device</a></li>
+<li><a href="./installation.html#install">Install</a></li>
+</ul></section>
+<section class="index-letter" id="index-J"><h2>J</h2>
+<ul>
+<li><a href="./chassis.html#next">Jenner</a></li>
+</ul></section>
+<section class="index-letter" id="index-L"><h2>L</h2>
+<ul>
+<li><a href="./pilots.html#lance">Lance</a></li>
+<li><a href="./controls.html#close">Lance selector</a></li>
+<li><a href="./installation.html#test">Left Alt</a></li>
+<li><a href="./support.html#privacy">Local storage</a></li>
+<li><a href="./movement.html#terrain">Location</a></li>
+<li><a href="./targets.html#lock">Lock</a></li>
+</ul></section>
+<section class="index-letter" id="index-M"><h2>M</h2>
+<ul>
+<li><a href="./troubleshooting.html#startup">MASC</a></li>
+<li><a href="./index.html#requirements">Microphone</a></li>
+<li><a href="./troubleshooting.html#missed">Missed orders</a></li>
+<li><a href="./installation.html#install">Mod folder</a></li>
+<li><a href="./chassis.html#variant">Model codes</a></li>
+<li><a href="./installation.html#install">Mods menu</a></li>
+<li><a href="./movement.html#terrain">Move there</a></li>
+</ul></section>
+<section class="index-letter" id="index-N"><h2>N</h2>
+<ul>
+<li><a href="./chassis.html#family">Named targets</a></li>
+<li><a href="./radio.html#wording">Natural speech</a></li>
+<li><a href="./movement.html#waypoint">Nav point</a></li>
+<li><a href="./chassis.html#family">Nearest</a></li>
+<li><a href="./chassis.html#next">Next target</a></li>
+<li><a href="./troubleshooting.html#startup">No response</a></li>
+<li><a href="./movement.html#waypoint">Numbered markers</a></li>
+</ul></section>
+<section class="index-letter" id="index-O"><h2>O</h2>
+<ul>
+<li><a href="./support.html#privacy">Opt out of transcript capture</a></li>
+</ul></section>
+<section class="index-letter" id="index-P"><h2>P</h2>
+<ul>
+<li><a href="./radio.html#wording">Phrasing</a></li>
+<li><a href="./pilots.html#names">Pilot names</a></li>
+<li><a href="./support.html#privacy">Privacy</a></li>
+<li><a href="./escort.html#selected">Protect</a></li>
+<li><a href="./installation.html#test">Push-to-talk</a></li>
+</ul></section>
+<section class="index-letter" id="index-R"><h2>R</h2>
+<ul>
+<li><a href="./troubleshooting.html#startup">Rebind</a></li>
+<li><a href="./movement.html#follow">Recall</a></li>
+<li><a href="./escort.html#relieve">Recall an escort</a></li>
+<li><a href="./radio.html#wording">Recognition</a></li>
+<li><a href="./support.html#privacy">Recordings</a></li>
+<li><a href="./movement.html#follow">Regroup</a></li>
+<li><a href="./installation.html#updates">Remove</a></li>
+<li><a href="./radio.html#limits">Repeats</a></li>
+<li><a href="./support.html#reports">Report ZIP</a></li>
+<li><a href="./index.html#requirements">Requirements</a></li>
+<li><a href="./targets.html#aim">Reticle</a></li>
+</ul></section>
+<section class="index-letter" id="index-S"><h2>S</h2>
+<ul>
+<li><a href="./movement.html#defend">Secure</a></li>
+<li><a href="./escort.html#selected">Selected friendly</a></li>
+<li><a href="./targets.html#lock">Selected target</a></li>
+<li><a href="./pilots.html#slots">Slot numbers</a></li>
+<li><a href="./pilots.html#lance">Squad</a></li>
+<li><a href="./troubleshooting.html#startup">Startup</a></li>
+<li><a href="./movement.html#stop">Stay put</a></li>
+<li><a href="./movement.html#stop">Stop moving</a></li>
+<li><a href="./fire.html#permission">Stop shooting</a></li>
+<li><a href="./support.html#discord">Support</a></li>
+<li><a href="./chassis.html#next">Switch targets</a></li>
+</ul></section>
+<section class="index-letter" id="index-T"><h2>T</h2>
+<ul>
+<li><a href="./targets.html#aim">Tank</a></li>
+<li><a href="./movement.html#terrain">Terrain</a></li>
+<li><a href="./installation.html#test">Timing</a></li>
+<li><a href="./fire.html#toggle">Toggle fire</a></li>
+<li><a href="./support.html#reports">Transcripts</a></li>
+<li><a href="./troubleshooting.html#missed">Troubleshooting</a></li>
+</ul></section>
+<section class="index-letter" id="index-U"><h2>U</h2>
+<ul>
+<li><a href="./installation.html#updates">Uninstall</a></li>
+<li><a href="./installation.html#updates">Update</a></li>
+<li><a href="./chassis.html#family">UrbanMech</a></li>
+</ul></section>
+<section class="index-letter" id="index-V"><h2>V</h2>
+<ul>
+<li><a href="./chassis.html#variant">Variants</a></li>
+<li><a href="./targets.html#aim">Vehicles</a></li>
+<li><a href="./targets.html#aim">VTOL</a></li>
+</ul></section>
+<section class="index-letter" id="index-W"><h2>W</h2>
+<ul>
+<li><a href="./chassis.html#variant">Warhammer</a></li>
+<li><a href="./installation.html#updates">Watcher</a></li>
+<li><a href="./movement.html#waypoint">Waypoints</a></li>
+<li><a href="./fire.html#permission">Weapons free</a></li>
+<li><a href="./radio.html#wording">Word recognition</a></li>
+<li><a href="./index.html#requirements">Windows</a></li>
+<li><a href="./troubleshooting.html#missed">Wrong target</a></li>
+</ul></section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./orders.html" rel="prev">&larr; Quick order card</a><a class="lo-next" href="./radio.html" rel="next">How to speak &rarr;</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

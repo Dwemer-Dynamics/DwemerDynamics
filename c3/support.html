@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy and support | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Check what C3 saves on your PC and review a diagnostic report before sharing it.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a></li>
+<li><a class="lo-item" href="./topics.html"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
+</ul>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><a class="lo-item" href="./pilots.html"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a></li>
+<li><a class="lo-item" href="./movement.html"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><a class="lo-item" href="./targets.html"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a></li>
+<li><a class="lo-item" href="./chassis.html"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./support.html" aria-current="page"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Privacy and support sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#privacy">What stays on your PC</a></li>
+<li><a href="#reports">Save a one-click diagnostic report</a></li>
+<li><a href="#discord">Ask for help on Discord</a></li>
+</ol></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<header class="lo-intro">
+<h1>Privacy and support</h1>
+<p class="lo-standfirst">Check what C3 saves on your PC and review a diagnostic report before sharing it.</p>
+</header>
+<section class="lo-section topic" id="privacy" tabindex="-1">
+<h2>What stays on your PC</h2>
+<p>C3 recognizes speech locally. In 0.1.6, saving recognized orders as text is off by default. C3 does not upload your calls.</p>
+<p>If support asks for a transcript, close the game. Open the installed <code>MechWarriorC3</code> folder, type <kbd>cmd</kbd> in the File Explorer address bar and press Enter. Run <code>Speech\C3.Lifecycle.exe diagnostics enable</code> and restart the game.</p>
+<p>To stop saving text, close the game and run <code>Speech\C3.Lifecycle.exe diagnostics disable</code> from the same folder. Restart the game. Existing files can remain in <code>%LOCALAPPDATA%\MW5Mercs\Saved\C3Voice</code>.</p>
+</section>
+<section class="lo-section topic" id="reports" tabindex="-1">
+<h2>Save a one-click diagnostic report</h2>
+<p>Open <code>MW5Mercs\Mods\MechWarriorC3</code> and double-click <b>C3 Diagnostics.cmd</b>. Windows may hide the <code>.cmd</code> ending.</p>
+<p>Look for the <b>C3-Report</b> ZIP on your desktop. Open it and review <code>diagnostics.txt</code>. The standard report excludes recordings, transcripts and battle snapshots.</p>
+<p>If you enabled text capture and want to include the words C3 heard, run <code>Speech\C3.Lifecycle.exe diagnostics collect --include-transcripts</code> from the installed <code>MechWarriorC3</code> folder. Check for earlier calls before sharing.</p>
+<p>Creating a report never sends it. You choose whether to attach it.</p>
+</section>
+<section class="lo-section topic" id="discord" tabindex="-1">
+<h2>Ask for help on Discord</h2>
+<p>Join <a href="https://discord.gg/NDn9qud2ug" rel="noopener noreferrer" target="_blank">Dwemer Dynamics</a> with the invite <strong>discord.gg/NDn9qud2ug</strong>. Already a member? Open <a href="https://discord.com/channels/1109612896482246826/1578193567757901935" rel="noopener noreferrer" target="_blank">#😾c3-mechwarrior</a> for questions, feedback and bug reports. These two links need internet access.</p>
+<p>Give your C3 version, the words you said, which pilot you meant, what you had selected or under the crosshair, and what happened instead. Include the approximate time and attach the reviewed ZIP only if you’re comfortable.</p>
+<blockquote>I’m on 0.1.6. I said <q>Alpha Two, attack my target</q> with a Hunchback selected and an Atlas under the crosshair. I expected slot two to go after the Hunchback, but the pilot kept following me.</blockquote>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./troubleshooting.html" rel="prev">&larr; Troubleshooting</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

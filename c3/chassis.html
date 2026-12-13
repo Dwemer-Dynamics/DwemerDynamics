@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Call out a ’Mech by name | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Name a chassis, narrow it down to a variant or switch to another visible match.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a></li>
+<li><a class="lo-item" href="./topics.html"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
+</ul>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><a class="lo-item" href="./pilots.html"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a></li>
+<li><a class="lo-item" href="./movement.html"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><a class="lo-item" href="./targets.html"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./chassis.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Chassis and variants sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#family">When you can see the chassis</a></li>
+<li><a href="#variant">Narrow the variant</a></li>
+<li><a href="#next">Switch to another matching enemy</a></li>
+</ol></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+<li><a class="lo-item" href="./support.html"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<header class="lo-intro">
+<h1>Call out a ’Mech by name</h1>
+<p class="lo-standfirst">Name a chassis, narrow it down to a variant or switch to another visible match.</p>
+</header>
+<section class="lo-section topic" id="family" tabindex="-1">
+<h2>When you can see the chassis</h2>
+<p>The chassis is the ’Mech family name, such as Centurion. A named order needs a living, visible enemy of that family. A radar contact alone may be hidden. A different locked enemy won’t take its place.</p><dl class="orders"><div><dt>Nearest by default</dt><dd><q>Attack the Centurion</q> or <q>Engage the Centurion</q> normally chooses the nearest visible match across variants.</dd></div><div><dt>Favor the one in sight</dt><dd><q>Attack that Centurion</q> favors a matching ’Mech directly under your crosshair. If there’s no direct match, another visible Centurion can still qualify.</dd></div><div><dt>Insist on distance</dt><dd><q>Attack the nearest Centurion</q> or <q>Attack the closest Centurion</q> picks by range, even if a farther one is centered.</dd></div><div><dt>Use familiar words</dt><dd><q>Get this Atlas off me</q> can assign a visible Atlas. <q>Attack the Urbie</q> can match an UrbanMech. Use the full chassis name if the nickname fails.</dd></div></dl><aside class="hint"><b>Want one exact enemy?</b> Select it in MW5 and say <q>Attack my target</q>. If you mean whatever is directly under the crosshair, use <q>Attack that</q>.</aside>
+</section>
+<section class="lo-section topic" id="variant" tabindex="-1">
+<h2>Narrow the variant</h2>
+<p>Say <q>Attack the Warhammer two C</q> to ask for a Warhammer IIC. <q>Attack the closest Jenner IIC</q> limits the choice to that series. Dropping the series opens the search to the family.</p>
+<p>Exact model text can work, as in <q>Attack the Centurion CN9-A</q>, if C3 hears the code exactly as the game shows it. Spaces or a missing hyphen can spoil the match. In practice, say the chassis name or select the exact enemy and use your lock.</p>
+</section>
+<section class="lo-section topic" id="next" tabindex="-1">
+<h2>Switch to another matching enemy</h2>
+<div class="phrases"><q>Attack another Centurion</q> <q>Attack the next Centurion</q></div><p>At least two matching Centurions must still be visible. C3 starts with the last matching attack it successfully sent for all the pilots you addressed. If they have no shared match, it can use your matching lock. A missed call does not advance the choice.</p>
+<p>C3 steps through the matches by distance and wraps back to the first. If you have no starting match, select one or first say <q>Attack the nearest Centurion</q>. Then try the next call on a new press.</p><aside class="hint"><b>Jenner exception.</b> With several visible Jenners, <q>Attack that Jenner</q> can skip the previous assignment or lock and pick a different one. <q>Attack the nearest Jenner</q> asks for distance explicitly.</aside>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./targets.html" rel="prev">&larr; Choose a target</a><a class="lo-next" href="./escort.html" rel="next">Guard and escort &rarr;</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

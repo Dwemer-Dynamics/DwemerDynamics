@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Voice orders | MechWarrior 5: Mercenaries | Dwemer Dynamics</title>
-    <meta name="description" content="Hold Left Alt, say one order in English and release. Keep each recording to five seconds or less.">
+    <title>Quick order card | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Choose a row for more phrases and details. Print the card to keep beside your keyboard.">
     <link rel="icon" type="image/png" href="../img/c3/icon.png">
     <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
 </head>
-<body class="guide-outline c3-theme">
+<body class="guide-outline c3-theme c3-card">
     <script src="../js/guide-outline.js"></script>
     <div class="lo-progress" aria-hidden="true"></div>
     <a class="lo-skip" href="#lo-main">Skip to article</a>
@@ -30,18 +32,32 @@
 <ul aria-labelledby="lo-g-index">
 <li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
 <li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
-</ul>
-<p class="lo-group" id="lo-g-orders">Playing</p>
-<ul aria-labelledby="lo-g-orders">
-<li><div class="lo-current"><a class="lo-item" href="./orders.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🎙️</span>Voice orders</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Voice orders sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<li><div class="lo-current"><a class="lo-item" href="./orders.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Quick order card sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
 <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-<li><a href="#pilots">Choose who gets the order</a></li>
-<li><a href="#movement">Movement and waypoints</a></li>
-<li><a href="#targets">Selected target or crosshair?</a></li>
-<li><a href="#escort">Escort a friendly unit</a></li>
-<li><a href="#hold">Hold position or hold fire?</a></li>
+<li><a href="#pilots">Who gets the order?</a></li>
+<li><a href="#movement">Move the lance</a></li>
+<li><a href="#targets">Choose a target</a></li>
+<li><a href="#chassis">Call a chassis</a></li>
+<li><a href="#escort">Protect an ally</a></li>
+<li><a href="#hold">Fire and controls</a></li>
 </ol></li>
+<li><a class="lo-item" href="./topics.html"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
+</ul>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><a class="lo-item" href="./pilots.html"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a></li>
+<li><a class="lo-item" href="./movement.html"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><a class="lo-item" href="./targets.html"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a></li>
+<li><a class="lo-item" href="./chassis.html"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
 <li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+<li><a class="lo-item" href="./support.html"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a></li>
 </ul>
             <ul class="lo-ext" aria-label="Links">
                 <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
@@ -52,44 +68,64 @@
         </nav>
         <main class="lo-main" id="lo-main" tabindex="-1">
             <article class="lo-article content">
-                <header class="lo-intro">
-                    <h1>Voice orders</h1>
-                    <p class="lo-standfirst">Hold Left Alt, say one order in English and release. Keep each recording to five seconds or less.</p>
-                </header>
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<header class="lo-intro">
+<h1>Quick order card</h1>
+<p class="lo-standfirst">Choose a row for more phrases and details. Print the card to keep beside your keyboard.</p>
+</header>
+<button type="button" onclick="window.print()">Print quick order card</button>
 <section class="lo-section" id="pilots" tabindex="-1">
-<h2>Choose who gets the order</h2>
-<p>“Form on me” calls everyone back. “Alpha Two, follow me” calls only the pilot in slot two. “Follow me, Alpha Two” works too.</p>
-<p><b>Alpha One</b> is you. Use <b>Alpha Two</b>, <b>Alpha Three</b> or <b>Alpha Four</b> for your lancemates. You can also use a callsign. If two pilots sound alike or share a name, use the slot number.</p>
+<h2>Who gets the order?</h2>
+<p>Hold <kbd>Left Alt</kbd>, give one order in English and release within five seconds. Keep your selection or crosshair steady until release. Leave out the name for the whole lance or start with <b>Alpha Two</b>, <b>Alpha Three</b>, <b>Alpha Four</b> or a unique callsign.</p>
+<a class="row" href="./pilots.html#slots"><span>Call just slot two</span><q>Alpha Two, follow me</q></a>
 </section>
 <section class="lo-section" id="movement" tabindex="-1">
-<h2>Movement and waypoints</h2>
-<ul>
-<li><b>“Move where I’m pointing”</b> sends pilots to the ground under your crosshair. Pick a spot they can reach.</li>
-<li><b>“Go to waypoint Charlie”</b> sends pilots to an active mission marker. Say “waypoint” if a pilot is also called Charlie.</li>
-<li><b>“Defend waypoint Charlie”</b> sends pilots there and lets them fire.</li>
-<li><b>“Hold position”</b> stops each pilot where they are.</li>
-<li><b>“Regroup”</b> brings pilots back to follow you.</li>
-</ul>
+<h2>Move the lance</h2>
+<a class="row" href="./movement.html#follow"><span>Rejoin and follow</span><q>Form on me</q></a>
+<a class="row" href="./movement.html#stop"><span>Stop moving</span><q>Hold position</q></a>
+<a class="row" href="./movement.html#terrain"><span>Move to open ground</span><q>Move where I’m pointing</q></a>
+<a class="row" href="./movement.html#waypoint"><span>Go to a marker</span><q>Go to waypoint Charlie</q></a>
+<a class="row" href="./movement.html#defend"><span>Move and allow fire</span><q>Defend waypoint Charlie</q></a>
 </section>
 <section class="lo-section" id="targets" tabindex="-1">
-<h2>Selected target or crosshair?</h2>
-<p>Suppose you have one enemy selected and are looking at another. The wording tells C3 which one you mean.</p>
-<ul>
-<li><b>“Attack my target”</b> uses the enemy selected in the game.</li>
-<li><b>“Attack that”</b> uses the enemy under the crosshair.</li>
-<li><b>“Attack the nearest Jenner”</b> picks the closest visible match.</li>
-</ul>
-<p>“Attack” on its own lets pilots fire without assigning a specific target.</p>
+<h2>Choose a target</h2>
+<a class="row" href="./targets.html#lock"><span>Selected enemy</span><q>Attack my target</q></a>
+<a class="row" href="./targets.html#aim"><span>Direct crosshair hit</span><q>Attack that</q></a>
+<a class="row" href="./targets.html#aim"><span>Crosshair, then lock</span><q>Attack that target</q></a>
+<a class="row" href="./targets.html#aim"><span>Allow a nearby ’Mech</span><q>Attack that mech</q></a>
+<a class="row" href="./targets.html#aim"><span>Require a direct ’Mech hit</span><q>Attack the mech under my reticle</q></a>
+<a class="row" href="./targets.html#aim"><span>Vehicle or VTOL</span><q>Attack that vehicle</q></a>
+<a class="row" href="./targets.html#aim"><span>Hostile building</span><q>Attack that building</q></a>
+</section>
+<section class="lo-section" id="chassis" tabindex="-1">
+<h2>Call a chassis</h2>
+<a class="row" href="./chassis.html#family"><span>Nearest family match</span><q>Attack the Centurion</q></a>
+<a class="row" href="./chassis.html#family"><span>Favor the one under the crosshair</span><q>Attack that Centurion</q></a>
+<a class="row" href="./chassis.html#family"><span>Insist on distance</span><q>Attack the nearest Centurion</q></a>
+<a class="row" href="./chassis.html#variant"><span>Narrow the series</span><q>Attack the Warhammer two C</q></a>
+<a class="row" href="./chassis.html#next"><span>Next visible match</span><q>Attack another Centurion</q></a>
 </section>
 <section class="lo-section" id="escort" tabindex="-1">
-<h2>Escort a friendly unit</h2>
-<p>Select a friendly unit and say <b>“Alpha Two, guard”</b>. That pilot follows the friendly, responds to threats and returns to the escort. A new move, follow or attack order for Alpha Two replaces the escort.</p>
+<h2>Protect an ally</h2>
+<a class="row" href="./escort.html#selected"><span>Selected friendly</span><q>Protect my target</q></a>
+<a class="row" href="./escort.html#selected"><span>Send just slot two</span><q>Alpha Two, guard</q></a>
+<a class="row" href="./escort.html#buddy"><span>Guard another pilot</span><q>Alpha Four, escort Alpha Two</q></a>
+<a class="row" href="./escort.html#relieve"><span>Recall slot four</span><q>Alpha Four, follow me</q></a>
 </section>
 <section class="lo-section" id="hold" tabindex="-1">
-<h2>Hold position or hold fire?</h2>
-<p><b>“Hold position”</b> stops movement. <b>“Hold fire”</b> or <b>“Check your fire”</b> stops shooting. Say <b>“Go weapons hot”</b> to let pilots fire again.</p>
+<h2>Fire and controls</h2>
+<a class="row" href="./fire.html#permission"><span>Stop shooting</span><q>Hold fire</q></a>
+<a class="row" href="./fire.html#permission"><span>Allow fire</span><q>Weapons free</q></a>
+<a class="row" href="./fire.html#toggle"><span>Reverse each setting</span><q>Toggle fire mode</q></a>
+<a class="row" href="./controls.html#ecm"><span>Cycle fitted ECM</span><q>Cycle ECM</q></a>
+<a class="row" href="./controls.html#close"><span>Close menu only</span><q>Close lance orders</q></a>
 </section>
-                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./installation.html" rel="prev">&larr; Install and update</a><a class="lo-next" href="./troubleshooting.html" rel="next">Troubleshooting &rarr;</a></nav>
+<div class="reminder"><strong>Remember</strong>   <q>Attack</q> alone allows fire. <q>Cancel orders</q> only closes the menu. Use <q>Form on me</q> to recall pilots. A new order needs a new press.</div>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./installation.html" rel="prev">&larr; Install and update</a><a class="lo-next" href="./topics.html" rel="next">Search and A–Z &rarr;</a></nav>
                 <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
             </article>
         </main>

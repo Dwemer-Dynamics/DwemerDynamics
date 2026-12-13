@@ -1,4 +1,4 @@
-// Reign search is optional: reading pages and the topic directory work without it.
+// Guide search is optional: reading pages and the topic directory work without it.
 (function () {
     "use strict";
     var form = document.getElementById("reign-search-form");
@@ -7,7 +7,7 @@
     var clear = document.getElementById("reign-search-clear");
     var results = document.getElementById("reign-results");
     var status = document.getElementById("reign-search-status");
-    var indexUrl = new URL("../data/reign-search.json", document.currentScript.src);
+    var indexUrl = new URL(form.dataset.index || "../data/reign-search.json", document.currentScript.src);
     var dataset = null;
     var loading = null;
     var timer = null;
@@ -128,7 +128,7 @@
         results.replaceChildren();
         results.removeAttribute("aria-busy");
         if (!query) {
-            status.textContent = "Search by topic, screen name or everyday words. Try ‘wife’, ‘troops expensive’ or ‘save warning’.";
+            status.textContent = form.dataset.hint || "Search by topic, screen name or everyday words. Try ‘wife’, ‘troops expensive’ or ‘save warning’.";
             return;
         }
         status.textContent = "Searching the Reign guide…";
