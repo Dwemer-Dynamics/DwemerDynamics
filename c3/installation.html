@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Install and update C3 | MechWarrior 5: Mercenaries | Dwemer Dynamics</title>
+    <meta name="description" content="Download the mod, enable it in the game and try a voice order in a mission.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./installation.html" aria-current="page"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Install and update sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#download">Download C3</a></li>
+<li><a href="#install">Install the mod</a></li>
+<li><a href="#test">Try it in a mission</a></li>
+<li><a href="#updates">Update or remove C3</a></li>
+</ol></li>
+</ul>
+<p class="lo-group" id="lo-g-orders">Playing</p>
+<ul aria-labelledby="lo-g-orders">
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Voice orders</a></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+                <header class="lo-intro">
+                    <h1>Install and update C3</h1>
+                    <p class="lo-standfirst">Download the mod, enable it in the game and try a voice order in a mission.</p>
+                </header>
+<section class="lo-section" id="download" tabindex="-1">
+<h2>Download C3</h2>
+<p><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone/releases/latest">Download the latest C3 release</a>. Under <b>Assets</b>, choose the C3 Standalone ZIP. The source code archives do not contain the playable mod.</p>
+<p>If you already use DwemerDistro, open <b>Official mods</b>, select <b>C3</b> and click <b>Download Mod</b>. You still need to copy the files into the game folder.</p>
+</section>
+<section class="lo-section" id="install" tabindex="-1">
+<h2>Install the mod</h2>
+<ol>
+<li>Close the game and extract the ZIP.</li>
+<li>Copy the <code>MechWarriorC3</code> folder into <code>MW5Mercs\Mods</code> in your game installation.</li>
+<li>Check that the path ends in <code>MW5Mercs\Mods\MechWarriorC3\mod.json</code>. If you see two nested <code>MechWarriorC3</code> folders, move the inner folder up one level.</li>
+<li>Start the game. In <b>Mods</b>, enable <b>C3 - Standalone</b> and apply the change. Restart if prompted.</li>
+</ol>
+</section>
+<section class="lo-section" id="test" tabindex="-1">
+<h2>Try it in a mission</h2>
+<p>Set your microphone as the default input in Windows. Enter a single-player mission and give the speech helper a moment to start. Hold <b>Left Alt</b>, say “Form on me” and release. The game gives its usual order feedback.</p>
+<p>If nothing happens, check the <a href="./troubleshooting.html#microphone">microphone and key binding</a>.</p>
+</section>
+<section class="lo-section" id="updates" tabindex="-1">
+<h2>Update or remove C3</h2>
+<p><b>To update,</b> close the game and replace the old <code>MechWarriorC3</code> folder with the one from the new ZIP. Check that C3 is still enabled.</p>
+<p><b>To uninstall,</b> disable C3 in the Mods menu, close the game and remove the <code>MechWarriorC3</code> folder.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./index.html" rel="prev">&larr; Overview</a><a class="lo-next" href="./orders.html" rel="next">Voice orders &rarr;</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

@@ -115,6 +115,7 @@
 /* Titles use each mod's established face (css/styles.css, css/hub.css): MagicCards for the
    Elder Scrolls mods and KAGRENAC, MailartRubberstamp for STOBE, Monofonto for DIALECTIC */
 .dd-home .tile h2 { margin: .1rem 0 .35rem; font-family: "MagicCards", serif; font-size: 1.5rem; line-height: 1.15; font-weight: 400; letter-spacing: 1.2px; word-spacing: 6px; color: #fff; }
+.dd-home .g-c3 h2 { font-family: "Segoe UI", sans-serif; font-weight: 700; }
 .dd-home .g-stobe h2 { font-family: "MailartRubberstamp", "Futura Condensed Light", Arial, sans-serif; letter-spacing: .4px; word-spacing: 5px; }
 .dd-home .g-dialectic h2 { font-family: "Monofonto", Arial, sans-serif; letter-spacing: 0; word-spacing: 5px; }
 .dd-home .tile h2 a { text-decoration: none; }
