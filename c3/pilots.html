@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Choose a pilot | C3 | Dwemer Dynamics</title>
+    <meta name="description" content="Call your whole lance, a numbered slot or one pilot by name.">
+    <link rel="icon" type="image/png" href="../img/c3/icon.png">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261212-c3">
+    <link rel="stylesheet" href="../css/c3.css">
+    <script src="../js/reign-search.js" defer></script>
+</head>
+<body class="guide-outline c3-theme">
+    <script src="../js/guide-outline.js"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="C3 guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/c3/icon.png" alt="" width="32" height="32"><b>C3</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul><li><a class="lo-item" href="../index.html"><span class="lo-ico" aria-hidden="true">🏠</span>Home</a></li></ul>
+<p class="lo-group" id="lo-g-index">Start here</p>
+<ul aria-labelledby="lo-g-index">
+<li><a class="lo-item" href="./index.html"><span class="lo-ico" aria-hidden="true">📖</span>Overview</a></li>
+<li><a class="lo-item" href="./installation.html"><span class="lo-ico" aria-hidden="true">⚙️</span>Install and update</a></li>
+<li><a class="lo-item" href="./orders.html"><span class="lo-ico" aria-hidden="true">🎙️</span>Quick order card</a></li>
+<li><a class="lo-item" href="./topics.html"><span class="lo-ico" aria-hidden="true">🔎</span>Search and A–Z</a></li>
+</ul>
+<p class="lo-group" id="lo-g-radio">Voice orders</p>
+<ul aria-labelledby="lo-g-radio">
+<li><a class="lo-item" href="./radio.html"><span class="lo-ico" aria-hidden="true">🎤</span>How to speak</a></li>
+<li><div class="lo-current"><a class="lo-item" href="./pilots.html" aria-current="page"><span class="lo-ico" aria-hidden="true">👥</span>Choose a pilot</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Choose a pilot sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<ol class="lo-outline" id="lo-outline" aria-label="On this page">
+<li><a href="#lance">Call the whole lance</a></li>
+<li><a href="#slots">Use fixed Alpha slots</a></li>
+<li><a href="#names">Call a pilot by name</a></li>
+</ol></li>
+<li><a class="lo-item" href="./movement.html"><span class="lo-ico" aria-hidden="true">🧭</span>Movement</a></li>
+<li><a class="lo-item" href="./fire.html"><span class="lo-ico" aria-hidden="true">🔥</span>Fire control</a></li>
+<li><a class="lo-item" href="./targets.html"><span class="lo-ico" aria-hidden="true">🎯</span>Choose a target</a></li>
+<li><a class="lo-item" href="./chassis.html"><span class="lo-ico" aria-hidden="true">🔍</span>Chassis and variants</a></li>
+<li><a class="lo-item" href="./escort.html"><span class="lo-ico" aria-hidden="true">🛡️</span>Guard and escort</a></li>
+<li><a class="lo-item" href="./controls.html"><span class="lo-ico" aria-hidden="true">📡</span>ECM and orders menu</a></li>
+</ul>
+<p class="lo-group" id="lo-g-troubleshooting">Help</p>
+<ul aria-labelledby="lo-g-troubleshooting">
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Troubleshooting</a></li>
+<li><a class="lo-item" href="./support.html"><span class="lo-ico" aria-hidden="true">💬</span>Privacy and support</a></li>
+</ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/mechwarrior-c3-standalone" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <article class="lo-article content">
+<form class="reign-search" id="reign-search-form" action="./topics.html" method="get" role="search" data-index="../data/c3-search.json" data-hint="Try “hold fire”, “Alpha Two” or “microphone”.">
+<label for="reign-query">Search the C3 guide</label>
+<div class="reign-search-row"><input id="reign-query" name="q" type="search" maxlength="160" placeholder="Order, pilot or question…" autocomplete="off"><button type="submit">Search</button><button type="button" id="reign-search-clear" hidden>Clear</button></div>
+<p><a href="./topics.html">Browse A–Z</a> · Ctrl/⌘ K</p>
+</form>
+<header class="lo-intro">
+<h1>Choose a pilot</h1>
+<p class="lo-standfirst">Call your whole lance, a numbered slot or one pilot by name.</p>
+</header>
+<section class="lo-section topic" id="lance" tabindex="-1">
+<h2>Call the whole lance</h2>
+<p>Your lance is your squad. Leave out the address and all available AI lancemates get the order. You can also start with a group address.</p><div class="phrases"><q>Everyone, form on me</q> <q>Squad, follow me</q> <q>All units, regroup</q></div>
+<p>To send just two of three pilots, make two separate calls, one for each pilot. An unavailable or ambiguous pilot does not turn an individual order into a group order.</p>
+</section>
+<section class="lo-section topic" id="slots" tabindex="-1">
+<h2>Use fixed Alpha slots</h2>
+<p>The slot is the pilot’s place in the lance. Slot numbers stay fixed even if a pilot is missing. They work when several pilots are all shown as <strong>AI Pilot</strong>.</p>
+<div class="slots"><div><b>01</b>Alpha One<small>You</small></div><div><b>02</b>Alpha Two<small>AI slot 2</small></div><div><b>03</b>Alpha Three<small>AI slot 3</small></div><div><b>04</b>Alpha Four<small>AI slot 4</small></div></div>
+<p>Try <q>Alpha Two, follow me</q>, <q>Alpha Three, follow me</q> or <q>Alpha Four, follow me</q>. Alpha One belongs to you. C3 skips empty, disabled or conflicting slots.</p>
+<p>The address can also come last. <q>Follow me, Alpha Three</q> works for slot three. With a visible enemy under the crosshair, <q>Attack that, Alpha Two</q> sends only slot two. Put the address first for the clearest call, especially for an escort.</p>
+</section>
+<section class="lo-section topic" id="names" tabindex="-1">
+<h2>Call a pilot by name</h2>
+<p>Use a unique, active callsign from this mission. If your roster includes Viper, say <q>Viper, hold fire</q>. For a pilot listed as Javelin Two, use the full name in <q>Javelin Two, follow me</q>.</p>
+<p>C3 can recognize some spelling differences, but similar names can collide. If two pilots share a name, or the word <i>two</i> could be heard as <i>to</i> beside an unnumbered name, switch to the Alpha slot.</p>
+</section>
+                <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./radio.html" rel="prev">&larr; How to speak</a><a class="lo-next" href="./movement.html" rel="next">Movement &rarr;</a></nav>
+                <footer class="lo-footer">C3 · MechWarrior 5: Mercenaries<br><a href="../index.html">Dwemer Dynamics</a></footer>
+            </article>
+        </main>
+    </div>
+</body>
+</html>
