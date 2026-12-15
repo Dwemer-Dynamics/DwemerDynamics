@@ -1,6 +1,6 @@
 {
-    "generated_at": "2026-10-01T23:50:53+00:00",
-    "source": "D:\/wt\/Dwemer-Dashboard-patreon-oct2026\/csv\/patreon.csv",
+    "generated_at": "2026-12-15T05:17:04+00:00",
+    "source": "Patreon API",
     "members": [
         {
             "name": "Andre",
@@ -39,10 +39,6 @@
             "tier": "Dynamo Core (Gold\/Hurasum) Tier"
         },
         {
-            "name": "Gregoreous",
-            "tier": "Dynamo Core (Gold\/Hurasum) Tier"
-        },
-        {
             "name": "Grey",
             "tier": "Gyro (Silver\/Sarpu) Tier"
         },
@@ -63,12 +59,12 @@
             "tier": "Puzzlebox (Bronze\/Siparru) Tier"
         },
         {
-            "name": "jasonlb136",
-            "tier": "Gyro (Silver\/Sarpu) Tier"
-        },
-        {
             "name": "Jeremy",
             "tier": "Dynamo Core (Gold\/Hurasum) Tier"
+        },
+        {
+            "name": "john ivanhusin",
+            "tier": "Puzzlebox (Bronze\/Siparru) Tier"
         },
         {
             "name": "Jonathan Ben Aharon",
@@ -81,6 +77,10 @@
         {
             "name": "Maximilian Paul",
             "tier": "Puzzlebox (Bronze\/Siparru) Tier"
+        },
+        {
+            "name": "Midnight6327",
+            "tier": "Gyro (Silver\/Sarpu) Tier"
         },
         {
             "name": "Mortis Praytock",
@@ -97,10 +97,6 @@
         {
             "name": "Robert Bateman",
             "tier": "Puzzlebox (Bronze\/Siparru) Tier"
-        },
-        {
-            "name": "Ryiora",
-            "tier": "Dynamo Core (Gold\/Hurasum) Tier"
         },
         {
             "name": "Scott Soundheim",
@@ -123,14 +119,6 @@
             "tier": "Gyro (Silver\/Sarpu) Tier"
         },
         {
-            "name": "telord",
-            "tier": "Dynamo Core (Gold\/Hurasum) Tier"
-        },
-        {
-            "name": "Time and Space",
-            "tier": "Puzzlebox (Bronze\/Siparru) Tier"
-        },
-        {
             "name": "Tony Torres aka Tonycubed2",
             "tier": "Gyro (Silver\/Sarpu) Tier"
         },
@@ -143,6 +131,10 @@
             "tier": "Gyro (Silver\/Sarpu) Tier"
         },
         {
+            "name": "Viva La Weird Love",
+            "tier": "Puzzlebox (Bronze\/Siparru) Tier"
+        },
+        {
             "name": "wario00",
             "tier": "Puzzlebox (Bronze\/Siparru) Tier"
         },
@@ -153,10 +145,6 @@
         {
             "name": "Wondernutts",
             "tier": "Dynamo Core (Gold\/Hurasum) Tier"
-        },
-        {
-            "name": "X Bearer",
-            "tier": "Gyro (Silver\/Sarpu) Tier"
         },
         {
             "name": "XidomeD",
