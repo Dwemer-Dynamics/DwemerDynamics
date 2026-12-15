@@ -6,8 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  actions: write
+  contents: read
 
 concurrency:
   group: patreon-sync
@@ -19,16 +18,17 @@ jobs:
     runs-on: ubuntu-latest
     environment: patreon
     steps:
+      # Pushes with the owner's token: the branch ruleset blocks the Actions bot, and this push also triggers the Pages deploy.
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PATREON_SYNC_PUSH_TOKEN }}
 
       - name: Refresh patron list from Patreon
         env:
           PATREON_ACCESS_TOKEN: ${{ secrets.PATREON_ACCESS_TOKEN }}
         run: php tools/patreon_sync_api.php
 
-      - name: Commit changes and redeploy site
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Commit changes
         run: |
           if git diff --quiet -- data/patron_members.generated.json; then
             echo "No changes to commit."
@@ -39,5 +39,3 @@ jobs:
           git add data/patron_members.generated.json
           git commit -m "Refresh Patreon supporters ($(date -u +%Y-%m-%d))"
           git push origin HEAD:main
-          # Pushes made with the workflow token do not trigger other workflows, so start the Pages deploy directly.
-          gh workflow run pages.yml --ref main
