@@ -32,6 +32,8 @@ Pages are authored as plain HTML in place (`chim/installation.html`). `build_sit
 - internal `href`/`src` values are rewritten to root-relative clean paths, and each page gets a clean canonical link
 - every old `.html` address keeps a small page that forwards to the clean URL, keeping the query and hash (a client-side redirect, not an HTTP 301)
 - explicit `index.html` visits are tidied to the directory URL in the address bar
+- each page gets Open Graph and Twitter card tags from its own `<title>` and meta description, with the guide's homepage tile as the preview image; tags authored in a page win
+- `sitemap.xml` and `robots.txt` are generated from the page list; `404.html` stays at the root, unindexed, for GitHub Pages to serve on missing paths
 - the build fails if an internal link or asset does not resolve
 
 Authored links can stay relative (`./faq.html`, `../css/guide.css`); root-relative and already-clean links also work. The builder only replaces an output folder that is empty or carries its `.dwemer-site-build` marker. Navigation scripts receive content-based cache versions.
