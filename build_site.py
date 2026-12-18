@@ -3,8 +3,9 @@
 
 Authored pages stay where they are (chim/installation.html). The build writes each one to a clean
 directory index (_site/chim/installation/index.html), rewrites internal href/src values to
-root-relative clean paths, adds a canonical link and leaves a small page at the old .html path that
-forwards to the clean URL with its query and hash. Standard library only.
+root-relative clean paths, adds canonical and link-preview tags and leaves a small page at the old .html
+path that forwards to the clean URL with its query and hash. It also writes sitemap.xml and robots.txt.
+Standard library only.
 
     python build_site.py               build into ./_site
     python build_site.py --out DIR     build somewhere else (DIR must be empty or a previous build)
@@ -29,10 +30,20 @@ ROOT = Path(__file__).resolve().parent
 ENTRIES = [
     "c3", "chim", "css", "custom-mods", "data", "dialectic", "dwemerdistro", "echoes", "font", "img", "js",
     "lorkhan", "other-projects", "reign", "stobe",
-    "index.html", "styles.css", "CNAME", ".nojekyll", "THIRD_PARTY_NOTICES.md",
+    "index.html", "404.html", "styles.css", "CNAME", ".nojekyll", "THIRD_PARTY_NOTICES.md",
 ]
 MARKER = ".dwemer-site-build"
 ORIGIN = "https://" + (ROOT / "CNAME").read_text(encoding="utf-8").strip()
+# GitHub Pages serves this file for every missing path, so it stays at the root and is never indexed.
+NOT_FOUND = "404.html"
+
+# Link-preview images per guide folder; other pages fall back to the square logo.
+SHARE_IMAGES = {
+    "c3": "img/c3/banner.jpg", "chim": "img/chim_home_tile.jpg", "custom-mods": "img/kagrenac_home_tile.jpg",
+    "dialectic": "img/dialectic_home_tile.jpg", "echoes": "img/echoes/banner.webp",
+    "lorkhan": "img/lorkhan_home_tile.jpg", "reign": "img/reign/banner.webp", "stobe": "img/stobe_home_tile.jpg",
+}
+DEFAULT_SHARE_IMAGE = "img/dd_logo.png"
 
 URL_ATTR = re.compile(r'(\s(?:href|src|action)\s*=\s*)"([^"]*)"', re.IGNORECASE)
 SCHEME = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
@@ -146,10 +157,35 @@ def rewrite_page(text, page, pages):
     pieces.append(text[last:])
     text = "".join(pieces)
 
-    head = '    <link rel="canonical" href="{}">\n    {}\n</head>'.format(ORIGIN + clean_path(page), NORMALIZE_SCRIPT)
+    if page == NOT_FOUND:
+        head = '    <meta name="robots" content="noindex">\n</head>'
+    else:
+        head = '    <link rel="canonical" href="{}">\n{}    {}\n</head>'.format(
+            ORIGIN + clean_path(page), share_tags(text, page), NORMALIZE_SCRIPT)
     if text.count("</head>") != 1:
         raise ValueError("{}: expected one </head>".format(page))
     return text.replace("</head>", head, 1)
+
+
+# Open Graph and Twitter card tags built from the page's own title and description; authored tags win.
+def share_tags(text, page):
+    title = re.search(r"<title>(.*?)</title>", text, re.S)
+    description = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', text)
+    image = SHARE_IMAGES.get(page.split("/")[0], DEFAULT_SHARE_IMAGE)
+    tags = [
+        ("property", "og:type", "website"),
+        ("property", "og:site_name", "Dwemer Dynamics"),
+        ("property", "og:url", ORIGIN + clean_path(page)),
+        ("property", "og:title", html.unescape(" ".join(title.group(1).split())) if title else None),
+        ("property", "og:description", html.unescape(description.group(1)) if description else None),
+        ("property", "og:image", ORIGIN + "/" + image),
+        ("name", "twitter:card", "summary" if image == DEFAULT_SHARE_IMAGE else "summary_large_image"),
+    ]
+    return "".join(
+        '    <meta {}="{}" content="{}">\n'.format(attr, key, html.escape(value, quote=True))
+        for attr, key, value in tags
+        if value and '{}="{}"'.format(attr, key) not in text
+    )
 
 
 def legacy_page(page, title):
@@ -334,14 +370,21 @@ def build(out):
             shutil.copy2(source, dest)
             continue
         text = source.read_text(encoding="utf-8")
-        dest = out / output_file(rel)
+        dest = out / (rel if rel == NOT_FOUND else output_file(rel))
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(rewrite_page(text, rel, pages), encoding="utf-8", newline="")
-        if output_file(rel) != rel:
+        if rel != NOT_FOUND and output_file(rel) != rel:
             title = re.search(r"<title>(.*?)</title>", text, re.S)
             legacy = out / rel
             legacy.write_text(legacy_page(rel, title.group(1).strip() if title else "Dwemer Dynamics"),
                               encoding="utf-8", newline="")
+    urls = "".join("  <url><loc>{}</loc></url>\n".format(html.escape(ORIGIN + clean_path(p)))
+                   for p in sorted(pages - {NOT_FOUND}, key=clean_path))
+    (out / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n", encoding="utf-8")
+    (out / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\nSitemap: {}/sitemap.xml\n".format(ORIGIN), encoding="utf-8")
     build_guide_search(out, pages, "reign")
     build_guide_search(out, pages, "c3")
     check_mod_catalog(out)
