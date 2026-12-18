@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-15T05:17:04+00:00",
+    "generated_at": "2026-12-18T08:09:48+00:00",
     "source": "Patreon API",
     "members": [
         {
@@ -24,6 +24,10 @@
         },
         {
             "name": "Emertx",
+            "tier": "Gyro (Silver\/Sarpu) Tier"
+        },
+        {
+            "name": "Ergy",
             "tier": "Gyro (Silver\/Sarpu) Tier"
         },
         {
