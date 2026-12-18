@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Text providers | ECHOES | Dwemer Dynamics</title>
-    <meta name="description" content="Choose the service that writes residents&#x27; replies.">
+    <title>AI services | ECHOES | Dwemer Dynamics</title>
+    <meta name="description" content="Choose which AI service writes the villagers&#x27; replies.">
     <link rel="icon" type="image/png" href="../img/echoes/icon.png">
     <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-leaf">
 </head>
@@ -35,22 +35,22 @@
 </ul>
 <p class="lo-group" id="lo-g-play">Playing</p>
 <ul aria-labelledby="lo-g-play">
-<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to villagers</a></li>
 <li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
 <li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
 </ul>
 <p class="lo-group" id="lo-g-page">The ECHOES webpage</p>
 <ul aria-labelledby="lo-g-page">
 <li><a class="lo-item" href="./journal.html"><span class="lo-ico" aria-hidden="true">📔</span>Character journal</a></li>
-<li><div class="lo-current"><a class="lo-item" href="./providers.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🔑</span>Text providers</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Text providers sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+<li><div class="lo-current"><a class="lo-item" href="./providers.html" aria-current="page"><span class="lo-ico" aria-hidden="true">🔑</span>AI services</a><button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="AI services sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
 <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-<li><a href="#supported">Supported providers</a></li>
-<li><a href="#keys-and-models">Keys and models</a></li>
-<li><a href="#codex">Codex subscription</a></li>
+<li><a href="#choose">Choose a service</a></li>
+<li><a href="#set-up">Set it up</a></li>
+<li><a href="#codex">Using your ChatGPT account (Codex)</a></li>
 </ol></li>
 <li><a class="lo-item" href="./voices.html"><span class="lo-ico" aria-hidden="true">🔊</span>Voices</a></li>
 <li><a class="lo-item" href="./settings.html"><span class="lo-ico" aria-hidden="true">🔧</span>Options and controls</a></li>
-<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Diagnostics and help</a></li>
+<li><a class="lo-item" href="./troubleshooting.html"><span class="lo-ico" aria-hidden="true">❓</span>Help and troubleshooting</a></li>
 </ul>
             <ul class="lo-ext" aria-label="Links">
                 <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
@@ -62,39 +62,38 @@
         <main class="lo-main" id="lo-main" tabindex="-1">
             <article class="lo-article content">
                 <header class="lo-intro">
-                    <h1>Text providers</h1>
-                    <p class="lo-standfirst">Choose the service that writes residents' replies.</p>
+                    <h1>AI services</h1>
+                    <p class="lo-standfirst">Choose which AI service writes the villagers' replies.</p>
                 </header>
-<section class="lo-section" id="supported" tabindex="-1">
-<h2>Supported providers</h2>
-<p>Open <b>LLM Provider / Models</b> on the ECHOES webpage and pick a provider:</p>
+<section class="lo-section" id="choose" tabindex="-1">
+<h2>Choose a service</h2>
+<p>Open <b>LLM Provider / Models</b> on the ECHOES page and pick one:</p>
 <ul>
-<li><b>Ploofy</b>: the default for new setups, starting with the <b>Swift</b> model. Select the Ploofy logo beside the heading to get a key.</li>
-<li><b>NanoGPT</b>, <b>OpenRouter</b> and <b>Ollama Cloud</b>: each uses its own API key.</li>
-<li><b>OpenAI-compatible</b>: enter a full chat completions URL. It must use HTTPS, or HTTP on localhost.</li>
-<li><b>Codex subscription</b>: uses a ChatGPT sign-in instead of an API key. See below.</li>
+<li><b>Ploofy</b>: the default, and the easiest place to start. Click the Ploofy logo to sign up.</li>
+<li><b>NanoGPT</b>, <b>OpenRouter</b> or <b>Ollama Cloud</b>: if you already have an account with one of these.</li>
+<li><b>OpenAI-compatible</b>: for other services. You'll need the web address they give you.</li>
+<li><b>Codex subscription</b>: uses your ChatGPT account instead of a key. See below.</li>
 </ul>
-<p>Each provider's own charges and limits apply.</p>
+<p>Each service has its own prices and limits.</p>
 </section>
-<section class="lo-section" id="keys-and-models" tabindex="-1">
-<h2>Keys and models</h2>
+<section class="lo-section" id="set-up" tabindex="-1">
+<h2>Set it up</h2>
 <ol>
-<li>Paste your key into <b>API key</b>. <b>Ctrl+V</b>, <b>Shift+Insert</b> and the <b>Paste</b> button all work.</li>
-<li>Enter a <b>Default model</b>. It's used for everything unless you fill in an override.</li>
-<li>Optional: <b>Conversation override</b> sets the model for replies, and <b>Memory override</b> sets the model for recaps and backstories.</li>
-<li>Choose <b>Save changes</b>. This also makes the provider the one ECHOES uses.</li>
+<li>Paste your key into <b>API key</b>.</li>
+<li>Check the <b>Default model</b>. Ploofy fills this in for you. For other services, enter the model name they recommend.</li>
+<li>Click <b>Save changes</b>.</li>
 </ol>
-<p><b>Effective models</b> on the right shows which model each job will use. Keys are stored encrypted and shown only as <b>Saved credential</b>. To remove one, tick <b>Remove saved key</b> and save.</p>
+<p>Your key is stored securely and only ever shows as <b>Saved credential</b>. To remove it, tick <b>Remove saved key</b> and save.</p>
+<p>Want different models for different jobs? Fill in <b>Conversation override</b> for replies, or <b>Memory override</b> for summaries and backstories. Leave them blank to use the default.</p>
 </section>
 <section class="lo-section" id="codex" tabindex="-1">
-<h2>Codex subscription</h2>
-<p>Choose where the sign-in comes from under <b>Codex sign-in</b>:</p>
+<h2>Using your ChatGPT account (Codex)</h2>
+<p>Choose <b>Codex subscription</b>, then pick where your sign-in comes from:</p>
 <ul>
-<li><b>Windows Codex</b>: uses the ChatGPT account signed in to the Codex app on your PC.</li>
-<li><b>Echoes service account</b>: a separate sign-in inside DwemerDistro. To sign in, run this in Windows and follow the prompts:</li>
+<li><b>Windows Codex</b>: uses the ChatGPT account you're signed into in the Codex app on your PC. This is the easiest option.</li>
+<li><b>Echoes service account</b>: a separate sign-in just for ECHOES. To sign in, open PowerShell on your PC, paste the command below, and follow the steps it shows.</li>
 </ul>
 <pre><code>wsl -d DwemerAI4Skyrim3 -u mirthwood_echoes -- codex login --device-auth</code></pre>
-<p><b>Conversation reasoning</b> sets how much the model thinks before each everyday reply.</p>
 </section>
                 <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./journal.html" rel="prev">&larr; Character journal</a><a class="lo-next" href="./voices.html" rel="next">Next: Voices &rarr;</a></nav>
                 <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
