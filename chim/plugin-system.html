@@ -52,17 +52,21 @@
                         <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Plugins sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
                     </div>
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-                        <li><a href="#Install">Installing a plugin</a></li>
-                        <li><a href="#Window">Plugins window</a></li>
-                        <li><a href="#ServerPage">Server Plugins page</a></li>
-                        <li><a href="#Make">Make your own</a></li>
+                        <li><a href="#Install">Installing A Plugin</a></li>
+                        <li><a href="#Window">Plugins Window</a></li>
+                        <li><a href="#ServerPage">Server Plugins Page</a></li>
+                        <li><a href="#Make">Make Your Own</a></li>
                     </ol>
                 </li>
             </ul>
             <p class="lo-group" id="lo-g-help">Help</p>
             <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./troubleshooting.html">Troubleshooting</a></li>
                 <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -89,6 +93,9 @@
 
                 <div class="card" id="Install">
                     <h2>Installing A Plugin</h2>
+                    <blockquote class="guide-note note-warning">
+                        <p>Install only plugins you trust. A plugin runs code on your CHIM server, and CHIM turns it on as soon as Skyrim connects.</p>
+                    </blockquote>
                     <ol>
                         <li>Install the plugin like any other mod in MO2 or Vortex.</li>
                         <li>Launch Skyrim. When it connects, CHIM installs the plugin on the server and turns it on.</li>
@@ -100,7 +107,7 @@
                 </div>
 
                 <div class="card" id="Window">
-                    <h2>The Plugins Window</h2>
+                    <h2>Plugins Window</h2>
                     <p>Open <b>Plugins</b> in the CHIM menu.</p>
                     <figure class="guide-figure" style="max-width: 640px;">
                         <img src="../img/chim/plugins-window.webp" alt="The in-game Plugins window listing three plugins with On/Off switches and Settings buttons" width="1120" height="870" loading="lazy">
@@ -114,16 +121,13 @@
                 </div>
 
                 <div class="card" id="ServerPage">
-                    <h2>The Server Plugins Page</h2>
+                    <h2>Server Plugins Page</h2>
                     <p>On the server: <b>Settings</b> &gt; <b>Server Plugins</b>.</p>
                     <ul>
                         <li><b>Installed:</b> what each plugin does, with <b>Enable</b>, <b>Disable</b>, <b>Logs</b> and <b>Settings</b>.</li>
                         <li><b>Plugin Browser:</b> plugins published on GitHub. Download the mod from the plugin's releases page.</li>
-                        <li>CHIM (Legacy) plugins do not work with this CHIM.</li>
+                        <li>Plugins made for CHIM (Legacy) do not work with CHIM.</li>
                     </ul>
-                    <blockquote class="guide-note note-warning">
-                        <p>Server plugins run code on the CHIM server. Install plugins you trust.</p>
-                    </blockquote>
                 </div>
 
                 <div class="card" id="Make">
@@ -134,7 +138,7 @@
         </div>
             <nav class="lo-pager" aria-label="Guide pages">
                 <a class="lo-prev" href="./skyrim-settings.html" rel="prev">&larr; Skyrim Settings</a>
-                <a class="lo-next" href="./plugin-authors.html" rel="next">Next: Plugin Author Guide &rarr;</a>
+                <a class="lo-next" href="./troubleshooting.html" rel="next">Next: Troubleshooting &rarr;</a>
             </nav>
             <footer class="lo-footer">Dwemer Dynamics 2026</footer>
         </main>

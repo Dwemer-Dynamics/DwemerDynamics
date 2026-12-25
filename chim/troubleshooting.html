@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Troubleshooting | Fix Common Problems | Dwemer Dynamics</title>
+    <meta name="description" content="Fix common CHIM problems: NPCs that do not answer, windows that do not open, missing voices and microphone issues, and where to find logs.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./troubleshooting.html" aria-current="page">Troubleshooting</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Troubleshooting sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#NoReply">NPCs Do Not Answer</a></li>
+                        <li><a href="#NoWindow">CHIM Windows Do Not Open</a></li>
+                        <li><a href="#NoVoice">No Voices Or Microphone</a></li>
+                        <li><a href="#AskForHelp">Ask For Help</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimTroubleshooting" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Troubleshooting</h1>
+                    <p>Quick checks for the most common problems. Work through them in order.</p>
+                </div>
+
+                <div class="card" id="NoReply">
+                    <h2>NPCs Do Not Answer</h2>
+                    <ol>
+                        <li><b>Check the connection.</b> Open the CHIM menu. Under the title it shows whether CHIM is connected to the server.</li>
+                        <li><b>Not connected?</b> Make sure CHIM is running in DwemerDistro. If the server is on another machine, check its address in CHIM Settings (see <a href="./two-machines.html">Two-Machine Setup</a>), then restart the game.</li>
+                        <li><b>Check your AI.</b> On the server, open <b>Quickstart</b> and click <b>Test Dialogue</b>, or click <b>Test Reply Models</b> on the home page. Check that your OpenRouter key has credit.</li>
+                        <li><b>Check the NPC.</b> Turn on the Info HUD from the CHIM menu and aim at the NPC. If CHIM is off for them, use <b>Activate</b> on the NPC wheel. See <a href="./chat-and-voice.html#WhichNpcs">Which NPCs Talk</a>.</li>
+                        <li><b>Read the logs.</b> On the server, open <b>Control Panel</b> &gt; <b>Server Logs</b> and look for errors.</li>
+                    </ol>
+                </div>
+
+                <div class="card" id="NoWindow">
+                    <h2>CHIM Windows Do Not Open</h2>
+                    <ul>
+                        <li><b>No key bound:</b> every CHIM key starts unbound. Bind <b>CHIM Menu</b> and <b>Chat</b> on the <b>Controls</b> page of the <a href="./skyrim-settings.html#Mcm">CHIM MCM</a>.</li>
+                        <li><b>No UI framework:</b> CHIM needs Magelight UI 1.9.2+ or PrismaUI. Without one, no CHIM window opens.</li>
+                        <li><b>Wrong game version:</b> CHIM is tested on Skyrim SE/AE 1.6.1170 with the matching SKSE and Address Library.</li>
+                        <li><b>Still on CHIM (Legacy)?</b> Disable or remove CHIM (Legacy) / AIAgent. Both MCMs are named CHIM and some files clash.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="NoVoice">
+                    <h2>No Voices Or Microphone</h2>
+                    <ul>
+                        <li><b>Replies show as text only:</b> no voice service is running. Start PocketTTS in DwemerDistro, or set a voice service on the server. See <a href="./chat-and-voice.html#NpcVoices">NPC Voices</a>.</li>
+                        <li><b>NPCs use the wrong voice:</b> run <b>Export Game Voices</b> in Utilities.</li>
+                        <li><b>Push-to-talk does nothing:</b> bind the Push-to-Talk key, start a speech-to-text service such as Parakeet, and allow Skyrim to use your microphone in Windows privacy settings. Then check the speech-to-text status on the server home page.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="AskForHelp">
+                    <h2>Ask For Help</h2>
+                    <p>Still stuck? Ask in the <a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Dwemer Dynamics Discord</a>. Help us help you:</p>
+                    <ul>
+                        <li>Say what you did and what happened.</li>
+                        <li>Include any errors from <b>Control Panel</b> &gt; <b>Server Logs</b>.</li>
+                        <li>For DwemerDistro problems, use <b>LOGS</b> &gt; <b>Generate Distro Debugging Logs</b> in the launcher and attach the result.</li>
+                    </ul>
+                    <p>The <a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">beta notes</a> list known issues.</p>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./plugin-system.html" rel="prev">&larr; Plugins</a>
+                <a class="lo-next" href="./two-machines.html" rel="next">Next: Two-Machine Setup &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
