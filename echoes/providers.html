@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>AI services | ECHOES | Dwemer Dynamics</title>
-    <meta name="description" content="Choose which AI service writes the villagers&#x27; replies.">
+    <meta name="description" content="Choose which AI service writes the residents&#x27; replies.">
     <link rel="icon" type="image/png" href="../img/echoes/icon.png">
     <link rel="stylesheet" href="../css/guide-outline.css?v=20261201-echoes-guide">
 </head>
@@ -35,7 +35,7 @@
 </ul>
 <p class="lo-group" id="lo-g-play">Playing</p>
 <ul aria-labelledby="lo-g-play">
-<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to villagers</a></li>
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
 <li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
 <li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
 </ul>
@@ -63,7 +63,7 @@
             <article class="lo-article content">
                 <header class="lo-intro">
                     <h1>AI services</h1>
-                    <p class="lo-standfirst">Choose which AI service writes the villagers' replies.</p>
+                    <p class="lo-standfirst">Choose which AI service writes the residents' replies.</p>
                 </header>
 <section class="lo-section" id="choose" tabindex="-1">
 <h2>Choose a service</h2>
@@ -71,7 +71,7 @@
 <ul>
 <li><b>Ploofy</b>: the default, and the easiest place to start. Click the Ploofy logo to sign up.</li>
 <li><b>NanoGPT</b>, <b>OpenRouter</b> or <b>Ollama Cloud</b>: if you already have an account with one of these.</li>
-<li><b>OpenAI-compatible</b>: for other services. You'll need the web address they give you.</li>
+<li><b>OpenAI-compatible</b>: for other services. Enter the full chat completions address (it usually ends in <code>/chat/completions</code>). It must start with <code>https://</code>, or <code>http://</code> for a service on this PC.</li>
 <li><b>Codex subscription</b>: uses your ChatGPT account instead of a key. See below.</li>
 </ul>
 <p>Each service has its own prices and limits.</p>
@@ -84,13 +84,13 @@
 <li>Click <b>Save changes</b>.</li>
 </ol>
 <p>Your key is stored securely and only ever shows as <b>Saved credential</b>. To remove it, tick <b>Remove saved key</b> and save.</p>
-<p>Want different models for different jobs? Fill in <b>Conversation override</b> for replies, or <b>Memory override</b> for summaries and backstories. Leave them blank to use the default.</p>
+<p>Want different models for different jobs? Fill in <b>Conversation override</b> for replies, or <b>Memory override</b> for summaries and backstories. Leave them blank to use the default. The <b>Effective models</b> panel shows which model each job will use.</p>
 </section>
 <section class="lo-section" id="codex" tabindex="-1">
 <h2>Using your ChatGPT account (Codex)</h2>
 <p>Choose <b>Codex subscription</b>, then pick where your sign-in comes from:</p>
 <ul>
-<li><b>Windows Codex</b>: uses the ChatGPT account you're signed into in the Codex app on your PC. This is the easiest option.</li>
+<li><b>Windows Codex</b>: uses the ChatGPT account you're signed into in the Codex app on your PC. Use this if you already use the Codex app on this PC.</li>
 <li><b>Echoes service account</b>: a separate sign-in just for ECHOES. To sign in, open PowerShell on your PC, paste the command below, and follow the steps it shows.</li>
 </ul>
 <pre><code>wsl -d DwemerAI4Skyrim3 -u mirthwood_echoes -- codex login --device-auth</code></pre>

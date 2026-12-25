@@ -35,7 +35,7 @@
 </ul>
 <p class="lo-group" id="lo-g-play">Playing</p>
 <ul aria-labelledby="lo-g-play">
-<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to villagers</a></li>
+<li><a class="lo-item" href="./talking.html"><span class="lo-ico" aria-hidden="true">💬</span>Talking to residents</a></li>
 <li><a class="lo-item" href="./group-talk.html"><span class="lo-ico" aria-hidden="true">👥</span>Group Talk</a></li>
 <li><a class="lo-item" href="./memory.html"><span class="lo-ico" aria-hidden="true">🧠</span>Memory and the world</a></li>
 </ul>
@@ -70,18 +70,18 @@
 <h2>Common problems</h2>
 <ul>
 <li><b>The ECHOES page won't open.</b> Make sure DwemerDistro is running, then click <b>Open ECHOES</b> in the launcher.</li>
-<li><b>The launcher says the .NET 10 Runtime is missing.</b> Click <b>Yes</b> when it offers to install it, or install <b>.NET 10 Runtime</b> from the launcher's <b>Components</b> tab. If that fails, update the launcher and run <b>Settings &gt; Update Distro</b>, then try again.</li>
+<li><b>The launcher says the .NET 10 Runtime is missing.</b> Click <b>Yes</b> when it offers to install it, or install <b>.NET 10 Runtime</b> from the launcher's <b>Components</b> tab. If that fails, update the launcher, open <b>Settings &gt; First-Time Setup</b> and run its <b>Update Distro</b> step, then try again.</li>
 <li><b>The page says "Server is off".</b> Turn on the <b>Server</b> switch, or click <b>Start Game</b>.</li>
 <li><b>It says "Game not installed".</b> Install Mirthwood through Steam, then click <b>Install ECHOES</b> in the launcher again.</li>
 <li><b>It says "Module update available".</b> Close Mirthwood, then click <b>Update module</b>.</li>
-<li><b>Villagers don't answer.</b> Check your key and model under <b>LLM Provider / Models</b>. A message like "returned HTTP 401" means the service didn't accept your key.</li>
+<li><b>Residents don't answer.</b> Check your key and model under <b>LLM Provider / Models</b>. A message like "returned HTTP 401" means the service didn't accept your key.</li>
 <li><b>No voices.</b> Start Pocket-TTS in DwemerDistro and check the <b>VOICE TTS</b> tab.</li>
 <li><b>Something about a "companion window".</b> Close the separate ECHOES desktop window, then open ECHOES again.</li>
 </ul>
 </section>
 <section class="lo-section" id="diagnostics" tabindex="-1">
 <h2>Check that everything is connected</h2>
-<p>The <b>Diagnostics</b> tab shows whether the in-game part of ECHOES is installed, whether the game is connected, and how quickly the last reply came back. If you ask for help, a screenshot of this tab is very useful.</p><figure class="guide-figure"><a href="../img/echoes/diagnostics.webp" aria-label="Open larger: The Diagnostics tab showing Game module, Live game, Campaign records and Conversation panels."><img src="../img/echoes/diagnostics.webp" width="1280" height="760" loading="lazy" decoding="async" alt="The Diagnostics tab showing Game module, Live game, Campaign records and Conversation panels."></a><figcaption>The Diagnostics tab on a PC without Mirthwood installed.</figcaption></figure>
+<p>The <b>Diagnostics</b> tab shows whether the in-game part of ECHOES is installed, whether the game is connected, and how quickly the last reply came back. With the game running, <b>In-game checks</b> can test that ECHOES works inside the game; load a save and stand near a resident first. If you ask for help, a screenshot of this tab is very useful.</p><figure class="guide-figure"><a href="../img/echoes/diagnostics.webp" aria-label="Open larger: The Diagnostics tab showing Game module, Live game, Campaign records and Conversation panels."><img src="../img/echoes/diagnostics.webp" width="1280" height="760" loading="lazy" decoding="async" alt="The Diagnostics tab showing Game module, Live game, Campaign records and Conversation panels."></a><figcaption>The Diagnostics tab on a PC without Mirthwood installed.</figcaption></figure>
 </section>
 <section class="lo-section" id="help" tabindex="-1">
 <h2>Getting help</h2>
@@ -94,7 +94,7 @@
 <li><b>In-game:</b> <code>BepInEx/LogOutput.log</code> in your Mirthwood folder.</li>
 <li><b>ECHOES itself:</b> <code>/run/mirthwood-echoes/backend.log</code> and <code>/run/mirthwood-echoes/web.log</code> inside DwemerDistro.</li>
 </ul>
-<p>The DwemerDistro logs are cleared when it restarts, so grab them straight after the problem happens.</p>
+<p>These logs are cleared whenever ECHOES or DwemerDistro restarts, so copy them before you click <b>Start Game</b> or the <b>Server</b> switch again.</p>
 </section>
                 <nav class="lo-pager" aria-label="Guide pages"><a class="lo-prev" href="./settings.html" rel="prev">&larr; Options and controls</a></nav>
                 <footer class="lo-footer">ECHOES · Mirthwood<br><a href="../index.html">Dwemer Dynamics</a></footer>
