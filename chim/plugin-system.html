@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Plugins | Install And Manage Plugins | Dwemer Dynamics</title>
+    <meta name="description" content="How CHIM plugins work for players: install one as a normal mod, switch it in game, and find more in the Plugin Browser.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./plugin-system.html" aria-current="page">Plugins</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Plugins sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#Install">Installing a plugin</a></li>
+                        <li><a href="#Window">Plugins window</a></li>
+                        <li><a href="#ServerPage">Server Plugins page</a></li>
+                        <li><a href="#Make">Make your own</a></li>
+                    </ol>
+                </li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimPlugins" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Plugins</h1>
+                    <p>Plugins add new lore, actions, pages and behaviour to CHIM.</p>
+                </div>
+
+                <div class="card" id="Install">
+                    <h2>Installing A Plugin</h2>
+                    <ol>
+                        <li>Install the plugin like any other mod in MO2 or Vortex.</li>
+                        <li>Launch Skyrim. When it connects, CHIM installs the plugin on the server and turns it on.</li>
+                    </ol>
+                    <ul>
+                        <li><b>Remove it:</b> disable the mod. The plugin turns off at the next connect and keeps its data.</li>
+                        <li><b>Problems:</b> if a plugin cannot run, CHIM tells you to open <b>Plugins</b> in the CHIM menu for details.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Window">
+                    <h2>The Plugins Window</h2>
+                    <p>Open <b>Plugins</b> in the CHIM menu.</p>
+                    <figure class="guide-figure" style="max-width: 640px;">
+                        <img src="../img/chim/plugins-window.webp" alt="The in-game Plugins window listing three plugins with On/Off switches and Settings buttons" width="1120" height="870" loading="lazy">
+                        <figcaption>The Plugins window, with the example plugins from the CHIM repository.</figcaption>
+                    </figure>
+                    <ul>
+                        <li>Turn each plugin on or off.</li>
+                        <li><b>Settings</b> opens the plugin's settings. <b>Reset All To Defaults</b> puts them back.</li>
+                        <li>A plugin with its own page shows <b>Open</b>.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="ServerPage">
+                    <h2>The Server Plugins Page</h2>
+                    <p>On the server: <b>Settings</b> &gt; <b>Server Plugins</b>.</p>
+                    <ul>
+                        <li><b>Installed:</b> what each plugin does, with <b>Enable</b>, <b>Disable</b>, <b>Logs</b> and <b>Settings</b>.</li>
+                        <li><b>Plugin Browser:</b> plugins published on GitHub. Download the mod from the plugin's releases page.</li>
+                        <li>CHIM (Legacy) plugins do not work with this CHIM.</li>
+                    </ul>
+                    <blockquote class="guide-note note-warning">
+                        <p>Server plugins run code on the CHIM server. Install plugins you trust.</p>
+                    </blockquote>
+                </div>
+
+                <div class="card" id="Make">
+                    <h2>Make Your Own</h2>
+                    <p>Want to build a plugin? See the <a href="./plugin-authors.html">Plugin Author Guide</a>.</p>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./skyrim-settings.html" rel="prev">&larr; Skyrim Settings</a>
+                <a class="lo-next" href="./plugin-authors.html" rel="next">Next: Plugin Author Guide &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

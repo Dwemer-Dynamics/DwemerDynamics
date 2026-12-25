@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Skyrim Settings | MCM, CHIM Settings, Themes And Portraits | Dwemer Dynamics</title>
+    <meta name="description" content="Change CHIM without leaving Skyrim: the CHIM MCM, the in-game CHIM Settings window, interface themes and Phantasm portraits.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./skyrim-settings.html" aria-current="page">Skyrim Settings</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Skyrim Settings sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#Mcm">CHIM MCM</a></li>
+                        <li><a href="#ChimSettings">CHIM Settings</a></li>
+                        <li><a href="#NpcEditor">Editing NPCs in game</a></li>
+                        <li><a href="#Themes">Interface themes</a></li>
+                        <li><a href="#Portraits">Portraits with Phantasm</a></li>
+                        <li><a href="#SettingsFile">Settings file</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimSkyrimSettings" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Skyrim Settings</h1>
+                    <p>Change CHIM without leaving the game, and make its windows match your UI.</p>
+                </div>
+
+                <div class="card" id="Mcm">
+                    <h2>CHIM MCM</h2>
+                    <p>The SkyUI MCM named <b>CHIM</b> has these pages:</p>
+                    <ul>
+                        <li><b>Controls:</b> bind the CHIM Menu, Chat, Push-To-Talk, Open Mic, Soulgaze, Interact and NPC keys. Every key starts unbound.</li>
+                        <li><b>Voice &amp; Audio:</b> volume, directional audio, lip sync and face options.</li>
+                        <li><b>Dialogue &amp; HUD</b>, <b>NPC Activation</b> and <b>NPCs &amp; World:</b> how NPCs join CHIM and behave.</li>
+                        <li><b>Status:</b> the plugin version and server connection, with <b>Initialize CHIM</b> and <b>Export Game Voices</b>.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="ChimSettings">
+                    <h2>CHIM Settings</h2>
+                    <p>Click <b>Settings</b> in the CHIM menu.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/settings.webp" alt="The in-game Settings window with Global Settings, Profiles, CHIM NPCs and CHIM MCM tabs" width="1540" height="880" loading="lazy">
+                        <figcaption>CHIM Settings, Global Settings tab.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Global Settings:</b> the server's settings, one tab per group, plus your starred ones.</li>
+                        <li><b>Profiles:</b> create and edit profiles and their AI services.</li>
+                        <li><b>CHIM NPCs:</b> edit any NPC (see below).</li>
+                        <li><b>CHIM MCM:</b> the MCM pages, saved as you change them. Some changes need a game restart.</li>
+                        <li><b>Open On Web:</b> jump to the matching server page for models, profiles, narrators or prompts.</li>
+                    </ul>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/profiles.webp" alt="The Profiles tab with a profile list, profile prompt, connectors and overrides" width="1400" height="797" loading="lazy">
+                        <figcaption>Profiles tab.</figcaption>
+                    </figure>
+                </div>
+
+                <div class="card" id="NpcEditor">
+                    <h2>Editing NPCs In Game</h2>
+                    <figure class="guide-figure" style="max-width: 720px;">
+                        <img src="../img/chim/npc-editor.webp" alt="The in-game NPC editor for Lydia on the Roleplay tab, with identity, biography, appearance and personality" width="1200" height="820" loading="lazy">
+                        <figcaption>The NPC editor.</figcaption>
+                    </figure>
+                    <ul>
+                        <li>Tabs: <b>Roleplay</b>, <b>Details</b>, <b>Actions</b>, <b>Schedules</b> and <b>History</b>.</li>
+                        <li><b>Go To NPC</b> and <b>Bring Here</b> find people fast. <b>Edit On Web</b> opens the full page on the server.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Themes">
+                    <h2>Interface Themes</h2>
+                    <p><b>What this does:</b> CHIM's windows can match the look of your UI mod. Pick one theme in the installer.</p>
+                    <ul>
+                        <li><b>Classic:</b> recommended for default Skyrim menus, or if you are unsure.</li>
+                        <li><b>Made to fit:</b> SkyUI, Nordic UI, Dear Diary Paper, Dear Diary Dark Mode, Untarnished UI and Edge UI. Each is CHIM's own style; it does not need that mod, and CHIM is not affiliated with it.</li>
+                        <li><b>Change later:</b> reinstall CHIM and pick another theme, then restart the game.</li>
+                    </ul>
+                    <figure class="guide-figure" style="max-width: 720px;">
+                        <img src="../img/chim/theme-frosthold.webp" alt="The CHIM menu and chat in the theme made to fit Nordic UI, with angular steel-framed buttons" width="1200" height="624" loading="lazy">
+                        <figcaption>The theme made to fit Nordic UI.</figcaption>
+                    </figure>
+                    <figure class="guide-figure" style="max-width: 720px;">
+                        <img src="../img/chim/theme-parchment.webp" alt="The CHIM menu and chat in the theme made to fit Dear Diary Paper, styled as a journal page" width="1200" height="646" loading="lazy">
+                        <figcaption>The theme made to fit Dear Diary Paper.</figcaption>
+                    </figure>
+                    <figure class="guide-figure" style="max-width: 720px;">
+                        <img src="../img/chim/theme-glass.webp" alt="The CHIM menu and chat in the theme made to fit Untarnished UI, with icons over labels on a translucent panel" width="1200" height="619" loading="lazy">
+                        <figcaption>The theme made to fit Untarnished UI.</figcaption>
+                    </figure>
+                </div>
+
+                <div class="card" id="Portraits">
+                    <h2>Portraits With Phantasm</h2>
+                    <p><b>What this does:</b> with the optional Phantasm mod, CHIM draws portraits of your character and of CHIM NPCs automatically.</p>
+                    <ul>
+                        <li><b>NPC portraits:</b> made the first time a CHIM NPC loads near you. <b>New Portrait</b> on the NPC wheel takes a fresh one.</li>
+                        <li><b>Your portrait:</b> updates when your look or gear changes.</li>
+                        <li><b>Outfit cards:</b> Create Character shows outfits as worn.</li>
+                        <li><b>Without Phantasm:</b> CHIM uses gallery or race pictures, or the NPC's initial.</li>
+                        <li><b>Switch:</b> <b>Automatic NPC Portraits</b> in the MCM. Not in VR.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="SettingsFile">
+                    <h2>Settings File</h2>
+                    <p>The MCM and CHIM Settings both save to <code>chim.ini</code>. CHIM writes it the first time the game starts, and adds new settings after updates without changing yours. In MO2 it appears in the <b>Overwrite</b> folder.</p>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./oghma.html" rel="prev">&larr; Oghma Knowledge</a>
+                <a class="lo-next" href="./plugin-system.html" rel="next">Next: Plugins &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

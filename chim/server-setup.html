@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Server Setup | Quickstart, Settings And Profiles | Dwemer Dynamics</title>
+    <meta name="description" content="How to use the CHIM server pages: Quickstart, the home page, settings, profiles, NPC editing, voices and logs.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./server-setup.html" aria-current="page">Server Setup</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Server Setup sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#OpenServer">Open the server pages</a></li>
+                        <li><a href="#Quickstart">Quickstart</a></li>
+                        <li><a href="#Home">Home page</a></li>
+                        <li><a href="#Menus">Menus</a></li>
+                        <li><a href="#Settings">Settings</a></li>
+                        <li><a href="#ProfilesAndNpcs">Profiles and NPCs</a></li>
+                        <li><a href="#Voices">Voices and TTS Studio</a></li>
+                        <li><a href="#LogsAndSaves">Logs, costs and saves</a></li>
+                    </ol>
+                </li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimServerSetup" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Server Setup</h1>
+                    <p>The CHIM server has a web interface for setup, your playthrough and every setting. This page shows where things are.</p>
+                </div>
+
+                <div class="card" id="OpenServer">
+                    <h2>Open The Server Pages</h2>
+                    <ul>
+                        <li><b>DwemerDistro:</b> click <b>Open CHIM (4)</b> on the CHIM tile.</li>
+                        <li><b>In game:</b> <b>Server Home</b> in the CHIM menu opens the server home page in the in-game browser.</li>
+                        <li><b>Any browser:</b> <code>http://&lt;server address&gt;:8100/chim/ui/</code>. Every page works from any machine that can reach the server.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Quickstart">
+                    <h2>Quickstart</h2>
+                    <p><b>What this does:</b> connects an AI service and voices in one page. It opens first on a new install. Reopen it with the <b>Quickstart</b> button on the home page.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/server-quickstart.webp" alt="The CHIM Quickstart page with AI provider cards, the Connect OpenRouter step and Speech &amp; Microphone" width="1400" height="807" loading="lazy">
+                        <figcaption>Quickstart.</figcaption>
+                    </figure>
+                    <ol>
+                        <li><b>Choose An AI Provider:</b> <b>OpenRouter</b> (recommended, pay as you go), <b>Ploofy</b> (monthly subscription), <b>Nano-GPT</b> (several models, one subscription) or <b>DwemerDistro LLM</b> (a model on your own PC, no API key).</li>
+                        <li><b>Connect:</b> paste your <b>API Key</b>. CHIM reuses a key already saved in DwemerDistro. Pick a <b>Prompt Size</b>, then click <b>Test Dialogue</b>.</li>
+                        <li><b>Speech &amp; Microphone:</b> <b>Use Recommended Speech Services</b> sets PocketTTS for NPC voices and Parakeet for your microphone. Start both in DwemerDistro. <b>Test Microphone</b> checks your mic without sending audio.</li>
+                        <li>Click <b>Save Setup</b>, then start Skyrim and load a save.</li>
+                    </ol>
+                    <ul>
+                        <li><b>Turbo Replies:</b> sends each line to up to three providers for faster replies. It can cost up to three times as much.</li>
+                        <li><b>Skip Setup:</b> skips Quickstart if you want to set everything by hand.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Home">
+                    <h2>Home Page</h2>
+                    <p>The home page shows your active playthrough at a glance:</p>
+                    <ul>
+                        <li><b>Status:</b> server, game, AI model, voices, microphone and Background Life. <b>Test Reply Models</b> checks your AI.</li>
+                        <li><b>Buttons:</b> <b>Events</b>, <b>Quickstart</b>, <b>Player</b>, <b>Saves</b>, <b>Manage Saves</b> and <b>Beta Notes</b>.</li>
+                        <li><b>Your story:</b> the Background Life map and roster, letters, diaries, rumors, the Civil War, songs and active quests.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Menus">
+                    <h2>The Three Menus</h2>
+                    <ul>
+                        <li><b>Roleplay:</b> your playthrough (Player, Events, AI Responses, Memories, Diaries, Songs, Background Life, Soulgaze), characters (CHIM NPCs, Narrators, NPC Biographies, Factions) and places and lore (Oghma Infinium, Items, Animations, Actions, Locations).</li>
+                        <li><b>Settings:</b> Common, Models, Conversations, Context &amp; Memory, World &amp; Lore and Profiles; the AI and voice services (LLM, TTS, STT, ITT, Music, API Keys); and tools (Prompts Manager, Server Plugins, Automations).</li>
+                        <li><b>Control Panel:</b> Server Logs, Request Logs, Oghma Audit, Cost Breakdown, Response Queue, Manage Saves, Audio Cache and Database.</li>
+                    </ul>
+                    <p>On a narrow screen the three menus fold into one <b>Pages</b> menu.</p>
+                </div>
+
+                <div class="card" id="Settings">
+                    <h2>Settings</h2>
+                    <p><b>Settings</b> holds the global defaults for every NPC. Profiles and NPCs can change some of them.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/server-settings.webp" alt="The Settings page on the Common tab, with Chat Mode, Reply Language, NPC Conversations and Follow-Up Replies" width="1400" height="875" loading="lazy">
+                        <figcaption>Settings, Common tab.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Common:</b> the settings you star. They also show in the game's Settings window.</li>
+                        <li><b>Find A Setting:</b> search every setting by name or description.</li>
+                        <li><b>Export</b> and <b>Import:</b> move your settings between installs.</li>
+                        <li><b>API Keys:</b> keys for paid AI and voice services, in one place.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="ProfilesAndNpcs">
+                    <h2>Profiles And NPCs</h2>
+                    <ul>
+                        <li><b>Profiles:</b> group NPCs under shared behaviour, a profile prompt and a diary model. For example, one profile for followers and another for guards on a faster model.</li>
+                        <li><b>CHIM NPCs:</b> open any NPC's page to edit their biography, voice, profile and memory options. <b>Generate biography</b> writes one for you, and <b>NPC Profile Versions</b> restores an earlier version.</li>
+                        <li><b>Player:</b> write your character's background, choose your voice and keep your own diary.</li>
+                    </ul>
+                    <p>Most of this can also be done in game. See <a href="./skyrim-settings.html">Skyrim Settings</a>.</p>
+                </div>
+
+                <div class="card" id="Voices">
+                    <h2>Voices And TTS Studio</h2>
+                    <p><b>TTS Studio</b> manages voice samples, fallback voices, filler lines and pronunciations for every voice service.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/server-tts-studio.webp" alt="TTS Studio with connector tabs for PocketTTS, Chatterbox, XTTS, Higgs TTS 3, OmniVoice, Cartesia and Inworld" width="1400" height="875" loading="lazy">
+                        <figcaption>TTS Studio.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Voice Samples:</b> upload samples for voice-cloning services.</li>
+                        <li><b>Game voices:</b> run <b>Export Game Voices</b> from Utilities in game, and NPCs keep their own voice type.</li>
+                        <li><b>Filler Lines:</b> short lines such as "Hmm..." spoken while a reply is on its way.</li>
+                        <li><b>Pronunciations:</b> fix how names are spoken.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="LogsAndSaves">
+                    <h2>Logs, Costs And Saves</h2>
+                    <ul>
+                        <li><b>Server Logs:</b> every server log in one timeline, with filters and search.</li>
+                        <li><b>Request Logs</b> and <b>AI Responses:</b> see what was sent to each AI service and why an NPC answered as they did.</li>
+                        <li><b>Cost Breakdown:</b> your AI spending per day or week.</li>
+                        <li><b>Manage Saves:</b> copy, restore and clean up saves.</li>
+                        <li><b>Database:</b> back up and restore the CHIM database. Back up before every update.</li>
+                    </ul>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./install.html" rel="prev">&larr; Installation</a>
+                <a class="lo-next" href="./ingame-menus.html" rel="next">Next: In-Game Menus &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

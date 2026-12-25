@@ -41,7 +41,19 @@
         "publishing.html": "📦",
         "browse.html": "🧭",
         "kosmokrator.html": "🗺️",
-        "kenogenesis.html": "⚔️"
+        "kenogenesis.html": "⚔️",
+        "install.html": "⚙️",
+        "server-setup.html": "🔧",
+        "ingame-menus.html": "🎮",
+        "characters.html": "👤",
+        "chat-and-voice.html": "💬",
+        "diaries-and-sentiments.html": "📔",
+        "living-world.html": "🌍",
+        "oghma.html": "📚",
+        "skyrim-settings.html": "⚔️",
+        "plugin-system.html": "🧩",
+        "plugin-authors.html": "🛠️",
+        "two-machines.html": "🌐"
     };
     var PRODUCT_ICONS = {
         "chim": "🐉",
@@ -49,6 +61,10 @@
         "dialectic": "☢️",
         "stobe": "🏜️",
         "custom-mods": "⚒️"
+    };
+    // Sub-guides inside a product folder, such as chim/legacy/ for CHIM (Legacy).
+    var SUB_GUIDE_ICONS = {
+        "legacy": "🏛️"
     };
     var HOME_ICON = "🏠";
     var FALLBACK_ICON = "📑";
@@ -248,7 +264,9 @@
     // Each guide link gets one decorative icon in a fixed column (the CSS reserves it under lo-js, so labels do not shift).
     // Label text, href and aria-current are untouched; the icon is aria-hidden so link names stay the same.
     function addNavIcons() {
-        var product = (sitePath(window.location.href) || [])[0];
+        var here = sitePath(window.location.href) || [];
+        var product = here[0];
+        var guide = subGuide(here);
         document.querySelectorAll(".lo-nav a.lo-item").forEach(function (link) {
             if (link.querySelector(".lo-ico")) {
                 return;
@@ -261,8 +279,11 @@
                 icon = HOME_ICON;
             } else if (parts[0] !== product) {
                 icon = PRODUCT_ICONS[parts[0]];
+            } else if (subGuide(parts) !== guide) {
+                // A link between a product guide and its sub-guide (CHIM and CHIM (Legacy)).
+                icon = subGuide(parts) ? SUB_GUIDE_ICONS[subGuide(parts)] : PRODUCT_ICONS[product];
             } else {
-                icon = PAGE_ICONS[(parts[1] || "index") + ".html"];
+                icon = PAGE_ICONS[(parts[guide ? 2 : 1] || "index") + ".html"];
             }
             var span = document.createElement("span");
             span.className = "lo-ico";
@@ -270,6 +291,11 @@
             span.textContent = icon || FALLBACK_ICON;
             link.insertBefore(span, link.firstChild);
         });
+    }
+
+    // The sub-guide folder a path is in ("legacy" for /chim/legacy/faq/), or null.
+    function subGuide(parts) {
+        return parts.length > 1 && SUB_GUIDE_ICONS[parts[1]] ? parts[1] : null;
     }
 
     // Path segments of a URL below the site root, without index.html or .html: "/" -> [], "/chim/index.html" -> ["chim"],

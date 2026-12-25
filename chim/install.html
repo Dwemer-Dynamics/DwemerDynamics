@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Installation | Requirements And Setup | Dwemer Dynamics</title>
+    <meta name="description" content="Install the CHIM 4.0.0 beta for Skyrim: what you need, setting up the server with DwemerDistro or by hand, and adding the game mod with MO2 or Vortex.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./install.html" aria-current="page">Installation</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Installation sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#NewSave">Requires a new save</a></li>
+                        <li><a href="#Requirements">Requirements</a></li>
+                        <li><a href="#InstallDistro">Install with DwemerDistro</a></li>
+                        <li><a href="#Quickstart">Set up your AI</a></li>
+                        <li><a href="#InstallMod">Install the game mod</a></li>
+                        <li><a href="#ManualServer">Manual server install</a></li>
+                        <li><a href="#TwoMachines">Server on another machine</a></li>
+                        <li><a href="#Updates">Updates and roll back</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimInstallation" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Installation</h1>
+                    <p>CHIM has two parts: the Skyrim mod and the CHIM server. DwemerDistro runs the server for you. This page sets up both.</p>
+                    <p><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer"><b>Download the CHIM 4.0.0 Beta Release on GitHub</b></a> - get <code>CHIM_4.0.0_BETA.zip</code>.</p>
+                </div>
+
+                <blockquote class="guide-note note-warning" id="NewSave">
+                    <p><b>Requires a new save.</b></p>
+                    <ul>
+                        <li>CHIM is a new mod, not an update of CHIM (Legacy).</li>
+                        <li>Disable or remove CHIM (Legacy) / AIAgent first. Both MCMs are named CHIM and some files clash.</li>
+                        <li>Saves from CHIM (Legacy) or earlier CHIM betas are not supported.</li>
+                        <li>Start a new game with a new, empty CHIM database.</li>
+                        <li>Clear the <code>CHIM/FaceSlots</code> folder (beside the SKSE folder under My Games).</li>
+                    </ul>
+                    <p>This is a beta. Expect bugs, and back up your saves and database.</p>
+                </blockquote>
+
+                <div class="card" id="Requirements">
+                    <h2>Requirements</h2>
+                    <p>You need Skyrim Special Edition or Anniversary Edition 1.6.1170 on Windows, and an AI service. <a href="https://openrouter.ai/" target="_blank" rel="noopener noreferrer">OpenRouter</a> is the default.</p>
+
+                    <h3 id="RequirementsGame">Game</h3>
+                    <p><b>Required:</b></p>
+                    <ul>
+                        <li><b>Skyrim SE/AE 1.6.1170:</b> the tested game version. Other versions are not supported.</li>
+                        <li><b>SKSE64 (for 1.6.1170):</b> loads the CHIM plugin.</li>
+                        <li><b>Address Library for SKSE Plugins:</b> lets the plugin find game code.</li>
+                        <li><b>Magelight UI 1.9.2+ or PrismaUI (one of the two):</b> draws every CHIM window. Without one, no CHIM window opens. Magelight UI is preferred: 1.10+ adds screen-reader support, 1.11+ adds the mod launcher, and only Magelight shows the loading-screen and main-menu panels.</li>
+                        <li><b>SkyUI:</b> shows the CHIM MCM. Every setting is also in CHIM Settings in game.</li>
+                    </ul>
+                    <p><b>Optional:</b></p>
+                    <ul>
+                        <li><b>Phantasm:</b> automatic player and NPC portraits and outfit cards.</li>
+                        <li><b>Better Facial Animations:</b> better facial animation (off by default, flat screen only).</li>
+                        <li><b>DCMF:</b> line emotions on faces (off by default). Remove <code>mfgfix.dll</code> if you use it.</li>
+                        <li><b>Animation Injector:</b> named gestures.</li>
+                        <li><b>PapyrusUtil SE:</b> holds the NPC still during the vampire feed action.</li>
+                    </ul>
+
+                    <h3 id="RequirementsVR">Skyrim VR (loads, untested)</h3>
+                    <p><b>Required for VR:</b></p>
+                    <ul>
+                        <li><b>Skyrim VR 1.4.15:</b> the VR game version.</li>
+                        <li><b>SKSEVR:</b> loads the CHIM plugin.</li>
+                        <li><b>VR Address Library:</b> lets the plugin find game code.</li>
+                    </ul>
+                    <p><b>Optional:</b></p>
+                    <ul>
+                        <li><b>HIGGS:</b> take a held item, Wave to Greet.</li>
+                        <li><b>VRIK:</b> gesture actions.</li>
+                        <li><b>Spell Wheel VR</b> plus the <b>Spell Wheel VR Preset (VR Only)</b> installer option: CHIM actions on the spell wheel.</li>
+                    </ul>
+
+                    <h3 id="RequirementsServer">Server</h3>
+                    <p><b>Required:</b></p>
+                    <ul>
+                        <li><b>DwemerDistro (Launcher 3.5.30+, Core 1.0.43+), with CHIM on the Beta release:</b> installs and runs the CHIM server. Needs DwemerDistro on Debian 13; use <b>Upgrade DwemerDistro</b> in the launcher if asked. Or run a manual server instead.</li>
+                        <li><b>Manual server only:</b> Debian 13, PHP 8.4+, PostgreSQL + pgvector, Apache 2.4+, Composer and ffmpeg. See <a href="#ManualServer">Manual server install</a>.</li>
+                        <li><b>OpenRouter API key:</b> all default dialogue, background, decision and vision models use OpenRouter. No AI service, no NPC dialogue. Quickstart also offers other providers.</li>
+                    </ul>
+                    <p><b>Optional:</b></p>
+                    <ul>
+                        <li><b>MiniMe v2:</b> better memory recall. Without it, recall uses text search.</li>
+                        <li><b>Text to speech:</b> NPC voices. audio.cpp/PocketTTS by default, or XTTS, Chatterbox, Higgs TTS, OmniVoice, Inworld or Cartesia. Without it, replies show as timed text with lip sync.</li>
+                        <li><b>Speech to text:</b> push-to-talk and open mic. Parakeet by default, or LocalWhisper, Deepgram, Inworld or OpenAI. Typed chat works without it.</li>
+                        <li><b>ACE-Step:</b> bard songs.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="InstallDistro">
+                    <h2>Install The Server With DwemerDistro</h2>
+                    <p>DwemerDistro is the Dwemer Dynamics launcher. It runs the CHIM server on your PC. New to it? The <a href="../dwemerdistro/index.html">DwemerDistro guide</a> covers the first install.</p>
+                    <ol>
+                        <li>Install or update DwemerDistro. You need <b>Launcher 3.5.30</b> or newer and <b>Core 1.0.43</b> or newer. If the launcher asks, click <b>Upgrade DwemerDistro</b>.</li>
+                        <li>Open the <b>CHIM (4)</b> tile. Launcher 3.5.30 calls it <b>CHIM (Beta)</b>. Do not pick <b>CHIM (Legacy)</b>.</li>
+                        <li>Set <b>Release</b> to <b>Beta</b>.</li>
+                        <li>Click <b>Install CHIM (4)</b> and wait for it to finish.</li>
+                        <li>Click <b>Open CHIM (4)</b> to open the CHIM server page in your browser.</li>
+                    </ol>
+                </div>
+
+                <div class="card" id="Quickstart">
+                    <h2>Set Up Your AI</h2>
+                    <p>The server page opens on <b>Quickstart</b> until CHIM has a working AI service.</p>
+                    <ol>
+                        <li>In <b>Choose An AI Provider</b>, keep <b>OpenRouter</b> selected.</li>
+                        <li>Paste your OpenRouter key into <b>API Key</b>. Click <b>Test Dialogue</b> to check it.</li>
+                        <li>Click <b>Save Setup</b>.</li>
+                    </ol>
+                    <p>OpenRouter is the recommended provider. Quickstart also lists Ploofy, Nano-GPT and DwemerDistro LLM (a model on your own PC).</p>
+                    <p>Quickstart can also turn on the recommended speech services: PocketTTS for NPC voices and Parakeet for your microphone. Start both in DwemerDistro. Voices and the microphone are optional; typed chat works without them.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/server-quickstart.webp" alt="The CHIM Quickstart page with AI provider cards, the Connect OpenRouter step and Speech &amp; Microphone" width="1400" height="807" loading="lazy">
+                        <figcaption>Quickstart on the CHIM server.</figcaption>
+                    </figure>
+                    <p>Come back any time with the <b>Quickstart</b> button on the server home page.</p>
+                </div>
+
+                <div class="card" id="InstallMod">
+                    <h2>Install The Game Mod</h2>
+                    <ol>
+                        <li>Install the required mods from the <a href="#RequirementsGame">Game</a> table.</li>
+                        <li>Disable or remove CHIM (Legacy) / AIAgent in your mod manager.</li>
+                        <li>Download <code>CHIM_4.0.0_BETA.zip</code> from the <a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">CHIM releases page</a>.</li>
+                        <li>Install it as a <b>new mod</b> with MO2 or Vortex. Never merge it into a CHIM (Legacy) mod folder.</li>
+                        <li>Choose a theme in the installer. See <a href="./skyrim-settings.html#Themes">Interface themes</a>.</li>
+                        <li>Start a new game.</li>
+                        <li>Bind your CHIM keys on the <b>Controls</b> page of the CHIM MCM. Every key starts unbound. With Magelight UI 1.11+, CHIM is also in the Magelight mod launcher.</li>
+                    </ol>
+                    <p><b>Settings file:</b> the ZIP has no <code>chim.ini</code>. CHIM writes it the first time the game starts. In MO2 it appears in the <b>Overwrite</b> folder; you can move it into its own mod (keep the path <code>SKSE/Plugins/chim.ini</code>).</p>
+                </div>
+
+                <div class="card" id="ManualServer">
+                    <h2>Manual Server Install</h2>
+                    <p>Use this instead of DwemerDistro if you run your own server.</p>
+                    <ul>
+                        <li><b>System:</b> Debian 13 with PHP 8.4+, PostgreSQL with pgvector, Apache 2.4+, Composer and ffmpeg.</li>
+                        <li><b>Steps:</b> follow <a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/server/install.txt" target="_blank" rel="noopener noreferrer">server/install.txt</a> in the CHIM repository.</li>
+                        <li><b>Server page:</b> open <code>http://&lt;server address&gt;:8100/chim/ui/</code>, then run Quickstart as above.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="TwoMachines">
+                    <h2>Server On Another Machine</h2>
+                    <p>The game PC and the CHIM server can be different machines, such as a second PC, a VM or WSL reached by its network address.</p>
+                    <ul>
+                        <li><b>In game:</b> open CHIM Settings, then <b>CHIM MCM</b> &gt; <b>Status</b>. Under <b>Server Address</b>, set <b>Server</b> (<code>ApiUrl</code>), for example <code>http://&lt;server LAN IP&gt;:8100/chim</code>. Restart the game to apply it.</li>
+                        <li><b>Title screen:</b> with Magelight UI, the CHIM panel on the title screen also has <b>Connection Settings</b> for the same address.</li>
+                        <li><b>In a browser:</b> open <code>http://&lt;server LAN IP&gt;:8100/chim/ui/</code> from any machine that can reach the server. Every page works there.</li>
+                        <li><b>WSL:</b> from another PC, forward TCP port 8100 to WSL or use WSL mirrored networking.</li>
+                    </ul>
+                    <p>More detail: <a href="./two-machines.html">Two-Machine Setup</a>.</p>
+                    <blockquote class="guide-note note-warning">
+                        <p>Anyone who can reach port 8100 has full control of CHIM, including your saved API keys and server plugins. Keep it on a trusted network, and protect it with your firewall or web server.</p>
+                    </blockquote>
+                </div>
+
+                <div class="card" id="Updates">
+                    <h2>Updates And Roll Back</h2>
+                    <ul>
+                        <li><b>Back up first:</b> back up the CHIM database before every update.</li>
+                        <li><b>DwemerDistro:</b> update CHIM from the launcher. It stays on Beta and updates the database for you.</li>
+                        <li><b>Manual server:</b> install the new server files, then run <code>php bin/migrate.php</code> from the server folder.</li>
+                        <li><b>Game:</b> install the new game ZIP over the CHIM mod.</li>
+                        <li><b>Roll back:</b> disable the CHIM mod, stop or uninstall CHIM in the launcher, restore your database backup if needed, then re-enable CHIM (Legacy) if you want it back.</li>
+                    </ul>
+                    <p>Stuck? Ask in the <a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Dwemer Dynamics Discord</a>. The <a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">beta notes</a> list known issues.</p>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./index.html" rel="prev">&larr; Overview</a>
+                <a class="lo-next" href="./server-setup.html" rel="next">Next: Server Setup &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM (Legacy) Text-to-Speech Services | Dwemer Dynamics</title>
+    <meta name="description" content="Local and hosted text-to-speech services that give Skyrim NPCs voices in CHIM.">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./installation.html">Installation</a></li>
+                <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./roleplay-settings.html">Roleplay Settings</a></li>
+                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
+                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugins.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-ai">AI services</p>
+            <ul aria-labelledby="lo-g-ai">
+                <li><a class="lo-item" href="./llm.html">Large Language Models</a></li>
+                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./tts.html" aria-current="page">Text-to-Speech</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Text-to-Speech sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#PocketTts">Recommended</a></li>
+                        <li><a href="#OmniVoice">OmniVoice</a></li>
+                        <li><a href="#Chatterbox">Chatterbox</a></li>
+                        <li><a href="#Xtts">CHIM XTTS</a></li>
+                        <li><a href="#Inworld">Inworld</a></li>
+                        <li><a href="#Cartesia">Cartesia</a></li>
+                        <li><a href="#TtsStudio">TTS Studio</a></li>
+                        <li><a href="#MeloTts">Other Services</a></li>
+                        <li><a href="#Mimic3">Mimic3</a></li>
+                        <li><a href="#PiperTts">Piper Text-to-Speech</a></li>
+                        <li><a href="#Kokoro">Kokoro</a></li>
+                        <li><a href="#KoboldCppTts">KoboldCPP Text-to-Speech</a></li>
+                        <li><a href="#Zonos">Zonos</a></li>
+                        <li><a href="#XvaSynth">xVASynth</a></li>
+                        <li><a href="#Azure">Azure</a></li>
+                        <li><a href="#ElevenLabs">ElevenLabs</a></li>
+                        <li><a href="#OpenAiTts">OpenAI Text-to-Speech</a></li>
+                        <li><a href="#Deepgram">Deepgram</a></li>
+                        <li><a href="#Higgs">Higgs TTS 3</a></li>
+                        <li><a href="#VoiceTools">Voice Tools</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
+                <li><a class="lo-item" href="./itt.html">Image-to-Text</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
+                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
+                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
+                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
+                <li><a class="lo-item" href="./linux-setup-guide.html">Linux Setup Guide</a></li>
+                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="TextToSpeech" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM (Legacy) Text-to-Speech Services</h1>
+                    <p>
+                        CHIM supports local and hosted text-to-speech services through configurable TTS connectors.
+                        The recommended services are listed first, followed by the other supported connectors.
+                    </p>
+                </div>
+
+                <div class="card-green" id="PocketTts">
+                    <h2>Recommended</h2>
+                    <h3>PocketTTS</h3>
+                    <p>
+                        CPU-oriented local text-to-speech using the standard CHIM voice cache workflow. PocketTTS can connect to either the dedicated PocketTTS server or an <code>audio.cpp</code> OpenAI-compatible speech endpoint.
+                    </p>
+                    <ul>
+                        <li>Best for: easiest local baseline.</li>
+                        <li>Default local endpoint: <code>http://127.0.0.1:8086</code>.</li>
+                        <li>CHIM recognizes the supported PocketTTS runtimes and can fall back to the matching local service automatically.</li>
+                        <li>Voice samples can be synchronized individually from TTS Studio.</li>
+                    </ul>
+                </div>
+
+                <div class="card-green" id="OmniVoice">
+                    <h3>OmniVoice</h3>
+                    <p>
+                        Local multi-language text-to-speech with language-specific voice libraries. CHIM can switch the active language, import voice samples into the selected library, and fall back to compatible voices when a requested voice is unavailable.
+                    </p>
+                    <ul>
+                        <li>Best for: a managed local voice library with language controls.</li>
+                        <li>Default local endpoint: <code>http://127.0.0.1:8021</code>.</li>
+                        <li>Driver id: <code>omnivoice</code>.</li>
+                    </ul>
+                </div>
+
+                <div class="card-green" id="Chatterbox">
+                    <h3>Chatterbox</h3>
+                    <p>
+                        Local text-to-speech service using the same general voice cache and management flow as XTTS and PocketTTS, but aimed at a more
+                        expressive output path.
+                    </p>
+                    <ul>
+                        <li>Best for: recommended local expressive speech.</li>
+                    </ul>
+                </div>
+
+                <div class="card-green" id="Xtts">
+                    <h3>CHIM XTTS</h3>
+                    <p>
+                        The dedicated XTTS path in CHIM. This is the service to use when you specifically want the CHIM XTTS workflow,
+                        uploaded voice samples, and the familiar clone/cache flow.
+                    </p>
+                    <ul>
+                        <li>Best for: XTTS-specific voice cloning workflow.</li>
+                        <li>Driver id: <code>xtts-fastapi</code>.</li>
+                        <li>Supports paralinguistic tag prompts in the current server config.</li>
+                    </ul>
+                </div>
+
+                <div class="card-green" id="Inworld">
+                    <h3>Inworld</h3>
+                    <p>
+                        Hosted text-to-speech with language, model, temperature, and speed controls. It is a good option if you want a cloud voice service instead of running speech locally.
+                    </p>
+                    <ul>
+                        <li>Best for: hosted voice generation with cloning support.</li>
+                        <li>Strengths: voice cloning flow, multi-language support, model selection.</li>
+                        <li>Needs: Inworld workspace and API credentials.</li>
+                    </ul>
+                    <p><a href="https://inworld.ai/" target="_blank" rel="noopener noreferrer"><b>Inworld</b></a></p>
+                </div>
+
+                <div class="card-green" id="Cartesia">
+                    <h3>Cartesia</h3>
+                    <p>
+                        Hosted text-to-speech with current language and model options, including the newer sonic line in the server schema.
+                    </p>
+                    <ul>
+                        <li>Best for: higher-end hosted voice path with strong language support.</li>
+                        <li>Strengths: multiple models, speed control, automatic voice sync from the CHIM voice cache.</li>
+                        <li>Needs: Cartesia API key.</li>
+                    </ul>
+                    <p><a href="https://cartesia.ai/" target="_blank" rel="noopener noreferrer"><b>Cartesia</b></a></p>
+                </div>
+
+                <div class="card" id="TtsStudio">
+                    <h2>TTS Studio</h2>
+                    <p>
+                        TTS Studio manages voice samples across XTTS, Chatterbox, PocketTTS, OmniVoice, Cartesia, and Inworld. Each provider tab reports its connection state and exposes the controls supported by that service.
+                    </p>
+                    <ul>
+                        <li>Test a voice before assigning it to an NPC.</li>
+                        <li>Synchronize or regenerate one missing voice without rebuilding the entire voice cache.</li>
+                        <li>Upload and synchronize all local samples when preparing a provider.</li>
+                        <li>Select an OmniVoice language library before importing, testing, or synchronizing voices.</li>
+                        <li>Use <b>Fallback Voices</b> to choose a default voice for each Skyrim race and gender when an NPC has no usable voice assignment. The connector's normal male or female fallback remains the final backup.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="MeloTts">
+                    <h2>Other Services</h2>
+                    <h3>MeloTTS</h3>
+                    <p>
+                        Local text-to-speech that maps strongly to Skyrim voice types. This is useful when you want a voice-type oriented local setup instead
+                        of the XTTS-style cloned voice flow.
+                    </p>
+                </div>
+
+                <div class="card" id="Mimic3">
+                    <h3>Mimic3</h3>
+                    <p>
+                        Local HTTP text-to-speech service with direct voice, rate, and volume controls. Useful if you want simple local synthesis without
+                        using the XTTS-family flow.
+                    </p>
+                </div>
+
+                <div class="card" id="PiperTts">
+                    <h3>Piper Text-to-Speech</h3>
+                    <p>
+                        Local Piper endpoint integration. Good for self-hosted offline speech if you are comfortable downloading and managing voice
+                        models manually.
+                    </p>
+                </div>
+
+                <div class="card" id="Kokoro">
+                    <h3>Kokoro</h3>
+                    <p>
+                        Local Kokoro endpoint integration. It appears as a valid current text-to-speech driver in the connector system and uses a local HTTP endpoint.
+                    </p>
+                </div>
+
+                <div class="card" id="KoboldCppTts">
+                    <h3>KoboldCPP Text-to-Speech</h3>
+                    <p>
+                        Local text-to-speech path exposed through the KoboldCPP extra text-to-speech endpoint. Use it only if your local KoboldCPP stack is already set up for speech.
+                    </p>
+                </div>
+
+                <div class="card" id="Zonos">
+                    <h3>Zonos</h3>
+                    <p>
+                        Zonos Gradio endpoint integration for users who want that specific self-hosted model family. It supports a wide language list
+                        and CHIM voice cache style voice ids in the current schema.
+                    </p>
+                </div>
+
+                <div class="card" id="XvaSynth">
+                    <h3>xVASynth</h3>
+                    <p>
+                        Legacy-friendly local Skyrim voice workflow tied to xVASynth models. Use this only if you already know you want the xVASynth route.
+                    </p>
+                </div>
+
+                <div class="card" id="Azure">
+                    <h3>Azure</h3>
+                    <p>
+                        Hosted Azure speech synthesis with mood/style support, voice selection, and prosody controls. This is still one of the more configurable
+                        cloud voice options in the CHIM stack.
+                    </p>
+                    <p><a href="https://azure.microsoft.com/en-us/products/ai-services/text-to-speech" target="_blank" rel="noopener noreferrer"><b>Azure Text-to-Speech</b></a></p>
+                </div>
+
+                <div class="card" id="ElevenLabs">
+                    <h3>ElevenLabs</h3>
+                    <p>
+                        Hosted ElevenLabs speech with model, stability, similarity, style, speed, and optional v3 audio tag controls.
+                    </p>
+                    <p><a href="https://elevenlabs.io/" target="_blank" rel="noopener noreferrer"><b>ElevenLabs</b></a></p>
+                </div>
+
+                <div class="card" id="OpenAiTts">
+                    <h3>OpenAI Text-to-Speech</h3>
+                    <p>
+                        Hosted OpenAI speech synthesis using the current audio speech endpoint. Useful if you want a direct OpenAI voice path instead
+                        of a separate cloud text-to-speech provider.
+                    </p>
+                    <p><a href="https://platform.openai.com/docs/guides/text-to-speech" target="_blank" rel="noopener noreferrer"><b>OpenAI Text-to-Speech</b></a></p>
+                </div>
+
+                <div class="card" id="Deepgram">
+                    <h3>Deepgram</h3>
+                    <p>
+                        Hosted Deepgram text-to-speech. It is still a valid current CHIM service, but it is more of an alternative pick than a main quickstart choice.
+                    </p>
+                    <p><a href="https://deepgram.com/product/text-to-speech" target="_blank" rel="noopener noreferrer"><b>Deepgram Text-to-Speech</b></a></p>
+                </div>
+
+                <div class="card" id="Higgs">
+                    <h3>Higgs TTS 3</h3>
+                    <p>Higgs generates speech from a reference voice sample using a local service.</p>
+                    <ul>
+                        <li><b>Set up:</b> Install and start the Higgs service in DwemerDistro, then select Higgs on the server TTS page.</li>
+                        <li><b>Choose a voice:</b> Open TTS Studio to preview a voice or manage its reference sample.</li>
+                        <li><b>Test first:</b> Confirm a preview plays before assigning the connector to a character.</li>
+                    </ul>
+                </div>
+                <div class="card" id="VoiceTools">
+                    <h3>Voice Tools</h3>
+                    <p>Test a voice and adjust how it sounds before using it in game.</p>
+                    <ul>
+                        <li><b>Voice effects:</b> Choose a voice-filter preset in the character voice settings. Preview the result before keeping it.</li>
+                        <li><b>Long speech:</b> Long replies, narration, books and your own player speech can arrive as several subtitle and audio parts that play in order.</li>
+                        <li><b>Pronunciation:</b> Use the pronunciation dictionary to change how a name or word is spoken. Limit a rule to a speaker when needed and use the preview to check it.</li>
+                        <li><b>Inworld:</b> The model choices include <b>TTS-2 Flash</b>, which is intended for faster speech generation.</li>
+                        <li><b>Cartesia:</b> Sonic 3.5 and Sonic 3.6 are available, with optional accent settings. Keep an existing voice choice if it already works well.</li>
+                    </ul>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./local-llm-guide.html" rel="prev">&larr; Local LLMs</a>
+                <a class="lo-next" href="./stt.html" rel="next">Next: Speech-to-Text &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
+
+

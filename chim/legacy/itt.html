@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM (Legacy) Image-to-Text Services | Dwemer Dynamics</title>
+    <meta name="description" content="Set up image-to-text for CHIM so Soulgaze can read screenshots and give NPCs context about what you see in Skyrim.">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./installation.html">Installation</a></li>
+                <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./roleplay-settings.html">Roleplay Settings</a></li>
+                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
+                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugins.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-ai">AI services</p>
+            <ul aria-labelledby="lo-g-ai">
+                <li><a class="lo-item" href="./llm.html">Large Language Models</a></li>
+                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
+                <li><a class="lo-item" href="./tts.html">Text-to-Speech</a></li>
+                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./itt.html" aria-current="page">Image-to-Text</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Image-to-Text sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#HowSoulgazeWorks">How Soulgaze Works</a></li>
+                        <li><a href="#SoulgazeNotes">Soulgaze Notes</a></li>
+                        <li><a href="#RecommendedItt">Recommended Image-to-Text Service</a></li>
+                        <li><a href="#RecommendedOthers">Other Supported Image-to-Text Services</a></li>
+                        <li><a href="#SceneDescriptions">Ask An NPC To Describe The Scene</a></li>
+                    </ol>
+                </li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
+                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
+                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
+                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
+                <li><a class="lo-item" href="./linux-setup-guide.html">Linux Setup Guide</a></li>
+                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ImageToText" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM (Legacy) Image-to-Text</h1>
+                    <p>
+                        Image-to-text is the vision side of CHIM. In normal use, this mainly means <b>Soulgaze</b>: CHIM looks at a screenshot, reads what is on screen, and turns that into useful context for your game.
+                    </p>
+                </div>
+
+                <div class="card" id="HowSoulgazeWorks">
+                    <h3>How Soulgaze Works</h3>
+                    <p>
+                        When you use Soulgaze, CHIM takes a screenshot and sends it to your chosen image-reading service. It also passes along helpful context like who is visible and where you are, so the result is more useful than a plain screenshot description.
+                    </p>
+                    <p>
+                        The Soulgaze hotkey has three gestures:
+                    </p>
+                    <ul>
+                        <li><b>Tap:</b> Capture visual context without speech.</li>
+                        <li><b>Double-tap:</b> Aim at an activated AI NPC to update their portrait.</li>
+                        <li><b>Hold:</b> Ask the nearest activated NPC to describe the scene.</li>
+                    </ul>
+                    <p>
+                        Finished images are saved into your Soulgaze gallery with scene information such as the location and capture time. CHIM can reuse those descriptions later so a place keeps a consistent visual identity.
+                    </p>
+                </div>
+
+                <div class="card" id="SoulgazeNotes">
+                    <h3>Soulgaze Notes</h3>
+                    <p>
+                        Soulgaze works best when the screen clearly shows what you want CHIM to notice. If you turn on Soulgaze HD Mode, CHIM uses a higher-quality capture path for cleaner image reading, but it is heavier and VR users will usually want it off.
+                    </p>
+                    <p>
+                        In the Soulgaze Gallery, use <b>Lock as Location Description</b> on the capture that best represents a place. Locked descriptions stay available as location context until you replace or unlock them. See <a href="./roleplay-settings.html#SoulgazeGallery"><b>Soulgaze Gallery</b></a> for the gallery controls.
+                    </p>
+                </div>
+
+                <div class="card-green" id="RecommendedItt">
+                    <h3>Recommended Image-to-Text Service</h3>
+                    <p>
+                        OpenRouter is the main recommended option. It is the easiest general-purpose choice if you want Soulgaze working without setting up your own local image service.
+                    </p>
+                    <p><a href="https://openrouter.ai/" target="_blank" rel="noopener noreferrer"><b>OpenRouter</b></a></p>
+                </div>
+
+                <div class="card" id="RecommendedOthers">
+                    <h3>Other Supported Image-to-Text Services</h3>
+                    <p>
+                        <b>OpenAI</b> is direct OpenAI image reading. It is a good fit if you already use OpenAI for the rest of your setup.
+                    </p>
+                    <p><a href="https://platform.openai.com/docs/overview" target="_blank" rel="noopener noreferrer"><b>OpenAI</b></a></p>
+                    <p>
+                        <b>Google OpenAI</b> uses Google's image-reading models. It is a good fit if you prefer Google's model family.
+                    </p>
+                    <p><a href="https://ai.google.dev/gemini-api/docs/openai" target="_blank" rel="noopener noreferrer"><b>Google OpenAI</b></a></p>
+                    <p>
+                        <b>Custom</b> is for people running their own image-reading service or using a special provider that is not one of the built-in defaults.
+                    </p>
+                    <p>
+                        <b>llama.cpp</b> is a local self-hosted option for people who want image reading on their own machine.
+                    </p>
+                    <p><a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer"><b>llama.cpp</b></a></p>
+                </div>
+
+                            <div class="card" id="SceneDescriptions">
+                    <h3>Ask An NPC To Describe The Scene</h3>
+                    <p>Use the Soulgaze controls in Prisma chat or the assigned hotkey to capture the scene or a character.</p>
+                    <ul>
+                        <li><b>Scene description:</b> Ask an NPC to describe what they see. The spoken description uses their personality, speech style and voice.</li>
+                        <li><b>Portrait:</b> Frame the character you want before taking the NPC photo.</li>
+                        <li><b>Capture choices:</b> Choose the appropriate capture or upload option in the Soulgaze dropdown. Review the saved result in the gallery.</li>
+                    </ul>
+                </div>
+</span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./stt.html" rel="prev">&larr; Speech-to-Text</a>
+                <a class="lo-next" href="./plugins.html" rel="next">Next: Plugins &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
+

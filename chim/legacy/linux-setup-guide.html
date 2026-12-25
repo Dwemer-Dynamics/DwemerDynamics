@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM (Legacy) Linux Setup Guide | Dwemer Dynamics</title>
+    <meta name="description" content="Run the CHIM server on Linux with the DwemerDistro Docker installer while you play Skyrim.">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./installation.html">Installation</a></li>
+                <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./roleplay-settings.html">Roleplay Settings</a></li>
+                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
+                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugins.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-ai">AI services</p>
+            <ul aria-labelledby="lo-g-ai">
+                <li><a class="lo-item" href="./llm.html">Large Language Models</a></li>
+                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
+                <li><a class="lo-item" href="./tts.html">Text-to-Speech</a></li>
+                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
+                <li><a class="lo-item" href="./itt.html">Image-to-Text</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
+                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
+                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
+                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./linux-setup-guide.html" aria-current="page">Linux Setup Guide</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Linux Setup Guide sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#Requirements">Before You Begin</a></li>
+                        <li><a href="#NvidiaNote">Optional NVIDIA Support</a></li>
+                        <li><a href="#Install">Install DwemerDistro</a></li>
+                        <li><a href="#ConnectChim">Connect CHIM</a></li>
+                        <li><a href="#DailyUse">Daily Use</a></li>
+                        <li><a href="#Updates">Updates And Health Checks</a></li>
+                        <li><a href="#Backups">Backups</a></li>
+                        <li><a href="#ExistingInstall">Existing Manual Linux Installations</a></li>
+                        <li><a href="#Uninstall">Uninstall</a></li>
+                        <li><a href="#Troubleshooting">Troubleshooting</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="LinuxSetupGuide" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM (Legacy) Linux Setup Guide</h1>
+                    <p>
+                        The DwemerDistro Linux installer runs the CHIM server through Docker.
+                        Skyrim, Mod Organizer 2, SKSE, CHIM, and Prisma remain part of your game installation.
+                    </p>
+                </div>
+
+                <div class="card" id="Requirements">
+                    <h2>Before You Begin</h2>
+                    <p><b>What this does:</b> The installer creates a persistent DwemerDistro container, updates CHIM, makes a safety backup, and checks the installation for common problems.</p>
+                    <ul>
+                        <li><b>Computer:</b> An x86_64 Linux computer with at least 12 GB of free space. 16 GB of RAM is recommended.</li>
+                        <li><b>Docker:</b> Install Docker Engine and the Docker Compose v2 plugin.</li>
+                        <li><b>Commands:</b> Make sure <code>curl</code>, <code>sha256sum</code>, and <code>unzip</code> are installed.</li>
+                        <li><b>Permissions:</b> Your Linux user must be able to run <code>docker</code> without <code>sudo</code>.</li>
+                    </ul>
+                    <p>
+                        Follow the official <a href="https://docs.docker.com/engine/install/" target="_blank" rel="noopener noreferrer"><b>Docker Engine install guide</b></a>
+                        and <a href="https://docs.docker.com/compose/install/linux/" target="_blank" rel="noopener noreferrer"><b>Docker Compose guide</b></a> for your Linux distribution.
+                    </p>
+                    <pre><code>docker version
+docker compose version</code></pre>
+                </div>
+
+                <div class="card" id="NvidiaNote">
+                    <h2>Optional NVIDIA Support</h2>
+                    <p>
+                        Install the NVIDIA Container Toolkit only if this computer will run supported GPU-backed speech services.
+                    </p>
+                    <ul>
+                        <li><b>NVIDIA setup:</b> Follow the official <a href="https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html" target="_blank" rel="noopener noreferrer"><b>Container Toolkit Install Guide</b></a>.</li>
+                        <li><b>CPU setup:</b> Skip this section if you do not need NVIDIA GPU support.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Install">
+                    <h2>Install DwemerDistro</h2>
+                    <h3>Extract The Package</h3>
+                    <p>
+                        Download the current <code>DwemerDistro-Linux-*.zip</code> package, open a terminal in the download folder, and extract it.
+                    </p>
+                    <pre><code>unzip DwemerDistro-Linux-*.zip
+cd DwemerDistro-Linux-*</code></pre>
+
+                    <h3>Choose Your Install Command</h3>
+                    <p><b>Skyrim is on this Linux computer:</b></p>
+                    <pre><code>bash install.sh</code></pre>
+
+                    <p><b>Skyrim is on another computer:</b></p>
+                    <pre><code>bash install.sh --lan</code></pre>
+
+                    <p><b>Add NVIDIA GPU support:</b></p>
+                    <pre><code>bash install.sh --nvidia
+# Or combine NVIDIA support with LAN access
+bash install.sh --lan --nvidia</code></pre>
+                    <p>
+                        The first installation verifies the package, imports DwemerDistro, starts CHIM, updates the server, creates a safety backup, and runs Distro Doctor. This can take several minutes.
+                    </p>
+                </div>
+
+                <div class="card" id="ConnectChim">
+                    <h2>Connect CHIM</h2>
+                    <p>
+                        Print the web address and exact game settings after installation:
+                    </p>
+                    <pre><code>dwemerctl address</code></pre>
+                    <p>
+                        For a game running on the same Linux computer, the output will use settings like these:
+                    </p>
+                    <pre><code>SERVER=127.0.0.1
+PORT=8081
+PATH=/HerikaServer/comm.php
+POLINT=1</code></pre>
+                    <p>
+                        For a game on another computer, copy the LAN values printed by <code>dwemerctl address</code> into <code>AIAgent.ini</code>. Allow TCP port <code>8081</code> through the Linux firewall.
+                    </p>
+                    <p><b>Web interface:</b> <code>http://127.0.0.1:8081/HerikaServer/ui/home.php</code></p>
+                </div>
+
+                <div class="card" id="DailyUse">
+                    <h2>Daily Use</h2>
+                    <p>
+                        Docker starts DwemerDistro automatically after a reboot. These commands can also be used at any time:
+                    </p>
+                    <pre><code>dwemerctl start
+dwemerctl stop
+dwemerctl restart
+dwemerctl status
+dwemerctl logs</code></pre>
+                    <p>
+                        If <code>dwemerctl</code> is not in your path, use <code>~/.local/share/dwemerdistro-linux/dwemerctl</code> instead.
+                    </p>
+                </div>
+
+                <div class="card" id="Updates">
+                    <h2>Updates And Health Checks</h2>
+                    <pre><code>dwemerctl update
+dwemerctl doctor
+dwemerctl repair</code></pre>
+                    <ul>
+                        <li><b>Update:</b> Makes a backup before updating CHIM and installed services.</li>
+                        <li><b>Doctor:</b> Checks Docker, PostgreSQL, Apache, CHIM, permissions, and installed speech services.</li>
+                        <li><b>Repair:</b> Applies the safe repairs offered by Distro Doctor.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Backups">
+                    <h2>Backups</h2>
+                    <p>Create a manual database and configuration backup:</p>
+                    <pre><code>dwemerctl backup</code></pre>
+                    <p>Restore a backup using the directory printed by that command:</p>
+                    <pre><code>dwemerctl restore ~/.local/share/dwemerdistro-linux/backups/&lt;backup-name&gt;</code></pre>
+                    <p>A second safety backup is created before the restore begins.</p>
+                </div>
+
+                <div class="card" id="ExistingInstall">
+                    <h2>Existing Manual Linux Installations</h2>
+                    <p>
+                        The installer detects the old <code>skyrimaiframework</code> container and leaves it untouched. Stop the old container first because both installations use the same ports.
+                    </p>
+                    <pre><code>docker stop skyrimaiframework</code></pre>
+                    <p>
+                        Do not delete the old container or its data until the new installation has been tested and backed up. Automatic migration from the old manual layout is not currently performed.
+                    </p>
+                </div>
+
+                <div class="card" id="Uninstall">
+                    <h2>Uninstall</h2>
+                    <p>Remove the container while keeping your database and configuration:</p>
+                    <pre><code>dwemerctl uninstall</code></pre>
+                    <p>Permanently remove the container and all persistent Linux installer data:</p>
+                    <pre><code>dwemerctl uninstall --purge-data</code></pre>
+                    <p>The purge command asks for confirmation.</p>
+                </div>
+
+                <div class="card" id="Troubleshooting">
+                    <h2>Troubleshooting</h2>
+                    <p>Start with the status and health checks:</p>
+                    <pre><code>dwemerctl status
+dwemerctl doctor</code></pre>
+                    <p>Follow the startup log if the server does not become ready:</p>
+                    <pre><code>dwemerctl logs</code></pre>
+                    <p>Open an advanced maintenance shell only when you need to inspect the container directly:</p>
+                    <pre><code>dwemerctl shell</code></pre>
+                    <p>
+                        If the web interface is unavailable, confirm that Docker is running and that another service is not already using port <code>8081</code>.
+                    </p>
+                    <p>
+                        ARM computers are not supported. The Linux installer does not install Skyrim, Mod Organizer 2, SKSE, CHIM, Prisma, or Proton.
+                    </p>
+                </div>
+
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./remote-hosting-guide.html" rel="prev">&larr; Remote Hosting Guide</a>
+                <a class="lo-next" href="./log-files-and-debugging.html" rel="next">Next: Log Files &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

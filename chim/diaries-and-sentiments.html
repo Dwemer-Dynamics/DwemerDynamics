@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Diaries And Sentiments | NPC Feelings And Diaries | Dwemer Dynamics</title>
+    <meta name="description" content="How CHIM NPCs remember you: sentiments that track how NPCs feel about you, and diaries you can read or hear in game.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./diaries-and-sentiments.html" aria-current="page">Diaries And Sentiments</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Diaries And Sentiments sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#Sentiments">Sentiments</a></li>
+                        <li><a href="#SeeSentiments">Seeing feelings</a></li>
+                        <li><a href="#Diaries">Diaries</a></li>
+                        <li><a href="#ReadDiaries">Reading diaries</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimDiariesAndSentiments" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Diaries And Sentiments</h1>
+                    <p>NPCs remember what you do together. They build feelings about you and write about their days.</p>
+                </div>
+
+                <div class="card" id="Sentiments">
+                    <h2>Sentiments</h2>
+                    <p><b>What this does:</b> NPCs build real feelings about you from what you do together. Sentiments are on by default.</p>
+                    <ul>
+                        <li><b>17 feelings:</b> such as Trust, Respect, Loyalty, Gratitude, Affection, Fear, Rivalry and Resentment, each from 0 to 100.</li>
+                        <li><b>Learned in play:</b> your conversations, diary entries and thoughts that name you, fights and trades all count.</li>
+                        <li><b>Labels:</b> feelings become labels such as "Close Ally" or "Competitive Rival".</li>
+                        <li><b>Used in dialogue:</b> an NPC's strongest feelings shape how they answer you.</li>
+                        <li><b>Fading:</b> feelings fade over time without contact.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="SeeSentiments">
+                    <h2>Seeing Feelings</h2>
+                    <ul>
+                        <li>Open the NPC's page on the server (<b>Roleplay</b> &gt; <b>CHIM NPCs</b>) and choose the <b>Sentiments</b> tab.</li>
+                        <li><b>Feelings Toward The Player</b> shows each feeling as a bar, with labels and fading.</li>
+                        <li><b>Feelings Toward Others (Seeded)</b> shows starting feelings toward other named NPCs from their biography.</li>
+                        <li>Turn Sentiments off for a profile or one NPC if you prefer.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Diaries">
+                    <h2>Diaries</h2>
+                    <p><b>What this does:</b> NPCs write diaries about their days and about you.</p>
+                    <figure class="guide-figure" style="max-width: 720px;">
+                        <img src="../img/chim/diaries.webp" alt="The Diaries window showing Lydia&#x27;s diary entries with Play buttons" width="1040" height="760" loading="lazy">
+                        <figcaption>The in-game Diaries window.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>On request:</b> use <b>Write Diary</b> on the NPC wheel.</li>
+                        <li><b>Automatic:</b> turn on <b>Auto Diary</b> for an NPC. They write after you wait or sleep near them.</li>
+                        <li><b>Background Life:</b> NPCs on the Background Life roster write an entry each game day.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="ReadDiaries">
+                    <h2>Reading Diaries</h2>
+                    <ul>
+                        <li><b>In game:</b> <b>Diaries</b> in the CHIM menu lists every NPC who wrote in this game. Each entry shows why it was written. <b>Play</b> reads it aloud in the author's voice.</li>
+                        <li><b>Your diary:</b> <b>My Diary</b> is your character's private diary. Write it by hand on the server's Player page, or let CHIM write it after you sleep or wait.</li>
+                        <li><b>Narrator Diary:</b> a narrator can keep a diary too. Allow diary requests first, preview the events, then write an entry.</li>
+                        <li><b>On the server:</b> <b>Roleplay</b> &gt; <b>Diaries</b> shows a book or list view, with filters and PDF export.</li>
+                        <li><b>Diary books:</b> optional. A profile setting gives NPCs a readable journal with their latest entries.</li>
+                    </ul>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./chat-and-voice.html" rel="prev">&larr; Chat And Voice</a>
+                <a class="lo-next" href="./living-world.html" rel="next">Next: Background Life &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

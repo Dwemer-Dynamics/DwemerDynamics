@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Characters | Create Character And Item NPC | Dwemer Dynamics</title>
+    <meta name="description" content="Make new NPCs in Skyrim with CHIM: describe a character and spawn them with Create Character, or turn any item into an NPC.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./characters.html" aria-current="page">Characters</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Characters sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#CreateCharacter">Create Character</a></li>
+                        <li><a href="#ItemNpc">Item NPC</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimCharacters" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Characters</h1>
+                    <p>Make new people for your game, or give a voice to an object.</p>
+                </div>
+
+                <div class="card" id="CreateCharacter">
+                    <h2>Create Character</h2>
+                    <p><b>What this does:</b> makes a brand-new NPC for your game. Open it from <b>Create Character</b> in the CHIM menu.</p>
+                    <figure class="guide-figure" style="max-width: 720px;">
+                        <img src="../img/chim/create-character.webp" alt="Create Character in Basic mode, with a description box and Generate Character button" width="1200" height="540" loading="lazy">
+                        <figcaption>Create Character, Basic mode.</figcaption>
+                    </figure>
+                    <ol>
+                        <li><b>Basic:</b> describe your character in a line, or leave it blank for a random one.</li>
+                        <li>Click <b>Generate Character</b>. CHIM writes a draft.</li>
+                        <li>Switch to <b>Advanced</b> to change anything.</li>
+                        <li>Click <b>Save</b>, or <b>Save And Spawn</b> to place them in the world.</li>
+                    </ol>
+                    <h3 id="Advanced">Advanced</h3>
+                    <ul>
+                        <li><b>Character:</b> name, occupation, backstory, personality, speech style, current goal and voice.</li>
+                        <li><b>Appearance:</b> race, sex, face and disposition. Faces and outfits from optional asset packs show here too.</li>
+                        <li><b>Outfit &amp; Inventory:</b> browse outfits, pick a random one, or search for items.</li>
+                        <li><b>Placement:</b> where they start and where they travel to.</li>
+                        <li><b>Regenerate with AI:</b> rebuild the biography, appearance or equipment, and lock the parts you want to keep.</li>
+                        <li><b>Import:</b> load a CHIM character export.</li>
+                        <li><b>Start Background Life When Spawned:</b> give them a life of their own from the start.</li>
+                    </ul>
+                    <p>Nothing is written until you save. With Phantasm, outfit cards show the outfit as worn.</p>
+                </div>
+
+                <div class="card" id="ItemNpc">
+                    <h2>Item NPC</h2>
+                    <p><b>What this does:</b> turns an item in the world into an NPC you can talk to.</p>
+                    <figure class="guide-figure" style="max-width: 560px;">
+                        <img src="../img/chim/item-npc.webp" alt="The Item NPC panel with Item, Name, Description, Voice, a Private tick box and Create NPC" width="900" height="710" loading="lazy">
+                        <figcaption>Item NPC.</figcaption>
+                    </figure>
+                    <ol>
+                        <li>Aim at an item and use the <b>Item NPC</b> power, or open <b>Item NPC</b> in the CHIM menu.</li>
+                        <li>Pick the item, give it a name and a description, and choose a voice.</li>
+                        <li>Click <b>Create NPC</b>. The item glows and takes its new name.</li>
+                    </ol>
+                    <ul>
+                        <li><b>Private:</b> only you hear it. Other NPCs never know it exists.</li>
+                        <li>Item NPCs hear you and the events around them, talk while carried and keep memories.</li>
+                        <li>They have no face, lip sync or actions. People, stacks of items and items that are already NPCs cannot be used.</li>
+                    </ul>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./ingame-menus.html" rel="prev">&larr; In-Game Menus</a>
+                <a class="lo-next" href="./chat-and-voice.html" rel="next">Next: Chat And Voice &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

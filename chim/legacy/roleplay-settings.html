@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM (Legacy) Roleplay Settings | Dwemer Dynamics</title>
+    <meta name="description" content="CHIM settings for NPC records, quests, background activity, lore, diaries, memories and relationships.">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./installation.html">Installation</a></li>
+                <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./roleplay-settings.html" aria-current="page">Roleplay Settings</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Roleplay Settings sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#ChimNpcsMenu">CHIM NPCs Menu</a></li>
+                        <li><a href="#WorldAwareness">Inventory And World Awareness</a></li>
+                        <li><a href="#VanillaQuestDialogue">Traditional Quests</a></li>
+                        <li><a href="#AiQuestManager">AI Quest Manager</a></li>
+                        <li><a href="#BackgroundLife">Background Life</a></li>
+                        <li><a href="#OghmaInfinium">Oghma Infinium</a></li>
+                        <li><a href="#SoulgazeGallery">Soulgaze Gallery</a></li>
+                        <li><a href="#Diaries">Diaries</a></li>
+                        <li><a href="#Memories">Memories</a></li>
+                        <li><a href="#RelationshipSystem">Relationship System</a></li>
+                        <li><a href="#DirectorScenes">Director Scenes</a></li>
+                        <li><a href="#Hypnosis">Hypnosis</a></li>
+                        <li><a href="#SmartWait">Smart Wait</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
+                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugins.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-ai">AI services</p>
+            <ul aria-labelledby="lo-g-ai">
+                <li><a class="lo-item" href="./llm.html">Large Language Models</a></li>
+                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
+                <li><a class="lo-item" href="./tts.html">Text-to-Speech</a></li>
+                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
+                <li><a class="lo-item" href="./itt.html">Image-to-Text</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
+                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
+                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
+                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
+                <li><a class="lo-item" href="./linux-setup-guide.html">Linux Setup Guide</a></li>
+                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="RoleplaySettings" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM (Legacy) Roleplay Settings</h1>
+                    <p>
+                        These are the CHIM pages that shape the world beyond normal NPC dialogue.
+                        They control NPC records, quests, background activity, lore knowledge, screenshots, diaries, memories, and relationships.
+                    </p>
+                </div>
+
+                <div class="card" id="ChimNpcsMenu">
+                    <h3>CHIM NPCs Menu</h3>
+                    <p>
+                        <b>What this page does:</b> The CHIM NPCs menu is the main control page for individual AI characters. This is where you review and adjust how CHIM treats a specific NPC across the playthrough.
+                    </p>
+                    <ul>
+                        <li><b>Per-NPC basics:</b> Each NPC entry includes things like name, race, gender, voice, RefID, profile, and portrait so you can confirm the character sheet is correct.</li>
+                        <li><b>Profile control:</b> You can move an NPC onto a different CHIM profile, lock that profile so it stays fixed, or leave it more flexible.</li>
+                        <li><b>Prompt Head Override:</b> A small copy control imports the currently active prompt head into the NPC override field, giving you a complete starting point before you make character-specific edits.</li>
+                        <li><b>Roleplay features:</b> This page ties into dynamic profiles, middle-term memory, individual memory use, auto greetings, auto diaries, and background-life behavior.</li>
+                        <li><b>In-game editing:</b> Open the <b>Settings</b> hub from the Prisma CHIM menu and pick the <b>CHIM NPCs</b> tab to browse nearby or discovered characters and edit the same main sections without leaving Skyrim.</li>
+                        <li><b>Search and filtering:</b> You can filter by text, profile, favorites, locked NPCs, dynamic profile state, memory state, greeting behavior, and other useful NPC flags.</li>
+                        <li><b>Import and cleanup:</b> The page also supports JSON import and export, bulk profile switching, relationship rebuilding, and cleanup for unlocked NPCs.</li>
+                    </ul>
+                    <p>
+                        <b>The NPC editor:</b> Selecting a character opens their editor, which is split into tabs so you can work on one part of them at a time.
+                    </p>
+                    <ul>
+                        <li><b>History:</b> Each NPC has their own event history, so you can read what CHIM currently remembers about that specific character rather than the whole playthrough.</li>
+                        <li><b>Event injection:</b> Write an event and send it to that NPC, or optionally to another character as well when you want both of them to know something happened.</li>
+                        <li><b>Removing recent events:</b> Recent events can be deleted from an NPC's history when something misfired or you would rather it never happened.</li>
+                        <li><b>Background Life Goals:</b> Set the routine and purpose that character follows while you are elsewhere. See the <a href="./background-life.html"><b>Background Life guide</b></a> for how goals shape their days.</li>
+                        <li><b>Background Life inception:</b> Plant an idea in a character's mind so their off-screen choices start moving toward it, instead of waiting for them to think of it on their own.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="WorldAwareness">
+                    <h3>Inventory And World Awareness</h3>
+                    <p>
+                        <b>What this does:</b> CHIM records richer item and equipment data so NPCs can reason about what the player and nearby characters are carrying, wearing, collecting, or physically presenting.
+                    </p>
+                    <ul>
+                        <li><b>Equipment:</b> Standard and modded equipment slots are grouped into readable worn-equipment context instead of silently dropping non-vanilla slots.</li>
+                        <li><b>Inventory:</b> Item names, descriptions, keywords, quantities, and BaseIDs can be included in prompt context according to your context-detail settings.</li>
+                        <li><b>Concrete references:</b> Held and picked-up objects include a RefID when Skyrim exposes one, while stacked inventory and container entries use their shared BaseID.</li>
+                        <li><b>VR held items:</b> With HIGGS, CHIM can tell NPCs what the player is actively holding in either hand and keep that state separate from ordinary inventory.</li>
+                        <li><b>Handing items over:</b> When CHIM recognizes what you are holding, you can give that item to an NPC and have them react to it. This works in both flatscreen and VR.</li>
+                        <li><b>Acting on the world:</b> Use the <a href="./ingame-settings.html#ChimInteract">CHIM Interact</a> power to describe what you do to a person or object you aim at, optionally with an item or magic.</li>
+                        <li><b>Pickup noise control:</b> The global minimum-value setting decides which collected items are important enough to create an event for the AI.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="VanillaQuestDialogue">
+                    <h3>Traditional Quests</h3>
+                    <p>
+                        <b>What this does:</b> Supported Skyrim quests can be started and advanced through ordinary AI conversation with the quest NPC. You talk normally, and CHIM hands the result to Skyrim's own quest system.
+                    </p>
+                    <ul>
+                        <li><b>What is covered:</b> Vanilla and official DLC quests only by default. Radiant quests, the randomly generated ones like fetching an item from a nearby cave, are not supported.</li>
+                        <li><b>How to start one:</b> Speak plainly to the relevant NPC and use the words the quest is about, such as the person, place, item, or job involved, instead of picking a traditional dialogue topic.</li>
+                        <li><b>Seeing what is recognized:</b> Quest definitions live under <b>Immersion &#8594; AI Quest Manager &#8594; Traditional Quests</b>, so you can check which quests are covered and what wording they expect.</li>
+                        <li><b>Adding your own:</b> Modded quests can be added there too, as long as they are defined manually. Modded quests are not picked up automatically.</li>
+                        <li><b>Turning it off:</b> Traditional quest progression can be disabled through Global Settings if you would rather handle quests the normal way.</li>
+                        <li><b>Quest behavior:</b> Skyrim always stays the authority on quest state, but expect the occasional miss.</li>
+                        <li><b>Separate system:</b> Traditional Quests advance existing Skyrim quests. AI Quest Manager below creates new CHIM-driven storylines and objectives.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="AiQuestManager">
+                    <h3>AI Quest Manager</h3>
+                    <p>
+                        <b>What this page does:</b> AI Quest Manager is the page for generating, staging, starting, and stopping AI-driven questlines.
+                    </p>
+                    <ul>
+                        <li><b>Scenario setup:</b> You can give the system a player suggestion and extra AI instructions before it generates a quest idea.</li>
+                        <li><b>Quest flow:</b> The page supports generating a scenario, staging the storyline, starting the quest, requesting an end, and clearing stored quest state.</li>
+                        <li><b>Live tracking:</b> It shows staged storylines, running quests, current pending steps, next objectives, and the NPCs involved.</li>
+                        <li><b>New characters:</b> If a generated quest needs someone who does not exist yet, the system can create a new NPC of a supported playable race to fill that role.</li>
+                        <li><b>Reference tabs:</b> The quest hub also links to item types, NPC templates, outfits, and quest-system server logs.</li>
+                        <li><b>Important setup note:</b> Use <b>Send faction and location info</b> on the Tools page of the CHIM MCM first so the quest system knows where characters can travel.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="BackgroundLife">
+                    <h3>Background Life</h3>
+                    <p>
+                        <b>What this page does:</b> Background Life is CHIM's world-simulation map page. It is where you watch off-screen NPC activity and nudge the wider world forward.
+                    </p>
+                    <ul>
+                        <li><b>Web and in-game dashboards:</b> The Background Life page is available from the Roleplay web section and the Prisma CHIM menu. See the <a href="./background-life.html"><b>Background Life guide</b></a> for a complete walkthrough.</li>
+                        <li><b>World map and NPC list:</b> Select a tracked NPC to see where they are, what they are doing, and their recent events, letters, and inner thoughts.</li>
+                        <li><b>Actions and rules:</b> Turn actions, letters, and tracking on or off for each NPC, trigger a new action, or ask them to send a letter.</li>
+                        <li><b>Create NPCs:</b> Create a new Background Life character from a race, role, and known location while the game is running and unpaused.</li>
+                        <li><b>Rumors:</b> Create and manage rumors with a hold, type, content, and lifespan so off-screen stories can spread through the world.</li>
+                        <li><b>History:</b> Review travel, work, rest, trade, conversations, and other recorded activity in one event-style log.</li>
+                        <li><b>Trigger timing:</b> Background Life Trigger Time is configured in hours under Global Settings. The default is 24 hours.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="OghmaInfinium">
+                    <h3>Oghma Infinium</h3>
+                    <p>
+                        <b>What this page does:</b> Oghma Infinium is CHIM's lore knowledge system. It helps NPCs know the right things for who they are, instead of every character sounding equally informed about every topic.
+                    </p>
+                    <ul>
+                        <li><b>What it changes in play:</b> A blacksmith can sound more natural about weapons, an alchemist can know ingredient effects, and locals can know nearby places better than outsiders.</li>
+                        <li><b>How it shows up:</b> Oghma can affect direct conversations and NPC-to-NPC chatter, so it shapes ordinary roleplay instead of only special lore questions.</li>
+                        <li><b>Main idea:</b> Oghma helps NPCs know what they should know and, just as importantly, what they should not know.</li>
+                    </ul>
+                    <figure class="guide-figure" style="max-width: 441px;">
+                        <img src="../../img/roleplay-settings/oghma/karita-knowledge-classes.jpg" alt="Karita knowledge classes example">
+                        <figcaption>Example of an NPC knowledge-class list. These tags decide what that NPC can access in Oghma.</figcaption>
+                    </figure>
+                    <div id="KnowledgeClassesAndAccess">
+                    <h3>Knowledge Classes And Access</h3>
+                    <p>
+                        NPCs are given knowledge classes based on things like race, profession, location, factions, and sometimes their specific identity. Oghma checks those classes before deciding what information the NPC is allowed to use.
+                    </p>
+                    <ul>
+                        <li><b>Advanced article:</b> The deeper expert version of a topic for characters who should know specialist detail.</li>
+                        <li><b>Basic article:</b> The simpler version for ordinary informed people.</li>
+                        <li><b>Open common knowledge:</b> If the basic access tags are empty, the basic version is treated as common knowledge.</li>
+                        <li><b>No matching access:</b> If an NPC matches neither level, they should not suddenly sound informed on that subject.</li>
+                    </ul>
+                    <figure class="guide-figure" style="max-width: 1100px;">
+                        <img src="../../img/roleplay-settings/oghma/akatosh-example.jpg" alt="Akatosh Oghma knowledge example">
+                        <figcaption>Akatosh example: specialist tags can unlock the advanced writeup, while everyone else only gets the broader basic version.</figcaption>
+                    </figure>
+                    <p>
+                        This is why one NPC can sound scholarly about a topic while another can only give a vague answer, or no answer at all.
+                    </p>
+                    </div>
+
+                    <div id="OghmaExamples">
+                    <h3>How It Feels In Play</h3>
+                    <p>
+                        The best way to understand Oghma is by how it changes ordinary answers:
+                    </p>
+                    <ul>
+                        <li><b>Regional knowledge:</b> Someone from Riften may know Northwind Summit well, while people from farther away may know little or nothing.</li>
+                        <li><b>Profession knowledge:</b> A blacksmith, fisherman, or alchemist can sound more natural on their own subject area.</li>
+                        <li><b>Character limits:</b> If an NPC does not have the right tags for a subject like the Dark Brotherhood Sanctuary, they should not magically sound like an expert.</li>
+                    </ul>
+                    <figure class="guide-figure" style="max-width: 1200px;">
+                        <img src="../../img/roleplay-settings/oghma/northwind-example.jpg" alt="Northwind Summit Oghma example">
+                        <figcaption>Location knowledge can be limited by region, so nearby NPCs know more than distant ones.</figcaption>
+                    </figure>
+                    <figure class="guide-figure" style="max-width: 720px;">
+                        <img src="../../img/roleplay-settings/oghma/keyword-count.jpg" alt="Oghma keyword amount setting">
+                        <figcaption>You can adjust how many Oghma keywords are extracted from each response. More keywords can improve coverage, but also add more processing.</figcaption>
+                    </figure>
+                    <p>
+                        The design goal is that this knowledge appears naturally during conversation. You should not have to constantly ask "what do you know about X" for Oghma to matter.
+                    </p>
+                    </div>
+
+                    <div id="ManagingOghma">
+                    <h3>Managing Oghma Topics</h3>
+                    <p>
+                        HerikaServer includes an Oghma browser and editor so you can inspect topics and expand the knowledge base for your own mod list and canon.
+                    </p>
+                    <ul>
+                        <li><b>Browse topics:</b> You can search by topic or category and inspect what is already covered.</li>
+                        <li><b>Edit topics:</b> Each entry can include advanced text, basic text, access classes, tags, and category information.</li>
+                        <li><b>Support your own canon:</b> You are not limited to vanilla Skyrim. You can add custom topics that fit your load order and roleplay setup.</li>
+                        <li><b>Useful references:</b> The old guide also linked shared sheets for knowledge classes and broader Oghma topic coverage.</li>
+                    </ul>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../../img/roleplay-settings/oghma/oghma-menu.jpg" alt="Oghma browser menu">
+                        <figcaption>The Oghma browser lets you inspect what a specific NPC can see and filter topics by category.</figcaption>
+                    </figure>
+                    <figure class="guide-figure" style="max-width: 700px;">
+                        <img src="../../img/roleplay-settings/oghma/oghma-management.jpg" alt="Oghma topic editor">
+                        <figcaption>The management page is where you add and edit topics, advanced text, basic text, and access classes.</figcaption>
+                    </figure>
+                    <p>
+                        Useful references:
+                        <a href="https://docs.google.com/spreadsheets/d/1dcfctU-iOqprwy2BOc7___4Awteczgdlv8886KalPsQ/edit?gid=338893641#gid=338893641" target="_blank" rel="noopener noreferrer"><b>Oghma Knowledge Classes</b></a>,
+                        <a href="https://docs.google.com/spreadsheets/d/1dcfctU-iOqprwy2BOc7___4Awteczgdlv8886KalPsQ/edit?gid=243486711#gid=243486711" target="_blank" rel="noopener noreferrer"><b>Project Oghma</b></a>,
+                        <a href="https://www.youtube.com/watch?v=vY8cnwDtACs" target="_blank" rel="noopener noreferrer"><b>How we made AI NPCs smarter</b></a>,
+                        <a href="https://www.youtube.com/watch?v=NjQ399Qxb-c" target="_blank" rel="noopener noreferrer"><b>How we made AI NPCs dumber on purpose</b></a>.
+                    </p>
+                    </div>
+
+                    <div id="TopicPickingAndDynamicOghma">
+                    <h3>Topic Picking And Dynamic Oghma</h3>
+                    <p>
+                        Oghma does not just fire on one hard-coded keyword. It tries to choose the most relevant topic from the current conversation and surrounding context.
+                    </p>
+                    <figure class="guide-figure" style="max-width: 1100px;">
+                        <img src="../../img/roleplay-settings/oghma/topic-picking.jpg" alt="Oghma topic selection example">
+                        <figcaption>Topic picking uses recent dialogue, prior context, extracted keywords, and location signals to decide which lore article to pull.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Normal Oghma:</b> Pulls in the most relevant lore article for the current moment.</li>
+                        <li><b>Dynamic Oghma:</b> Lets knowledge change when quests progress, so world knowledge can evolve with your save.</li>
+                        <li><b>Why it matters:</b> This stops the lore layer from feeling frozen when your playthrough changes the world.</li>
+                    </ul>
+                    <p>
+                        Dynamic Oghma is what makes this system useful for changing quest states, faction shifts, and custom world progression instead of only static encyclopedia entries.
+                    </p>
+                    </div>
+                </div>
+
+                <div class="card" id="SoulgazeGallery">
+                    <h3>Soulgaze Gallery</h3>
+                    <p>
+                        <b>What this page does:</b> Soulgaze Gallery is the image archive for CHIM screenshots and scene captures.
+                    </p>
+                    <ul>
+                        <li><b>Gallery browser:</b> Images and videos are shown in one place, newest first, so you can quickly review captured moments.</li>
+                        <li><b>Basic management:</b> You can upload JPG or PNG files, open them, download them, and delete them from the gallery UI.</li>
+                        <li><b>In-game capture flow:</b> This page expects you to use the Soulgaze hotkey in game so those captures appear here automatically.</li>
+                        <li><b>Persistent scene descriptions:</b> Soulgaze descriptions can be reused as visual context when you return to a place.</li>
+                        <li><b>Lock as Location Description:</b> Lock the best capture for a location when you want CHIM to keep using that description.</li>
+                        <li><b>Extra image tools:</b> The lightbox also includes optional reimagine and animation actions for players who want alternate versions of a captured scene.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Diaries">
+                    <h3>Diaries</h3>
+                    <p>
+                        <b>What this page does:</b> Diaries is the main browser and editor for CHIM diary entries. It is where you read the written inner record CHIM creates for characters.
+                    </p>
+                    <ul>
+                        <li><b>Browsing:</b> Entries can be explored by person, by date, or as a larger full-history view.</li>
+                        <li><b>Reading modes:</b> You can open a character's diary in a book-style reading view as well as the normal list view.</li>
+                        <li><b>Play Audio:</b> Entries can be read aloud from both the web page and Prisma in game, using the voice configured for whoever wrote the diary.</li>
+                        <li><b>Physical diaries:</b> A profile can create one readable diary book in an NPC's inventory and keep it updated as new entries are written.</li>
+                        <li><b>Latest entry context:</b> Profiles can include an NPC's newest diary entry in future conversations.</li>
+                        <li><b>Export:</b> The page supports downloading the current diary view or exporting all diary entries.</li>
+                        <li><b>Editing and cleanup:</b> Individual entries can be edited or deleted, and there is also a full wipe option for the whole diary log.</li>
+                        <li><b>Player controls:</b> Player Roleplay has independent Auto Diary and Auto Diary Wait switches, so player diary generation can differ from NPC profile behavior.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Memories">
+                    <h3>Memories</h3>
+                    <p>
+                        <b>What this page does:</b> Memories are managed through the memory tab inside Events &amp; Memories. This is the long-term continuity layer that stops CHIM from treating every conversation like a fresh start.
+                    </p>
+                    <ul>
+                        <li><b>Memory summaries:</b> The page shows saved summaries with scope, participants, time coverage, and the actual summary text CHIM is carrying forward.</li>
+                        <li><b>System status:</b> It also shows whether the memory system is enabled and whether embeddings and TXT2VEC are available.</li>
+                        <li><b>Maintenance tools:</b> You can sync summaries manually, edit a summary, delete one summary, or wipe all saved summaries.</li>
+                        <li><b>Roleplay effect:</b> These summaries are what help CHIM keep continuity across long sessions, scene changes, and stretched playthroughs.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="RelationshipSystem">
+                    <h3>Relationship System</h3>
+                    <p>
+                        <b>What this page does:</b> The Relationship System tracks how characters feel about people, groups, and important ideas over time.
+                    </p>
+                    <ul>
+                        <li><b>What it tracks:</b> Emotional and social state like trust, warmth, resentment, fear, attachment, loyalty, or hostility.</li>
+                        <li><b>Who it applies to:</b> It is not only for the player. NPCs can build opinions about other NPCs, factions, causes, and recurring topics too.</li>
+                        <li><b>How it changes:</b> Conversations, praise, betrayal, repeated behavior, conflict, and major events can all improve or damage a relationship.</li>
+                        <li><b>What it changes in play:</b> The same NPC can answer very differently depending on who they are speaking to and how that relationship has developed so far.</li>
+                        <li><b>Separate from Oghma:</b> This system is about feelings and social history, not whether someone knows a fact.</li>
+                    </ul>
+                </div>
+                <div class="card" id="DirectorScenes">
+                    <h3>Director Scenes</h3>
+                    <p>Choose Director mode and describe the scene you want the nearby characters to perform.</p>
+                    <ul>
+                        <li><b>Give a direction:</b> Name the people involved and explain what you want the scene to be about. Your direction is not spoken as normal player dialogue.</li>
+                        <li><b>Watch the scene:</b> Characters speak in order and can carry out allowed actions. Enabled actions and the current scene still determine what they can do.</li>
+                        <li><b>Your turn:</b> When a character addresses you, the scene hands the conversation back to you. Start and stop notices show when Director is active.</li>
+                        <li><b>Change course:</b> Use the normal dialogue-stop controls when you want to interrupt.</li>
+                    </ul>
+                </div>
+                            <div class="card" id="Hypnosis">
+                    <h3>Hypnosis</h3>
+                    <p>Select an NPC in Prisma chat and use Hypnosis to give a one-off instruction that changes parts of their profile.</p>
+                    <ul>
+                        <li><b>What can change:</b> Personality, goals, speech style and occupation.</li>
+                        <li><b>Check the result:</b> Open the NPC profile afterward and review the changes before continuing the scene.</li>
+                        <li><b>Quest models:</b> Global Connectors includes separate Quest Creation and Quest Engine choices for creating and running AI quests.</li>
+                    </ul>
+                </div>
+                <div class="card" id="SmartWait">
+                    <h3>Smart Wait</h3>
+                    <p>Use Smart Wait to describe what happens while time passes, then let the Narrator tell the scene.</p>
+                    <ol>
+                        <li>Open CHIM Chat and choose <b>Smart Wait</b> from the Mode list. It has no typed shortcut symbol and is not on the Mode Wheel.</li>
+                        <li>Describe what happens while you wait, such as the camp settling down for the night, and send it. You do not need to target an NPC.</li>
+                        <li>Skyrim's Wait menu opens. Choose how long to wait as usual.</li>
+                    </ol>
+                    <ul>
+                        <li><b>Before you start:</b> The <b>Summaries</b> connector must be set up and available under Global Connectors, and the Narrator must have loaded with CHIM.</li>
+                        <li><b>Narration:</b> The scene is prepared in the background and the Narrator describes it once it is ready, which can be after the wait has finished.</li>
+                        <li><b>Normal waiting rules:</b> If Skyrim would not let you wait, such as with enemies nearby, the Wait menu does not open.</li>
+                        <li><b>One scene at a time:</b> Wait for the current scene before starting another.</li>
+                        <li><b>Loading a save:</b> Loading an earlier save discards a scene that has not been told yet.</li>
+                        <li><b>Afterwards:</b> Chat returns to Standard mode after each Smart Wait message.</li>
+                    </ul>
+                </div>
+</span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./configuration.html" rel="prev">&larr; Configuration</a>
+                <a class="lo-next" href="./background-life.html" rel="next">Next: Background Life &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
+
+

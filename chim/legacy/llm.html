@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM (Legacy) Large Language Model Services | Dwemer Dynamics</title>
+    <meta name="description" content="The large language model (LLM) services CHIM supports, hosted and local, and how to connect them in HerikaServer.">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./installation.html">Installation</a></li>
+                <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./roleplay-settings.html">Roleplay Settings</a></li>
+                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
+                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugins.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-ai">AI services</p>
+            <ul aria-labelledby="lo-g-ai">
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./llm.html" aria-current="page">Large Language Models</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Large Language Models sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#LocalModels">Services</a></li>
+                        <li><a href="#OpenRouterService">OpenRouter</a></li>
+                        <li><a href="#OpenAIService">OpenAI</a></li>
+                        <li><a href="#GoogleService">Google</a></li>
+                        <li><a href="#GroqService">Groq</a></li>
+                        <li><a href="#NanoGptService">Nano-GPT</a></li>
+                        <li><a href="#Player2Service">Player2</a></li>
+                        <li><a href="#CustomService">Use Your Own LLM Provider</a></li>
+                        <li><a href="#DedicatedModels">Models For Other Tasks</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
+                <li><a class="lo-item" href="./tts.html">Text-to-Speech</a></li>
+                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
+                <li><a class="lo-item" href="./itt.html">Image-to-Text</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
+                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
+                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
+                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
+                <li><a class="lo-item" href="./linux-setup-guide.html">Linux Setup Guide</a></li>
+                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="LargeLanguageModels" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM (Legacy) Large Language Model Services</h1>
+                    <p>
+                        These are the current large language model services exposed in HerikaServer for CHIM.
+                    </p>
+                </div>
+
+                <div class="card" id="LocalModels">
+                    <h2>Services</h2>
+                    <h3>Local Models</h3>
+                    <p>
+                        CHIM can use LM Studio inside DwemerDistro through the launcher's <b>LLM Studio</b> component, or connect to a separate LM Studio or KoboldCPP server.
+                        Follow the <a href="./local-llm-guide.html"><b>Local LLM Guide</b></a> for the complete setup.
+                    </p>
+                </div>
+
+                <div class="card" id="OpenRouterService">
+                    <h3>OpenRouter</h3>
+                    <p>
+                        OpenRouter is the easiest general starting point for most CHIM users. It gives you one account that can access many different AI models, so you can try options without constantly rebuilding your setup.
+                    </p>
+                    <p><a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer"><b>OpenRouter</b></a></p>
+                </div>
+
+                <div class="card" id="OpenAIService">
+                    <h3>OpenAI</h3>
+                    <p>
+                        OpenAI connects CHIM straight to GPT models. It is a simple choice if you already use OpenAI and want a more direct setup instead of browsing lots of model options.
+                    </p>
+                    <p><a href="https://platform.openai.com/signup" target="_blank" rel="noopener noreferrer"><b>OpenAI</b></a></p>
+                </div>
+
+                <div class="card" id="GoogleService">
+                    <h3>Google</h3>
+                    <p>
+                        Google uses Gemini models for your CHIM conversations. It is another mainstream cloud option if you prefer Google's AI tools or want to compare its style against OpenAI and OpenRouter.
+                    </p>
+                    <p><a href="https://ai.google.dev/" target="_blank" rel="noopener noreferrer"><b>Google AI Studio</b></a></p>
+                </div>
+
+                <div class="card" id="GroqService">
+                    <h3>Groq</h3>
+                    <p>
+                        Groq is mainly about speed. It can make CHIM feel more responsive because replies tend to come back quickly, which some players prefer for fast back-and-forth dialogue.
+                    </p>
+                    <p><a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer"><b>Groq</b></a></p>
+                </div>
+
+                <div class="card" id="NanoGptService">
+                    <h3>Nano-GPT</h3>
+                    <p>
+                        Nano-GPT is another hosted service that gives you access to AI models without running them on your own PC. Think of it as an alternative provider if you want more choice outside the biggest platforms.
+                    </p>
+                    <p><a href="https://nano-gpt.com/" target="_blank" rel="noopener noreferrer"><b>Nano-GPT</b></a></p>
+                </div>
+
+                <div class="card" id="Player2Service">
+                    <h3>Player2</h3>
+                    <p>
+                        Player2 is for people who want CHIM to talk to a local AI app on their own machine. It is useful if you want more control over what model you use, but it is usually less beginner-friendly than cloud services.
+                    </p>
+                    <p><a href="http://127.0.0.1:4315/v1/chat/completions" target="_blank" rel="noopener noreferrer"><b>Player2 Local Endpoint</b></a></p>
+                </div>
+
+                <div class="card" id="CustomService">
+                    <h2 id="CustomConnector">Use Your Own LLM Provider</h2>
+                    <p>
+                        OpenRouter is optional. CHIM can connect to other hosted or local services through a Custom connector.
+                    </p>
+
+                    <h3>Before You Start</h3>
+                    <p>Get these details from your provider:</p>
+                    <ul>
+                        <li>An API key, unless the service runs locally without one.</li>
+                        <li>The complete chat-completions URL.</li>
+                        <li>The exact model name the provider expects.</li>
+                    </ul>
+
+                    <h3>Create the Connector</h3>
+                    <ol>
+                        <li>Open <b>API Keys</b>. Save the provider's key in a preset entry, or add a named custom key.</li>
+                        <li>Open <b>Large Language Models</b>, select <b>New Connector</b>, then choose <b>Custom</b>.</li>
+                        <li>Enter a clear <b>Name</b>, the complete <b>URL</b>, and the provider's exact <b>Model</b> name.</li>
+                        <li>Choose the matching <b>Driver</b>. Common choices include <b>OpenAI JSON</b> for OpenAI-compatible services, <b>Google OpenAI JSON</b> for Gemini, and <b>Groq JSON</b> for Groq.</li>
+                        <li>Select the API key you saved.</li>
+                        <li>Leave Reasoning Model Fix, Enforce JSON, JSON Schema, Prefill JSON, and Disable Streaming unchanged unless the provider specifically requires them.</li>
+                        <li>Click <b>Save</b>, then <b>Test</b>. Do not assign the connector until the test succeeds.</li>
+                    </ol>
+
+                    <h3>Example: Google Gemini</h3>
+                    <p>Gemini is one example of a provider you can add manually:</p>
+                    <ul>
+                        <li><b>API key:</b> Save your Google AI Studio key under the Google preset or a named custom key.</li>
+                        <li><b>URL:</b> <code>https://generativelanguage.googleapis.com/v1beta/openai/chat/completions</code></li>
+                        <li><b>Driver:</b> Google OpenAI JSON</li>
+                        <li><b>Model:</b> Use the exact current model name shown in Google AI Studio.</li>
+                    </ul>
+                    <p>
+                        The built-in Google connector is simpler for most users. Use Custom when you want manual control over the endpoint and model. See <a href="https://ai.google.dev/gemini-api/docs/openai" target="_blank" rel="noopener noreferrer"><b>Google's OpenAI compatibility guide</b></a> for its current endpoint and model guidance.
+                    </p>
+
+                    <h3>Use It in CHIM</h3>
+                    <p>
+                        Open <b>Profiles</b> and select the connector for Standard, Fast, Powerful, Experimental, Diary, or Formatter. For shared work such as summaries, memories, Background Life, Director Mode, relationships, or Oghma, assign it under <b>Global Settings</b> - <b>Global Connectors</b>.
+                    </p>
+
+                    <h3>If the Test Fails</h3>
+                    <ul>
+                        <li><b>401 or 403:</b> Check the selected API key and the provider account.</li>
+                        <li><b>404:</b> Check the full URL and model name.</li>
+                        <li><b>No usable response:</b> Make sure the selected driver matches the provider's response format.</li>
+                        <li><b>Invalid JSON:</b> Try a model that handles structured responses well. Only enable the advanced JSON options when the provider supports them.</li>
+                    </ul>
+                </div>
+            <div class="card" id="DedicatedModels"><h3>Models For Other Tasks</h3><p>Global Connectors lets you choose separate models for Director, Background Life, dynamic profiles, memories, scene classification and quests. Quest Creation Connector and Quest Engine Connector are separate choices.</p><p>Use <a href="./local-llm-guide.html">Local LLMs</a> when you want to run a model on your own computer.</p></div>
+</span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./ingame-settings.html" rel="prev">&larr; Skyrim Settings</a>
+                <a class="lo-next" href="./local-llm-guide.html" rel="next">Next: Local LLMs &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
+
+

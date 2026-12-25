@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM (Legacy) Configuration | Dwemer Dynamics</title>
+    <meta name="description" content="Plain-language guide to the CHIM setup pages in HerikaServer: Global Settings, Profiles and CHIM NPCs.">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./installation.html">Installation</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./configuration.html" aria-current="page">Configuration</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Configuration sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#GeneralSettings">General Settings</a></li>
+                        <li><a href="#Profiles">Profiles</a></li>
+                        <li><a href="#ApiKeys">API Keys</a></li>
+                        <li><a href="#Narration">Narration</a></li>
+                        <li><a href="#PlayerRoleplay">Player Roleplay</a></li>
+                        <li><a href="#ActionEditor">Action Editor</a></li>
+                        <li><a href="#PromptsManager">Prompts Manager</a></li>
+                        <li><a href="#PlaythroughSaves">Playthrough Saves</a></li>
+                        <li><a href="#ProfileTimingAndContext">Profile Updates And Event Filters</a></li>
+                    </ol>
+                </li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./roleplay-settings.html">Roleplay Settings</a></li>
+                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
+                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugins.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-ai">AI services</p>
+            <ul aria-labelledby="lo-g-ai">
+                <li><a class="lo-item" href="./llm.html">Large Language Models</a></li>
+                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
+                <li><a class="lo-item" href="./tts.html">Text-to-Speech</a></li>
+                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
+                <li><a class="lo-item" href="./itt.html">Image-to-Text</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
+                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
+                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
+                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
+                <li><a class="lo-item" href="./linux-setup-guide.html">Linux Setup Guide</a></li>
+                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="Configuration" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM (Legacy) Configuration</h1>
+                    <p>
+                        This page explains the main CHIM setup pages inside HerikaServer in plain language.
+                        Use it once your install is working and you want to tune how CHIM behaves in play.
+                    </p>
+                    <p>
+                        Global Settings, Profiles, and CHIM NPCs can also be edited in game from the <b>Settings</b> hub on the Prisma Master Menu, so quick changes do not need a trip to the web interface.
+                    </p>
+                </div>
+
+                <div class="card" id="GeneralSettings">
+                    <h3>General Settings</h3>
+                    <p>
+                        <b>What this page does:</b> This is the global behavior page for CHIM. Changes here affect the whole playthrough, not just one NPC or one profile.
+                    </p>
+                    <ul>
+                        <li><b>Prompt:</b> Sets the main instruction text CHIM follows and the mood list it can use when it formats emotional tags.</li>
+                        <li><b>Rechat:</b> Chooses how follow-up conversation is targeted. Tight, Conversational, Group, and Random modes range from strict speaker continuity to looser multi-NPC conversation, and the active mode can also be changed from the Prisma chatbox.</li>
+                        <li><b>Memory:</b> Turns long-term memory on or off, controls whether text2vec is used, and decides how often CHIM writes fresh summaries.</li>
+                        <li><b>Global Connectors:</b> Chooses the shared AI brains used for player respeech, summaries, middle-term memory and Background Life, scene classification, dynamic profiles, director mode, relationship handling, and custom Oghma work.</li>
+                        <li><b>Context:</b> Filters what world information is sent into prompts, including event types, timestamps, power awareness, item detail policies, and noisy item, location, or magic data you may want to trim out.</li>
+                        <li><b>Prompt Context Selections:</b> Lets you choose which character, appearance, equipment, inventory, relationship, and general-context buckets CHIM should carry into conversations.</li>
+                        <li><b>Misc:</b> Covers auto-locking profiles, auto-filling custom profiles, Background Life Trigger Time in hours, end-conversation cooldowns.</li>
+                        <li><b>Translation:</b> Handles DeepL-based text and audio translation for players who want CHIM to speak across languages.</li>
+                    </ul>
+                    <p>
+                        <b>Background Life:</b> Choose its model under <b>Global Connectors</b>, set its timing under <b>Misc</b>, and give each NPC a routine in <b>Background Life Goals</b>. See the <a href="./background-life.html"><b>Background Life guide</b></a> for the full walkthrough.
+                    </p>
+                </div>
+
+                <div class="card" id="Profiles">
+                    <h3>Profiles</h3>
+                    <p>
+                        <b>What this page does:</b> Profiles are reusable behavior presets for NPCs and narrator setups. Instead of configuring every character one by one, you build profile bundles and assign characters to them.
+                    </p>
+                    <ul>
+                        <li><b>Basic profile setup:</b> Each profile has a label and an optional slot from 1 to 4 so you can swap to it more easily in game.</li>
+                        <li><b>Behavior defaults:</b> A profile can be the default for newly discovered NPCs or the default narrator setup, and it also decides whether dynamic profile changes are allowed.</li>
+                        <li><b>Dynamic Profile fields:</b> You can choose whether CHIM is allowed to evolve personality, speech style, and goals for NPCs using that profile.</li>
+                        <li><b>Diary options:</b> Profiles control automatic diary writing, wait-event diaries, physical in-game diary books, and whether the latest entry is included in that NPC's conversation context.</li>
+                        <li><b>Connector choices:</b> Each profile can use its own Standard, Fast, Powerful, Experimental, Diary, and Formatter large language models, plus its own Text-to-Speech and Image-to-Text connectors.</li>
+                        <li><b>Random LLM selection:</b> A profile can rotate between its assigned conversation models instead of always using one fixed LLM.</li>
+                        <li><b>Import and assignment:</b> Imported names are cleaned before saving. During import you can make the profile the default and optionally move NPCs using the previous default or no profile onto it.</li>
+                        <li><b>Workflow tools:</b> The page also supports cloning, exporting, importing, testing all profiles, and assigning simple profile rules by source mod, faction, race, or other character details.</li>
+                        <li><b>In play:</b> NPCs using the same profile inherit the same overall behavior style, so this is the fastest way to make groups of characters feel different.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="ApiKeys">
+                    <h3>API Keys</h3>
+                    <p>
+                        <b>What this page does:</b> API Keys is the shared login page for CHIM services. You save provider keys here once, then the connector pages reuse them.
+                    </p>
+                    <ul>
+                        <li><b>Preset keys:</b> The page has built-in entries for OpenRouter, OpenAI, Deepgram, Google, Azure, and ElevenLabs.</li>
+                        <li><b>Custom keys:</b> You can also add your own named key rows for other supported services.</li>
+                        <li><b>Used across CHIM:</b> These saved keys are then selected by the Large Language Model, Text-to-Speech, Speech-to-Text, and Image-to-Text pages.</li>
+                        <li><b>Quick testing:</b> Some providers can be tested directly from this page so you can catch a bad key before troubleshooting the rest of the setup.</li>
+                    </ul>
+                    <p>
+                        OpenRouter is optional. Follow <a href="./llm.html#CustomConnector"><b>Use Your Own LLM Provider</b></a> to connect CHIM to another compatible hosted or local service.
+                    </p>
+                </div>
+
+                <div class="card" id="PlaythroughManager"><p>See <a href="#PlaythroughSaves">Playthrough Saves</a> for saving and switching your AI history.</p></div>
+
+                <div class="card" id="Narration">
+                    <h3>Narration</h3>
+                    <p>
+                        <b>What this page does:</b> This page controls how The Narrator behaves, how often it speaks, and what voice and profile it uses.
+                    </p>
+                    <ul>
+                        <li><b>Core narrator toggles:</b> You can turn the narrator on or off, keep it limited to book-style narration, hide it from normal context, and decide whether it can write diary content.</li>
+                        <li><b>Inline narration:</b> This decides what happens to *asterisked* narration. It can be spoken by the NPC, handed to The Narrator, removed, or left visible as text while being excluded from TTS.</li>
+                        <li><b>Cleanup options:</b> Asterisk cleanup is handled separately for display and speech, so action text can remain readable without forcing a particular narration voice.</li>
+                        <li><b>Welcome, random, and bored commentary:</b> You can tune welcome lines on load, random scene comments, and bored-event narrator takeovers with chance and cooldown controls.</li>
+                        <li><b>Quest comments:</b> Lets The Narrator react to quest objective updates, again with its own chance and cooldown settings.</li>
+                        <li><b>Profile and voice:</b> You choose the narrator profile, voice ID, and Oghma knowledge tags from here.</li>
+                        <li><b>Diary memory:</b> The Narrator can recall relevant diary entries from NPCs, or be restricted to entries written by The Narrator.</li>
+                        <li><b>Advanced narrator behavior:</b> The page also includes narrator-specific dynamic profile options, narrator action toggles, and narrator prompt overrides.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="PlayerRoleplay">
+                    <h3>Player Roleplay</h3>
+                    <p>
+                        <b>What this page does:</b> This page is your player character sheet for CHIM. It tells the system who your character is, how they sound, and what information CHIM should track about them.
+                    </p>
+                    <ul>
+                        <li><b>Identity:</b> You can define the player name, physical description, and character background so NPCs have a stable idea of who you are.</li>
+                        <li><b>Bio visibility:</b> A simple toggle decides whether all NPCs know your background or whether that knowledge stays mainly with The Narrator.</li>
+                        <li><b>Speech style:</b> You can write your own player speech style or generate one so CHIM better preserves your character voice during roleplay.</li>
+                        <li><b>Player diaries:</b> The player has independent Auto Diary and Auto Diary Wait controls, so sleeping or waiting does not have to follow the NPC profile diary policy.</li>
+                        <li><b>Player TTS:</b> The page includes a dedicated player voice path with connector, voice, language, and provider-specific overrides.</li>
+                        <li><b>Live tracked data:</b> It also shows and stores current equipment, inventory, skills, and grouped Skyrim stats so the roleplay stays grounded in your actual playthrough.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="ActionEditor">
+                    <h3>Action Editor</h3>
+                    <p>
+                        <b>What this page does:</b> Action Editor controls which gameplay actions CHIM is allowed to use and where those actions are allowed to appear.
+                    </p>
+                    <ul>
+                        <li><b>Main editor:</b> The normal table keeps the action name, description, enabled state, and the controls most players need visible without exposing the full implementation.</li>
+                        <li><b>Enabled state:</b> Disabling an action removes the AI's permission to use it without changing the shipped base definition.</li>
+                        <li><b>Require Confirmation:</b> Supported actions can run automatically or wait for an Accept or Decline prompt in Prisma. Declining hard-cancels the action without generating another AI reply.</li>
+                        <li><b>Custom actions:</b> Imported and plugin-provided actions use the same confirmation control when their dispatch path supports game-side confirmation.</li>
+                        <li><b>Advanced Options:</b> Scope, return message, follow-up behavior, parameters, metadata, script proxy details, requirements, and action-specific settings live in a separate modal.</li>
+                        <li><b>Reset Override:</b> Removes your custom action settings and returns the row to its shipped definition.</li>
+                        <li><b>Filtering:</b> The page includes live search and scope filters so you can quickly find the exact action you need.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="PromptsManager">
+                    <h3>Prompts Manager</h3>
+                    <p>
+                        <b>What this page does:</b> Prompts Manager is the page for editing CHIM's built-in prompt text one prompt at a time.
+                    </p>
+                    <ul>
+                        <li><b>Prompt browsing:</b> The table is searchable by prompt key, description, status, and preview text.</li>
+                        <li><b>Default versus custom:</b> Each row shows the shipped default prompt and any custom replacement you have added.</li>
+                        <li><b>Edit and clear:</b> You can override only the prompts you care about, or clear a custom prompt to instantly fall back to the default.</li>
+                        <li><b>Import and export:</b> Custom prompt changes can be exported or imported as CSV for backup or sharing.</li>
+                    </ul>
+                </div>
+                <div class="card" id="PlaythroughSaves">
+                    <h3>Playthrough Saves</h3>
+                    <p>Keep a separate AI history for each character. These saves hold CHIM conversations, memories and character state; keep saving your game normally too.</p>
+                    <ul>
+                        <li><b>Choose a playthrough:</b> Use the picker on the server home page to switch or start a new playthrough. Read the save details before choosing.</li>
+                        <li><b>Save and transfer:</b> Open Playthrough Management to manage your saves. Download a save for backup or import one when moving your AI history.</li>
+                        <li><b>Automatic switching:</b> Turn on <b>Automatically switch playthroughs</b> in the storage controls to match your loaded character. This is off by default. Reload your game save after enabling it and follow any prompt to associate an existing playthrough.</li>
+                        <li><b>Before switching:</b> The current AI progress is saved before the other playthrough is loaded.</li>
+                        <li><b>Loading an older game save:</b> AI history follows the game timeline. Automatic recovery saves use the <b>Game days behind</b> threshold. Check the recovery message and saved playthroughs if you need the later AI state.</li>
+                        <li><b>Cleanup:</b> Storage and Cleanup lets you choose which categories to clean and how old entries must be. Event cleanup is off by default. Review the category carefully before deleting anything.</li>
+                    </ul>
+                </div>
+                <div class="card" id="ProfileTimingAndContext">
+                    <h3>Profile Updates And Event Filters</h3>
+                    <p>Choose how often characters develop and which events they use in conversation.</p>
+                    <ul>
+                        <li><b>Profile timing:</b> Set the dynamic-profile interval in the web settings, in game hours. Check the selected profile and any NPC override when one character needs a different schedule. The old game-menu timer is no longer the place to set it.</li>
+                        <li><b>Event Type Filter:</b> Tick an event type to exclude it from conversation context. Add a custom event type when it is not listed. This does not delete the saved event.</li>
+                        <li><b>Voice:</b> See <a href="./tts.html#VoiceTools">Voice Tools</a> for voice effects and pronunciation changes.</li>
+                    </ul>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./installation.html" rel="prev">&larr; Installation</a>
+                <a class="lo-next" href="./roleplay-settings.html" rel="next">Next: Roleplay Settings &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
+
+

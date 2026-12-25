@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM (Legacy) Plugins | Dwemer Dynamics</title>
+    <meta name="description" content="Extend CHIM with server plugins that add settings pages, prompt context, AI actions and integrations.">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+        <a class="lo-install" href="./installation.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
+                <a class="lo-install" href="./installation.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./installation.html">Installation</a></li>
+                <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./roleplay-settings.html">Roleplay Settings</a></li>
+                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
+                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./plugins.html" aria-current="page">Plugins</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Plugins sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#PluginManager">Plugin Manager</a></li>
+                        <li><a href="#ChimCustom">Plugins</a></li>
+                        <li><a href="#TwitchBot">CHIM Twitch Bot</a></li>
+                        <li><a href="#MindMap">CHIM Mind Map</a></li>
+                        <li><a href="#EquipmentAndBathing">Equipment And Bathing</a></li>
+                    </ol>
+                </li>
+            </ul>
+            <p class="lo-group" id="lo-g-ai">AI services</p>
+            <ul aria-labelledby="lo-g-ai">
+                <li><a class="lo-item" href="./llm.html">Large Language Models</a></li>
+                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
+                <li><a class="lo-item" href="./tts.html">Text-to-Speech</a></li>
+                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
+                <li><a class="lo-item" href="./itt.html">Image-to-Text</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
+                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
+                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
+                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
+                <li><a class="lo-item" href="./linux-setup-guide.html">Linux Setup Guide</a></li>
+                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="Plugins" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM (Legacy) Plugins</h1>
+                    <p>
+                        Server plugins extend CHIM without modifying the core server. They can add configuration pages, prompt context, AI actions, database-backed features, external integrations, and supporting services.
+                    </p>
+                </div>
+
+                <div class="card-green" id="PluginManager">
+                    <h2>Plugin Manager</h2>
+                    <p>
+                        Install and manage plugins from the CHIM web interface. Plugin Manager lists public GitHub repositories tagged <code>chim-plugin</code>; select <b>Refresh Plugins</b> to check for new plugins and updates. Plugins can provide their own configuration page and run versioned database migrations during installation.
+                    </p>
+                    <p>
+                        A listing is not a review or endorsement. Plugins run with full server access, so install only from authors you trust. Plugin authors should read the <a href="./plugin-guide.html">CHIM Plugin Guide</a>.
+                    </p>
+                    <ul>
+                        <li>Installed server plugins live under <code>HerikaServer/ext</code>.</li>
+                        <li>Plugin-owned tables use the shared PostgreSQL <code>plugins</code> schema.</li>
+                        <li>Some integrations also require a matching Skyrim mod or SKSE plugin.</li>
+                    </ul>
+                    <p>
+                        Supported Skyrim mods can now bundle their matching server plugin. When the game starts, CHIM checks the package and installs or updates it on the connected server automatically, so players do not need to copy the server half by hand.
+                    </p>
+                </div>
+
+                <div class="card" id="ChimCustom">
+                    <h2>Plugins</h2>
+                    <h3>CHIM Custom</h3>
+                    <p>
+                        CHIM Custom adds optional awareness for supported Skyrim mods. Its SKSE component detects visible survival and cleanliness state, then its server plugin adds that state to focused character context without writing it into event history.
+                    </p>
+                    <ul>
+                        <li><b>Dirt and Blood:</b> dirt, blood, cleanliness, and washing state.</li>
+                        <li><b>Bathing in Skyrim - Renewed:</b> dirtiness tier, bathing, and soapy state.</li>
+                        <li><b>SunHelm Survival:</b> hunger, thirst, exhaustion, and cold state.</li>
+                        <li><b>Starfrost:</b> hunger, exhaustion, and cold state.</li>
+                    </ul>
+                    <p><a href="https://github.com/Dwemer-Dynamics/CHIM-Custom" target="_blank" rel="noopener noreferrer"><b>CHIM Custom Source Code</b></a></p>
+                </div>
+
+                <div class="card" id="TwitchBot">
+                    <h3>CHIM Twitch Bot</h3>
+                    <p>
+                        The Twitch Bot plugin lets your Twitch chat interact with CHIM while you play. Viewers can help drive scenes, speak through the player, or push AI characters into more chaotic roleplay moments depending on how you configure it.
+                    </p>
+                    <ul>
+                        <li><b>What it is for:</b> streamer-driven or viewer-driven CHIM sessions where chat actively influences the game.</li>
+                        <li><b>What it changes:</b> viewers can prompt AI NPCs, steer direction, and create social scene interactions through Twitch chat.</li>
+                        <li><b>Why it matters:</b> it turns CHIM into something your audience can play with you instead of only watching passively.</li>
+                    </ul>
+                    <p><a href="https://github.com/Dwemer-Dynamics/CHIM-Twitch-Bot" target="_blank" rel="noopener noreferrer"><b>CHIM Twitch Bot Source Code</b></a></p>
+                </div>
+
+                <div class="card" id="MindMap">
+                    <h3>CHIM Mind Map</h3>
+                    <p>
+                        Mind Map is a 3D memory visualizer for CHIM. It shows how your TXT2VEC memories connect to each other, which characters appear most often, and how events cluster across a playthrough.
+                    </p>
+                    <ul>
+                        <li><b>What it is for:</b> exploring your CHIM memory graph visually instead of reading it only through logs and tables.</li>
+                        <li><b>What it needs:</b> TXT2VEC or embedding-based memory features need to be enabled and your memories need to be synced first.</li>
+                        <li><b>Why it matters:</b> it gives you a much easier way to understand what CHIM remembers and how those memories relate over time.</li>
+                    </ul>
+                    <p><a href="https://github.com/Dwemer-Dynamics/CHIM-MindMap" target="_blank" rel="noopener noreferrer"><b>CHIM Mind Map Source Code</b></a></p>
+                </div>
+                <div class="card" id="EquipmentAndBathing">
+                    <h3>Equipment And Bathing</h3>
+                    <p>These optional integrations are available through the plugin catalog. Install their matching Skyrim requirements and patches as well as the server plugin.</p>
+                    <ul>
+                        <li><b>CHIM-BES:</b> Lets NPCs comment when Breakable Equipment System breaks their gear in combat. See the <a href="https://github.com/hey-danielx/CHIM-BES">plugin setup</a>.</li>
+                        <li><b>CHIM-BiSR:</b> Lets followers comment on Bathing in Skyrim dirt and bathe when water or a wash basin is nearby. See the <a href="https://github.com/hey-danielx/CHIM-BiSR">plugin setup</a>.</li>
+                    </ul>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./itt.html" rel="prev">&larr; Image-to-Text</a>
+                <a class="lo-next" href="./plugin-guide.html" rel="next">Next: Plugin Guide &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
