@@ -50,19 +50,23 @@
             </ul>
             <p class="lo-group" id="lo-g-help">Help</p>
             <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./troubleshooting.html">Troubleshooting</a></li>
                 <li>
                     <div class="lo-current">
                         <a class="lo-item" href="./two-machines.html" aria-current="page">Two-Machine Setup</a>
                         <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Two-Machine Setup sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
                     </div>
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-                        <li><a href="#PointTheGame">Point the game at the server</a></li>
-                        <li><a href="#Browser">Server pages from any browser</a></li>
+                        <li><a href="#PointTheGame">Point The Game At The Server</a></li>
+                        <li><a href="#Browser">Server Pages From Any Browser</a></li>
                         <li><a href="#Wsl">WSL</a></li>
-                        <li><a href="#Safety">Keep it safe</a></li>
+                        <li><a href="#Safety">Keep It Safe</a></li>
                     </ol>
                 </li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -91,11 +95,12 @@
                     <h2>Point The Game At The Server</h2>
                     <ol>
                         <li>Find the server's network address, for example <code>192.168.1.50</code>.</li>
-                        <li>In game, open CHIM Settings, then <b>CHIM MCM</b> &gt; <b>Status</b>.</li>
-                        <li>Under <b>Server Address</b>, set <b>Server</b> to <code>http://&lt;server address&gt;:8100/chim</code>. Leave <b>Live Updates</b> empty.</li>
+                        <li>In game, open the CHIM menu and click <b>Settings</b>. On the <b>CHIM MCM</b> tab, open <b>Status</b>. (The SkyUI MCM has no address field.)</li>
+                        <li>Under <b>Server Address</b>, set <b>Server</b> to <code>http://&lt;server address&gt;:8100/chim</code>.</li>
+                        <li>If <b>Live Updates</b> has an address, clear it. Left empty, CHIM uses the Server address for live updates too.</li>
                         <li>Restart the game.</li>
                     </ol>
-                    <p>With Magelight UI, the CHIM panel on the title screen has <b>Connection Settings</b> for the same address. You can also set <code>ApiUrl</code> in <code>chim.ini</code>.</p>
+                    <p>With Magelight UI, the CHIM panel on the title screen has <b>Connection Settings</b> for the same address. You can also set <code>ApiUrl</code> in <a href="./skyrim-settings.html#SettingsFile">chim.ini</a>.</p>
                 </div>
 
                 <div class="card" id="Browser">
@@ -122,8 +127,8 @@
             </span>
         </div>
             <nav class="lo-pager" aria-label="Guide pages">
-                <a class="lo-prev" href="./plugin-authors.html" rel="prev">&larr; Plugin Author Guide</a>
-                <a class="lo-next" href="./legacy/index.html" rel="next">Next: CHIM (Legacy) Guide &rarr;</a>
+                <a class="lo-prev" href="./troubleshooting.html" rel="prev">&larr; Troubleshooting</a>
+                <a class="lo-next" href="./plugin-authors.html" rel="next">Next: Plugin Author Guide &rarr;</a>
             </nav>
             <footer class="lo-footer">Dwemer Dynamics 2026</footer>
         </main>

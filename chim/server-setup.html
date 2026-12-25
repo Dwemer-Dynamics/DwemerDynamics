@@ -41,14 +41,14 @@
                         <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Server Setup sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
                     </div>
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-                        <li><a href="#OpenServer">Open the server pages</a></li>
+                        <li><a href="#OpenServer">Open The Server Pages</a></li>
                         <li><a href="#Quickstart">Quickstart</a></li>
-                        <li><a href="#Home">Home page</a></li>
-                        <li><a href="#Menus">Menus</a></li>
+                        <li><a href="#Home">Home Page</a></li>
+                        <li><a href="#Menus">The Three Menus</a></li>
                         <li><a href="#Settings">Settings</a></li>
-                        <li><a href="#ProfilesAndNpcs">Profiles and NPCs</a></li>
-                        <li><a href="#Voices">Voices and TTS Studio</a></li>
-                        <li><a href="#LogsAndSaves">Logs, costs and saves</a></li>
+                        <li><a href="#ProfilesAndNpcs">Profiles And NPCs</a></li>
+                        <li><a href="#Voices">Voices And TTS Studio</a></li>
+                        <li><a href="#LogsAndSaves">Logs, Costs And Saves</a></li>
                     </ol>
                 </li>
             </ul>
@@ -65,8 +65,12 @@
             </ul>
             <p class="lo-group" id="lo-g-help">Help</p>
             <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./troubleshooting.html">Troubleshooting</a></li>
                 <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -94,7 +98,7 @@
                 <div class="card" id="OpenServer">
                     <h2>Open The Server Pages</h2>
                     <ul>
-                        <li><b>DwemerDistro:</b> click <b>Open CHIM (4)</b> on the CHIM tile.</li>
+                        <li><b>DwemerDistro:</b> click <b>Open CHIM (4)</b> on the CHIM (4) tile.</li>
                         <li><b>In game:</b> <b>Server Home</b> in the CHIM menu opens the server home page in the in-game browser.</li>
                         <li><b>Any browser:</b> <code>http://&lt;server address&gt;:8100/chim/ui/</code>. Every page works from any machine that can reach the server.</li>
                     </ul>
@@ -109,12 +113,12 @@
                     </figure>
                     <ol>
                         <li><b>Choose An AI Provider:</b> <b>OpenRouter</b> (recommended, pay as you go), <b>Ploofy</b> (monthly subscription), <b>Nano-GPT</b> (several models, one subscription) or <b>DwemerDistro LLM</b> (a model on your own PC, no API key).</li>
-                        <li><b>Connect:</b> paste your <b>API Key</b>. CHIM reuses a key already saved in DwemerDistro. Pick a <b>Prompt Size</b>, then click <b>Test Dialogue</b>.</li>
-                        <li><b>Speech &amp; Microphone:</b> <b>Use Recommended Speech Services</b> sets PocketTTS for NPC voices and Parakeet for your microphone. Start both in DwemerDistro. <b>Test Microphone</b> checks your mic without sending audio.</li>
+                        <li><b>Connect:</b> paste your <b>API Key</b>. CHIM reuses a key already saved in DwemerDistro. Then pick a <b>Prompt Size</b>: <b>Recommended</b> is the default and gives the best roleplay. <b>Reduced</b> and <b>Simple</b> send the AI less lore and history, so replies are cheaper and faster and suit small local models. Click <b>Test Dialogue</b>.</li>
+                        <li><b>Speech &amp; Microphone:</b> <b>Use Recommended Speech Services</b> sets PocketTTS for NPC voices and Parakeet for your microphone. Start both in DwemerDistro. <b>Test Microphone</b> checks that the browser showing this page can hear a microphone; nothing is sent.</li>
                         <li>Click <b>Save Setup</b>, then start Skyrim and load a save.</li>
                     </ol>
                     <ul>
-                        <li><b>Turbo Replies:</b> sends each line to up to three providers for faster replies. It can cost up to three times as much.</li>
+                        <li><b>Turbo Replies:</b> off by default, and only offered with OpenRouter or Nano-GPT. It sends each NPC line to up to three providers at once and uses the fastest. Every provider asked may bill you, so a line can cost three times as much or more. On Nano-GPT, Turbo replies are billed pay as you go, outside your subscription.</li>
                         <li><b>Skip Setup:</b> skips Quickstart if you want to set everything by hand.</li>
                     </ul>
                 </div>
@@ -131,10 +135,21 @@
 
                 <div class="card" id="Menus">
                     <h2>The Three Menus</h2>
+                    <p><b>Roleplay</b></p>
                     <ul>
-                        <li><b>Roleplay:</b> your playthrough (Player, Events, AI Responses, Memories, Diaries, Songs, Background Life, Soulgaze), characters (CHIM NPCs, Narrators, NPC Biographies, Factions) and places and lore (Oghma Infinium, Items, Animations, Actions, Locations).</li>
-                        <li><b>Settings:</b> Common, Models, Conversations, Context &amp; Memory, World &amp; Lore and Profiles; the AI and voice services (LLM, TTS, STT, ITT, Music, API Keys); and tools (Prompts Manager, Server Plugins, Automations).</li>
-                        <li><b>Control Panel:</b> Server Logs, Request Logs, Oghma Audit, Cost Breakdown, Response Queue, Manage Saves, Audio Cache and Database.</li>
+                        <li><b>Playthrough:</b> Player, Events, AI Responses, Memories, Diaries, Songs, Background Life, Soulgaze.</li>
+                        <li><b>Characters:</b> CHIM NPCs, Narrators, NPC Biographies, Factions.</li>
+                        <li><b>Places &amp; Lore:</b> Oghma Infinium, Items, Animations, Actions, Locations.</li>
+                    </ul>
+                    <p><b>Settings</b></p>
+                    <ul>
+                        <li><b>Settings:</b> Common, Models, Conversations, Context &amp; Memory, World &amp; Lore, Profiles.</li>
+                        <li><b>AI &amp; Voice:</b> LLM (the AI that writes replies), TTS (NPC voices), STT (your microphone), ITT (reads images for Soulgaze), Music, API Keys.</li>
+                        <li><b>Tools:</b> Prompts Manager, Server Plugins, Automations.</li>
+                    </ul>
+                    <p><b>Control Panel</b></p>
+                    <ul>
+                        <li>Server Logs, Request Logs, Oghma Audit, Playthrough Oghma, Cost Breakdown, Response Queue, Manage Saves, Audio Cache, Database.</li>
                     </ul>
                     <p>On a narrow screen the three menus fold into one <b>Pages</b> menu.</p>
                 </div>
@@ -147,7 +162,7 @@
                         <figcaption>Settings, Common tab.</figcaption>
                     </figure>
                     <ul>
-                        <li><b>Common:</b> the settings you star. They also show in the game's Settings window.</li>
+                        <li><b>Common:</b> the settings you star. In game, they also show on the <b>Common</b> tab of <b>Global Settings</b> in CHIM Settings.</li>
                         <li><b>Find A Setting:</b> search every setting by name or description.</li>
                         <li><b>Export</b> and <b>Import:</b> move your settings between installs.</li>
                         <li><b>API Keys:</b> keys for paid AI and voice services, in one place.</li>
@@ -157,8 +172,8 @@
                 <div class="card" id="ProfilesAndNpcs">
                     <h2>Profiles And NPCs</h2>
                     <ul>
-                        <li><b>Profiles:</b> group NPCs under shared behaviour, a profile prompt and a diary model. For example, one profile for followers and another for guards on a faster model.</li>
-                        <li><b>CHIM NPCs:</b> open any NPC's page to edit their biography, voice, profile and memory options. <b>Generate biography</b> writes one for you, and <b>NPC Profile Versions</b> restores an earlier version.</li>
+                        <li><b>Profiles:</b> a profile is a shared set of settings for a group of NPCs, such as which AI model they use and how they behave. Change only what should differ; anything you leave unset follows your main Settings. For example, put followers on your best model and guards on a cheaper, faster one. Find them under <b>Settings</b> &gt; <b>Profiles</b>.</li>
+                        <li><b>CHIM NPCs:</b> open any NPC's page to edit their biography, voice, profile and memory options. <b>Generate Biography</b> writes one for you, and <b>NPC Profile Versions</b> restores an earlier version.</li>
                         <li><b>Player:</b> write your character's background, choose your voice and keep your own diary.</li>
                     </ul>
                     <p>Most of this can also be done in game. See <a href="./skyrim-settings.html">Skyrim Settings</a>.</p>

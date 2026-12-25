@@ -53,18 +53,22 @@
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
                         <li><a href="#Mcm">CHIM MCM</a></li>
                         <li><a href="#ChimSettings">CHIM Settings</a></li>
-                        <li><a href="#NpcEditor">Editing NPCs in game</a></li>
-                        <li><a href="#Themes">Interface themes</a></li>
-                        <li><a href="#Portraits">Portraits with Phantasm</a></li>
-                        <li><a href="#SettingsFile">Settings file</a></li>
+                        <li><a href="#NpcEditor">Editing NPCs In Game</a></li>
+                        <li><a href="#Themes">Interface Themes</a></li>
+                        <li><a href="#Portraits">Portraits With Phantasm</a></li>
+                        <li><a href="#SettingsFile">Settings File</a></li>
                     </ol>
                 </li>
                 <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
             </ul>
             <p class="lo-group" id="lo-g-help">Help</p>
             <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./troubleshooting.html">Troubleshooting</a></li>
                 <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -93,9 +97,11 @@
                     <h2>CHIM MCM</h2>
                     <p>The SkyUI MCM named <b>CHIM</b> has these pages:</p>
                     <ul>
-                        <li><b>Controls:</b> bind the CHIM Menu, Chat, Push-To-Talk, Open Mic, Soulgaze, Interact and NPC keys. Every key starts unbound.</li>
+                        <li><b>Controls:</b> bind your keys. Every key starts unbound. <b>Chat &amp; Tools:</b> CHIM Menu, Chat, Context Window, Push-to-Talk, Open Mic and Soulgaze. <b>NPC Controls:</b> Activate NPC, Release CHIM Orders, Interact and Configure CHIM NPC.</li>
                         <li><b>Voice &amp; Audio:</b> volume, directional audio, lip sync and face options.</li>
-                        <li><b>Dialogue &amp; HUD</b>, <b>NPC Activation</b> and <b>NPCs &amp; World:</b> how NPCs join CHIM and behave.</li>
+                        <li><b>Dialogue &amp; HUD:</b> scene safety, whether the Info HUD and Recent Context show at startup, and menu scale.</li>
+                        <li><b>NPCs &amp; World:</b> how close NPCs must be to join CHIM and hear you, and how NPCs look for a seat.</li>
+                        <li><b>NPC Activation:</b> set each NPC type (people, followers, undead, creatures, children and more) to <b>Auto</b>, <b>Manual</b> or <b>Off</b>. See <a href="./chat-and-voice.html#WhichNpcs">Which NPCs Talk</a>.</li>
                         <li><b>Status:</b> the plugin version and server connection, with <b>Initialize CHIM</b> and <b>Export Game Voices</b>.</li>
                     </ul>
                 </div>
@@ -108,10 +114,10 @@
                         <figcaption>CHIM Settings, Global Settings tab.</figcaption>
                     </figure>
                     <ul>
-                        <li><b>Global Settings:</b> the server's settings, one tab per group, plus your starred ones.</li>
-                        <li><b>Profiles:</b> create and edit profiles and their AI services.</li>
+                        <li><b>Global Settings:</b> the server's settings. <b>Common</b> comes first and holds the ones you star, then there is one tab per group.</li>
+                        <li><b>Profiles:</b> settings shared by a group of NPCs, such as their behaviour and AI services. See <a href="./server-setup.html#ProfilesAndNpcs">Profiles And NPCs</a>.</li>
                         <li><b>CHIM NPCs:</b> edit any NPC (see below).</li>
-                        <li><b>CHIM MCM:</b> the MCM pages, saved as you change them. Some changes need a game restart.</li>
+                        <li><b>CHIM MCM:</b> the MCM pages, saved as you change them. Some changes need a game restart. Its <b>Status</b> page also holds the <b>Server Address</b> for <a href="./two-machines.html">two-machine setups</a>.</li>
                         <li><b>Open On Web:</b> jump to the matching server page for models, profiles, narrators or prompts.</li>
                     </ul>
                     <figure class="guide-figure" style="max-width: 760px;">
@@ -168,7 +174,7 @@
 
                 <div class="card" id="SettingsFile">
                     <h2>Settings File</h2>
-                    <p>The MCM and CHIM Settings both save to <code>chim.ini</code>. CHIM writes it the first time the game starts, and adds new settings after updates without changing yours. In MO2 it appears in the <b>Overwrite</b> folder.</p>
+                    <p>The MCM and CHIM Settings both save to <code>chim.ini</code>. CHIM writes it the first time the game starts, and adds new settings after updates without changing yours. In MO2 it appears in the <b>Overwrite</b> folder. With Vortex or a manual install, it is at <code>Data/SKSE/Plugins/chim.ini</code> in the game folder.</p>
                 </div>
             </span>
         </div>

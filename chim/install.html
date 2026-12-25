@@ -42,12 +42,13 @@
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
                         <li><a href="#NewSave">Requires a new save</a></li>
                         <li><a href="#Requirements">Requirements</a></li>
-                        <li><a href="#InstallDistro">Install with DwemerDistro</a></li>
-                        <li><a href="#Quickstart">Set up your AI</a></li>
-                        <li><a href="#InstallMod">Install the game mod</a></li>
-                        <li><a href="#ManualServer">Manual server install</a></li>
-                        <li><a href="#TwoMachines">Server on another machine</a></li>
-                        <li><a href="#Updates">Updates and roll back</a></li>
+                        <li><a href="#InstallDistro">Install With DwemerDistro</a></li>
+                        <li><a href="#Quickstart">Set Up Your AI</a></li>
+                        <li><a href="#InstallMod">Install The Game Mod</a></li>
+                        <li><a href="#FirstRun">Your First Conversation</a></li>
+                        <li><a href="#ManualServer">Manual Server Install</a></li>
+                        <li><a href="#TwoMachines">Server On Another Machine</a></li>
+                        <li><a href="#Updates">Updates And Roll Back</a></li>
                     </ol>
                 </li>
                 <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
@@ -65,8 +66,12 @@
             </ul>
             <p class="lo-group" id="lo-g-help">Help</p>
             <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./troubleshooting.html">Troubleshooting</a></li>
                 <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -88,7 +93,7 @@
             <span id="ChimInstallation" class="section">
                 <div class="card hero-card">
                     <h1>CHIM Installation</h1>
-                    <p>CHIM has two parts: the Skyrim mod and the CHIM server. DwemerDistro runs the server for you. This page sets up both.</p>
+                    <p>CHIM has two parts: the Skyrim mod and the CHIM server. DwemerDistro runs the server for you. This page sets up both, then gets you to your first conversation.</p>
                     <p><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer"><b>Download the CHIM 4.0.0 Beta Release on GitHub</b></a> - get <code>CHIM_4.0.0_BETA.zip</code>.</p>
                 </div>
 
@@ -99,7 +104,7 @@
                         <li>Disable or remove CHIM (Legacy) / AIAgent first. Both MCMs are named CHIM and some files clash.</li>
                         <li>Saves from CHIM (Legacy) or earlier CHIM betas are not supported.</li>
                         <li>Start a new game with a new, empty CHIM database.</li>
-                        <li>Clear the <code>CHIM/FaceSlots</code> folder (beside the SKSE folder under My Games).</li>
+                        <li>Played an earlier CHIM beta? Delete the <code>CHIM/FaceSlots</code> folder. It sits beside the SKSE folder in <code>Documents\My Games\&lt;your Skyrim edition&gt;</code>. New players can skip this.</li>
                     </ul>
                     <p>This is a beta. Expect bugs, and back up your saves and database.</p>
                 </blockquote>
@@ -114,7 +119,7 @@
                         <li><b>Skyrim SE/AE 1.6.1170:</b> the tested game version. Other versions are not supported.</li>
                         <li><b>SKSE64 (for 1.6.1170):</b> loads the CHIM plugin.</li>
                         <li><b>Address Library for SKSE Plugins:</b> lets the plugin find game code.</li>
-                        <li><b>Magelight UI 1.9.2+ or PrismaUI (one of the two):</b> draws every CHIM window. Without one, no CHIM window opens. Magelight UI is preferred: 1.10+ adds screen-reader support, 1.11+ adds the mod launcher, and only Magelight shows the loading-screen and main-menu panels.</li>
+                        <li><b>Magelight UI 1.9.2+ or PrismaUI:</b> draws every CHIM window. Install one of them; without one, no CHIM window opens. We recommend Magelight UI 1.11+. Only Magelight shows the loading-screen and main-menu panels, 1.10+ adds screen-reader support and 1.11+ adds the mod launcher.</li>
                         <li><b>SkyUI:</b> shows the CHIM MCM. Every setting is also in CHIM Settings in game.</li>
                     </ul>
                     <p><b>Optional:</b></p>
@@ -143,14 +148,13 @@
                     <h3 id="RequirementsServer">Server</h3>
                     <p><b>Required:</b></p>
                     <ul>
-                        <li><b>DwemerDistro (Launcher 3.5.30+, Core 1.0.43+), with CHIM on the Beta release:</b> installs and runs the CHIM server. Needs DwemerDistro on Debian 13; use <b>Upgrade DwemerDistro</b> in the launcher if asked. Or run a manual server instead.</li>
-                        <li><b>Manual server only:</b> Debian 13, PHP 8.4+, PostgreSQL + pgvector, Apache 2.4+, Composer and ffmpeg. See <a href="#ManualServer">Manual server install</a>.</li>
-                        <li><b>OpenRouter API key:</b> all default dialogue, background, decision and vision models use OpenRouter. No AI service, no NPC dialogue. Quickstart also offers other providers.</li>
+                        <li><b>DwemerDistro (Launcher 3.5.31+, Core 1.0.43+):</b> installs and runs the CHIM server for you. If the launcher asks, click <b>Upgrade DwemerDistro</b>. Prefer your own server? See <a href="#ManualServer">Manual Server Install</a>.</li>
+                        <li><b>OpenRouter API key:</b> by default, NPC replies, Background Life and Soulgaze all run on OpenRouter. Without a key or another AI service, NPCs cannot talk. Quickstart also offers other providers.</li>
                     </ul>
                     <p><b>Optional:</b></p>
                     <ul>
                         <li><b>MiniMe v2:</b> better memory recall. Without it, recall uses text search.</li>
-                        <li><b>Text to speech:</b> NPC voices. audio.cpp/PocketTTS by default, or XTTS, Chatterbox, Higgs TTS, OmniVoice, Inworld or Cartesia. Without it, replies show as timed text with lip sync.</li>
+                        <li><b>Text to speech:</b> NPC voices. PocketTTS by default, or XTTS, Chatterbox, Higgs TTS, OmniVoice, Cartesia or Inworld. Without it, replies show as timed text with lip sync.</li>
                         <li><b>Speech to text:</b> push-to-talk and open mic. Parakeet by default, or LocalWhisper, Deepgram, Inworld or OpenAI. Typed chat works without it.</li>
                         <li><b>ACE-Step:</b> bard songs.</li>
                     </ul>
@@ -160,8 +164,8 @@
                     <h2>Install The Server With DwemerDistro</h2>
                     <p>DwemerDistro is the Dwemer Dynamics launcher. It runs the CHIM server on your PC. New to it? The <a href="../dwemerdistro/index.html">DwemerDistro guide</a> covers the first install.</p>
                     <ol>
-                        <li>Install or update DwemerDistro. You need <b>Launcher 3.5.30</b> or newer and <b>Core 1.0.43</b> or newer. If the launcher asks, click <b>Upgrade DwemerDistro</b>.</li>
-                        <li>Open the <b>CHIM (4)</b> tile. Launcher 3.5.30 calls it <b>CHIM (Beta)</b>. Do not pick <b>CHIM (Legacy)</b>.</li>
+                        <li>Install or update DwemerDistro. You need <b>Launcher 3.5.31</b> or newer and <b>Core 1.0.43</b> or newer. If the launcher asks, click <b>Upgrade DwemerDistro</b>.</li>
+                        <li>Open the <b>CHIM (4)</b> tile. Do not pick <b>CHIM (Legacy)</b>.</li>
                         <li>Set <b>Release</b> to <b>Beta</b>.</li>
                         <li>Click <b>Install CHIM (4)</b> and wait for it to finish.</li>
                         <li>Click <b>Open CHIM (4)</b> to open the CHIM server page in your browser.</li>
@@ -176,27 +180,35 @@
                         <li>Paste your OpenRouter key into <b>API Key</b>. Click <b>Test Dialogue</b> to check it.</li>
                         <li>Click <b>Save Setup</b>.</li>
                     </ol>
-                    <p>OpenRouter is the recommended provider. Quickstart also lists Ploofy, Nano-GPT and DwemerDistro LLM (a model on your own PC).</p>
-                    <p>Quickstart can also turn on the recommended speech services: PocketTTS for NPC voices and Parakeet for your microphone. Start both in DwemerDistro. Voices and the microphone are optional; typed chat works without them.</p>
                     <figure class="guide-figure" style="max-width: 760px;">
                         <img src="../img/chim/server-quickstart.webp" alt="The CHIM Quickstart page with AI provider cards, the Connect OpenRouter step and Speech &amp; Microphone" width="1400" height="807" loading="lazy">
                         <figcaption>Quickstart on the CHIM server.</figcaption>
                     </figure>
-                    <p>Come back any time with the <b>Quickstart</b> button on the server home page.</p>
+                    <p>Quickstart can also turn on the recommended speech services: PocketTTS for NPC voices and Parakeet for your microphone. Start both in DwemerDistro. Voices and the microphone are optional; typed chat works without them.</p>
+                    <p>Every Quickstart option is explained on <a href="./server-setup.html#Quickstart">Server Setup</a>. Come back any time with the <b>Quickstart</b> button on the server home page.</p>
                 </div>
 
                 <div class="card" id="InstallMod">
                     <h2>Install The Game Mod</h2>
                     <ol>
-                        <li>Install the required mods from the <a href="#RequirementsGame">Game</a> table.</li>
+                        <li>Install the required mods from the <a href="#RequirementsGame">Game</a> list.</li>
                         <li>Disable or remove CHIM (Legacy) / AIAgent in your mod manager.</li>
                         <li>Download <code>CHIM_4.0.0_BETA.zip</code> from the <a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">CHIM releases page</a>.</li>
                         <li>Install it as a <b>new mod</b> with MO2 or Vortex. Never merge it into a CHIM (Legacy) mod folder.</li>
-                        <li>Choose a theme in the installer. See <a href="./skyrim-settings.html#Themes">Interface themes</a>.</li>
-                        <li>Start a new game.</li>
-                        <li>Bind your CHIM keys on the <b>Controls</b> page of the CHIM MCM. Every key starts unbound. With Magelight UI 1.11+, CHIM is also in the Magelight mod launcher.</li>
+                        <li>Choose a theme in the installer. See <a href="./skyrim-settings.html#Themes">Interface Themes</a>.</li>
                     </ol>
-                    <p><b>Settings file:</b> the ZIP has no <code>chim.ini</code>. CHIM writes it the first time the game starts. In MO2 it appears in the <b>Overwrite</b> folder; you can move it into its own mod (keep the path <code>SKSE/Plugins/chim.ini</code>).</p>
+                    <p><b>Settings file:</b> the ZIP has no <code>chim.ini</code>. CHIM writes it the first time the game starts. In MO2 it appears in the <b>Overwrite</b> folder; you can move it into its own mod (keep the path <code>SKSE/Plugins/chim.ini</code>). With Vortex or a manual install, it is at <code>Data/SKSE/Plugins/chim.ini</code> in the game folder.</p>
+                </div>
+
+                <div class="card" id="FirstRun">
+                    <h2>Your First Conversation</h2>
+                    <ol>
+                        <li>Start a new game. <b>Initialize CHIM</b> runs by itself the first time and sends your locations, factions and voices to the server. You can keep playing while it works.</li>
+                        <li>Bind at least the <b>CHIM Menu</b> and <b>Chat</b> keys on the <b>Controls</b> page of the <a href="./skyrim-settings.html#Mcm">CHIM MCM</a>. Every key starts unbound. Add <b>Push-to-Talk</b> if you use a microphone. With Magelight UI 1.11+, CHIM is also in the Magelight mod launcher.</li>
+                        <li>Hold the CHIM Menu key. Under the CHIM title, the menu should say <b>Connected</b>.</li>
+                        <li>Look at a person and tap the CHIM Menu key, then choose <b>Talk</b>. If CHIM is not on for them yet, choose <b>Activate</b> first. See <a href="./ingame-menus.html#NpcWheel">NPC Wheel</a>.</li>
+                    </ol>
+                    <p>No reply? See <a href="./troubleshooting.html">Troubleshooting</a>.</p>
                 </div>
 
                 <div class="card" id="ManualServer">
@@ -213,15 +225,10 @@
                     <h2>Server On Another Machine</h2>
                     <p>The game PC and the CHIM server can be different machines, such as a second PC, a VM or WSL reached by its network address.</p>
                     <ul>
-                        <li><b>In game:</b> open CHIM Settings, then <b>CHIM MCM</b> &gt; <b>Status</b>. Under <b>Server Address</b>, set <b>Server</b> (<code>ApiUrl</code>), for example <code>http://&lt;server LAN IP&gt;:8100/chim</code>. Restart the game to apply it.</li>
-                        <li><b>Title screen:</b> with Magelight UI, the CHIM panel on the title screen also has <b>Connection Settings</b> for the same address.</li>
+                        <li><b>In game:</b> open the CHIM menu and click <b>Settings</b>. On the <b>CHIM MCM</b> tab, open <b>Status</b>. Under <b>Server Address</b>, set <b>Server</b> to <code>http://&lt;server LAN IP&gt;:8100/chim</code>, then restart the game. The SkyUI MCM has no address field.</li>
                         <li><b>In a browser:</b> open <code>http://&lt;server LAN IP&gt;:8100/chim/ui/</code> from any machine that can reach the server. Every page works there.</li>
-                        <li><b>WSL:</b> from another PC, forward TCP port 8100 to WSL or use WSL mirrored networking.</li>
                     </ul>
-                    <p>More detail: <a href="./two-machines.html">Two-Machine Setup</a>.</p>
-                    <blockquote class="guide-note note-warning">
-                        <p>Anyone who can reach port 8100 has full control of CHIM, including your saved API keys and server plugins. Keep it on a trusted network, and protect it with your firewall or web server.</p>
-                    </blockquote>
+                    <p>Full steps: <a href="./two-machines.html">Two-Machine Setup</a>.</p>
                 </div>
 
                 <div class="card" id="Updates">
@@ -230,10 +237,10 @@
                         <li><b>Back up first:</b> back up the CHIM database before every update.</li>
                         <li><b>DwemerDistro:</b> update CHIM from the launcher. It stays on Beta and updates the database for you.</li>
                         <li><b>Manual server:</b> install the new server files, then run <code>php bin/migrate.php</code> from the server folder.</li>
-                        <li><b>Game:</b> install the new game ZIP over the CHIM mod.</li>
-                        <li><b>Roll back:</b> disable the CHIM mod, stop or uninstall CHIM in the launcher, restore your database backup if needed, then re-enable CHIM (Legacy) if you want it back.</li>
+                        <li><b>Game:</b> install the new game ZIP over the CHIM mod. Coming from an earlier beta that put <code>chim.ini</code> inside the CHIM mod folder? Move that file into its own mod (or the MO2 <b>Overwrite</b> folder) first, so the update cannot replace your settings.</li>
+                        <li><b>Roll back:</b> disable the CHIM mod, stop or uninstall CHIM in the launcher, restore your database backup if needed, then re-enable CHIM (Legacy) if you want it back. Saves made with CHIM may warn about missing <code>CHIM.esp</code> records; for a clean roll back, load a save from before you installed CHIM.</li>
                     </ul>
-                    <p>Stuck? Ask in the <a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Dwemer Dynamics Discord</a>. The <a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">beta notes</a> list known issues.</p>
+                    <p>The <a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">beta notes</a> list known issues.</p>
                 </div>
             </span>
         </div>

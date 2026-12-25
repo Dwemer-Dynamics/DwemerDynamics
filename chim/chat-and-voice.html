@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>CHIM Chat And Voice | Talk To NPCs, Narrators And Voices | Dwemer Dynamics</title>
-    <meta name="description" content="Talk to Skyrim NPCs with CHIM: the chat window, groups, speech modes, narrators, push-to-talk, open mic and NPC voices.">
+    <meta name="description" content="Talk to Skyrim NPCs with CHIM: which NPCs talk, the chat window, groups, modes, Soulgaze, narrators, push-to-talk, open mic and NPC voices.">
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/cards.css">
@@ -47,13 +47,15 @@
                         <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Chat And Voice sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
                     </div>
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#WhichNpcs">Which NPCs Talk</a></li>
                         <li><a href="#Chat">CHIM Chat</a></li>
-                        <li><a href="#Scene">Scene drawer and groups</a></li>
-                        <li><a href="#Modes">Modes, speech and mood</a></li>
-                        <li><a href="#Advanced">Advanced drawer</a></li>
+                        <li><a href="#Scene">Scene Drawer And Groups</a></li>
+                        <li><a href="#Modes">Modes, Speech And Mood</a></li>
+                        <li><a href="#Advanced">Advanced Drawer</a></li>
+                        <li><a href="#Soulgaze">Soulgaze</a></li>
                         <li><a href="#Narrators">Narrators</a></li>
-                        <li><a href="#Voice">Voice input</a></li>
-                        <li><a href="#NpcVoices">NPC voices</a></li>
+                        <li><a href="#Voice">Voice Input</a></li>
+                        <li><a href="#NpcVoices">NPC Voices</a></li>
                     </ol>
                 </li>
                 <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
@@ -64,8 +66,12 @@
             </ul>
             <p class="lo-group" id="lo-g-help">Help</p>
             <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./troubleshooting.html">Troubleshooting</a></li>
                 <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -88,6 +94,16 @@
                 <div class="card hero-card">
                     <h1>CHIM Chat And Voice</h1>
                     <p>Talk to NPCs by typing or by voice. They answer aloud, or as timed text when no voice service is set up.</p>
+                </div>
+
+                <div class="card" id="WhichNpcs">
+                    <h2>Which NPCs Talk</h2>
+                    <ul>
+                        <li><b>People and your followers</b> join CHIM by themselves once they come near you.</li>
+                        <li><b>Children, pets and mounts</b> (horses, dogs, farm animals) wait until you use <b>Activate</b> on the NPC wheel or the <b>Activate NPC</b> key.</li>
+                        <li><b>Undead, daedra, dragons, Dwarven automatons, other creatures and wild animals</b> are off by default, but Activate still works on them.</li>
+                    </ul>
+                    <p>To change this, open the CHIM MCM and go to <b>NPC Activation</b>. Each type can be set to <b>Auto</b>, <b>Manual</b> or <b>Off</b>. Changes apply at the next game start.</p>
                 </div>
 
                 <div class="card" id="Chat">
@@ -125,8 +141,19 @@
                         <img src="../img/chim/chat-mode.webp" alt="The chat Mode menu with Talk, Narrator, Director, Event Inject, Inject &amp; Chat, Cheat Mode, Auto Chat, Hypnosis and Smart Wait" width="1340" height="580" loading="lazy">
                         <figcaption>The Mode menu.</figcaption>
                     </figure>
+                    <p><b>Mode</b> picks how your next line is used:</p>
                     <ul>
-                        <li><b>Mode:</b> <b>Talk</b> normally, or use <b>Narrator</b>, <b>Director</b> (describe a scene for NPCs to act), <b>Event Inject</b>, <b>Auto Chat</b> (your character says it in their own words), <b>Hypnosis</b> (rewrite an NPC's profile, with undo) or <b>Smart Wait</b> (describe what happens while you wait).</li>
+                        <li><b>Talk:</b> speak to NPCs.</li>
+                        <li><b>Narrator:</b> talk to your narrator.</li>
+                        <li><b>Director:</b> tell NPCs what to act out.</li>
+                        <li><b>Event Inject:</b> add an event to the scene that everyone notices.</li>
+                        <li><b>Inject &amp; Chat:</b> add an event, then the NPC reacts to it.</li>
+                        <li><b>Cheat Mode:</b> say what an NPC feels or does. Your line is not spoken or remembered.</li>
+                        <li><b>Auto Chat:</b> your character says it in their own words.</li>
+                        <li><b>Hypnosis:</b> rewrite an NPC's profile (personality, backstory, goals and more), with undo.</li>
+                        <li><b>Smart Wait:</b> describe what happens while you wait. Your narrator tells you what happened.</li>
+                    </ul>
+                    <ul>
                         <li><b>Speech Mode:</b> <b>Whisper</b>, <b>Close</b>, <b>Normal</b> or <b>Shout</b> sets who hears your next line.</li>
                         <li><b>Mood:</b> pick how your character feels, or write your own.</li>
                         <li><b>Continue Speaking:</b> let the NPC keep talking without you.</li>
@@ -138,8 +165,19 @@
                     <ul>
                         <li><b>Model:</b> choose the AI model, or Random.</li>
                         <li><b>Vanilla Dialogue</b> and <b>Spectator:</b> keep the game's own dialogue, or let NPCs ignore you and talk among themselves.</li>
-                        <li><b>Actions:</b> <b>Join Background Life</b>, <b>Wait Here</b>, <b>Follow Me</b>, <b>Soulgaze</b> (show NPCs the scene, or update a portrait), <b>Halt AI Actions</b> and <b>Delete Events</b>.</li>
+                        <li><b>Actions:</b> <b>Join Background Life</b>, <b>Wait Here</b>, <b>Follow Me</b>, <b>Halt AI Actions</b> and <b>Delete Events</b>.</li>
                     </ul>
+                </div>
+
+                <div class="card" id="Soulgaze">
+                    <h2>Soulgaze</h2>
+                    <p><b>What this does:</b> lets CHIM look at your screen. Open it from the Advanced drawer or bind the <b>Soulgaze</b> key. It needs an image-reading (ITT) service on the server.</p>
+                    <ul>
+                        <li><b>Describe Scene:</b> describes what you are looking at, and the NPC you are talking to comments on it.</li>
+                        <li><b>Capture Snapshot:</b> saves how the current place looks, so NPCs remember it when you return.</li>
+                        <li><b>Update Portrait:</b> refreshes the picture of the NPC you are looking at.</li>
+                    </ul>
+                    <p>Soulgaze pictures are kept on the server under <b>Roleplay</b> &gt; <b>Soulgaze</b>.</p>
                 </div>
 
                 <div class="card" id="Narrators">
@@ -154,15 +192,22 @@
                         <li><b>Edit Narrators:</b> create one with a name, personality, background, style and voice, then <b>Make Active</b>.</li>
                         <li><b>Talk To Narrator:</b> send your typed lines and push-to-talk to the narrator.</li>
                         <li><b>Comment On This Scene:</b> ask for a private comment on where you are.</li>
-                        <li>Several narrators can speak as a chorus. With a book open, a narrator can read it aloud.</li>
+                        <li><b>Chorus:</b> several narrators can speak together.</li>
+                        <li><b>Books read aloud:</b> open a book and press Shift + Chat key, then close the book. Your narrator starts reading once every menu is closed.</li>
                     </ul>
                 </div>
 
                 <div class="card" id="Voice">
                     <h2>Voice Input</h2>
                     <ul>
-                        <li><b>Push-to-talk:</b> hold the key, speak, release. Recordings last up to 15 seconds. Needs a speech-to-text service on the server and a microphone allowed in Windows.</li>
-                        <li><b>Open mic:</b> talk without holding a key. Turn <b>Open mic</b> on in the server settings, then use the Open Mic key to mute or unmute. Hold it to calibrate.</li>
+                        <li><b>Push-to-Talk:</b> bind the <b>Push-to-Talk</b> key on the <b>Controls</b> page of the <a href="./skyrim-settings.html#Mcm">CHIM MCM</a> first. Then hold the key, speak and release. Recordings last up to 15 seconds. You need a speech-to-text service on the server and a microphone allowed in Windows.</li>
+                        <li><b>Open Mic:</b> talk without holding a key. It is off by default and needs a speech-to-text service.
+                            <ol>
+                                <li>Bind the <b>Open Mic</b> key on the <b>Controls</b> page of the CHIM MCM.</li>
+                                <li>On the server, open <b>Settings</b> &gt; <b>Conversations</b> and turn on <b>Open Mic</b> under <b>Player Voice</b>.</li>
+                                <li>Press the key to mute or unmute, and hold it to calibrate.</li>
+                            </ol>
+                            To turn open mic off for good, unbind the key and restart the game.</li>
                         <li><b>Services:</b> Parakeet is the default. LocalWhisper, Deepgram, Inworld and OpenAI also work.</li>
                     </ul>
                 </div>

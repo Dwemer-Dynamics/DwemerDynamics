@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>CHIM Background Life | NPCs Who Live Their Own Lives | Dwemer Dynamics</title>
-    <meta name="description" content="CHIM Background Life: chosen Skyrim NPCs think, write diaries and letters, travel and trade while you are elsewhere.">
+    <meta name="description" content="CHIM Background Life: chosen Skyrim NPCs think, write diaries and letters, and can travel and trade while you are elsewhere.">
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/cards.css">
@@ -49,11 +49,11 @@
                         <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Background Life sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
                     </div>
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
-                        <li><a href="#GettingStarted">Getting started</a></li>
-                        <li><a href="#Window">In-game window</a></li>
-                        <li><a href="#WhatTheyDo">What NPCs do</a></li>
-                        <li><a href="#Server">Server page</a></li>
-                        <li><a href="#OptIn">Opt-in extras</a></li>
+                        <li><a href="#GettingStarted">Getting Started</a></li>
+                        <li><a href="#Window">Background Life Window</a></li>
+                        <li><a href="#WhatTheyDo">What NPCs Do</a></li>
+                        <li><a href="#Server">Server Page</a></li>
+                        <li><a href="#OptIn">Opt-In Extras</a></li>
                     </ol>
                 </li>
                 <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
@@ -62,8 +62,12 @@
             </ul>
             <p class="lo-group" id="lo-g-help">Help</p>
             <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./troubleshooting.html">Troubleshooting</a></li>
                 <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-make">Make Plugins</p>
+            <ul aria-labelledby="lo-g-make">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -85,28 +89,31 @@
             <span id="ChimBackgroundLife" class="section">
                 <div class="card hero-card">
                     <h1>CHIM Background Life</h1>
-                    <p>Chosen NPCs live their own day while you are elsewhere. They think, write diaries and letters, and can travel, work and trade.</p>
+                    <p>NPCs on the Background Life roster live their own day while you are elsewhere. They think and write diaries and letters. With opt-in settings, they can also travel, work and trade.</p>
                 </div>
 
                 <div class="card" id="GettingStarted">
                     <h2>Getting Started</h2>
                     <ol>
                         <li>Build the map once: open <b>Utilities</b> and run <b>Build Map Tiles</b> outdoors in each world.</li>
-                        <li>Add NPCs. People you get to know are added by themselves. To add one now, use <b>Enrol</b> in the Background Life window, the NPC wheel, or <b>Join Background Life</b> in chat.</li>
-                        <li>Play. NPCs run while you are away from them.</li>
+                        <li>Add NPCs. NPCs you have spent a lot of time with (about 200 shared events) join by themselves. To add one now, use <b>Enrol</b> in the Background Life window, the NPC wheel, or <b>Join Background Life</b> in chat.</li>
+                        <li>Play. While you are away, each NPC takes a turn every so often (a <b>run</b>) to think, write and act.</li>
                     </ol>
-                    <p>Runs wait while the NPC is near you or the game is paused, so a paused game costs nothing.</p>
+                    <blockquote class="guide-note note-info">
+                        <p><b>Cost:</b> each run is a request to your AI service, up to 60 an hour by default. On a paid service that uses credits. Runs wait while the NPC is near you or the game is paused, so a paused game makes no AI requests.</p>
+                        <p>To stop NPCs joining by themselves, turn off <b>Add NPCs You Know To Background Life</b>. To pause every Background Life request, turn off <b>Background Life AI</b>. Both are on the server under <b>Settings</b> &gt; <b>World &amp; Lore</b>.</p>
+                    </blockquote>
                 </div>
 
                 <div class="card" id="Window">
-                    <h2>The Background Life Window</h2>
+                    <h2>Background Life Window</h2>
                     <p>Open <b>Background Life</b> from the CHIM menu. It has three tabs.</p>
                     <figure class="guide-figure" style="max-width: 760px;">
                         <img src="../img/chim/background-life.webp" alt="The Background Life Roster tab listing NPCs with routine, state, last seen place and Run, History and Remove buttons" width="1200" height="605" loading="lazy">
                         <figcaption>Roster tab.</figcaption>
                     </figure>
                     <ul>
-                        <li><b>Roster:</b> who is tracked, their routine, where they were last seen and their last run. <b>Run</b> runs an NPC now; <b>Remove</b> takes them off.</li>
+                        <li><b>Roster:</b> who is tracked, their routine, where they were last seen and their last run. <b>Run</b> gives an NPC a turn now; <b>Remove</b> takes them off.</li>
                         <li><b>Map:</b> a pin for each NPC on a map built from your own game. Click a town to see its local map.</li>
                         <li><b>History:</b> one NPC's thoughts, diary entries, letters, deals, moves and conversations, newest first.</li>
                     </ul>
@@ -122,22 +129,22 @@
                         <li><b>Thoughts:</b> each run writes a private thought about what they mean to do next. It feeds their later conversations.</li>
                         <li><b>Diaries:</b> the first run of each game day writes a diary entry.</li>
                         <li><b>Letters:</b> NPCs can write to you. A courier brings the letter in game.</li>
-                        <li><b>Schedule:</b> <b>Standard</b> runs every few game hours; <b>Daily</b> runs once a game day with thoughts and letters only.</li>
+                        <li><b>Schedule:</b> <b>Standard</b> runs every 8 game hours, can take actions and sends at most one letter a game day. <b>Daily</b> runs once a game day with thoughts and letters only.</li>
                         <li><b>Conversations:</b> after a run, an NPC may talk with a merchant or people nearby.</li>
                     </ul>
                 </div>
 
                 <div class="card" id="Server">
-                    <h2>The Server Page</h2>
-                    <p><b>Roleplay</b> &gt; <b>Background Life</b> on the server shows the same NPCs on a map of Skyrim's holds.</p>
+                    <h2>Server Page</h2>
+                    <p><b>Roleplay</b> &gt; <b>Background Life</b> on the server shows your roster NPCs on a map of Skyrim's holds, with the roster and recent entries beside it.</p>
                     <figure class="guide-figure" style="max-width: 760px;">
-                        <img src="../img/chim/server-background-life.webp" alt="The server&#x27;s Background Life page with a map of Skyrim&#x27;s holds and the roster panel" width="1400" height="875" loading="lazy">
-                        <figcaption>Background Life on the server.</figcaption>
+                        <img src="../img/chim/server-background-life.webp" alt="The server&#x27;s Background Life page with a map of Skyrim&#x27;s holds and the Roster panel, before any NPC has joined" width="1400" height="875" loading="lazy">
+                        <figcaption>Background Life on the server, before any NPC has joined.</figcaption>
                     </figure>
                     <ul>
-                        <li><b>Run now:</b> queue a run for an NPC.</li>
-                        <li><b>Plant a thought:</b> nudge an NPC's next thought and action.</li>
-                        <li><b>Write a letter:</b> from the NPC's page, write to them. A courier collects it in game for a small fee, and they may write back.</li>
+                        <li><b>Run Now:</b> give an NPC a turn now.</li>
+                        <li><b>Plant A Thought:</b> nudge an NPC's next thought and action.</li>
+                        <li><b>Letters to NPCs:</b> on an NPC's page, write them a letter and click <b>Send By Courier</b>. A courier collects it in game for a fee (10 gold by default; 0 makes it free), and they may write back.</li>
                         <li><b>Refresh Positions:</b> ask the game where everyone is now.</li>
                     </ul>
                 </div>
@@ -146,7 +153,7 @@
                     <h2>Opt-In Extras</h2>
                     <p>These change the game world, so they are off by default:</p>
                     <ul>
-                        <li><b>Moving NPCs:</b> set an NPC's control to <b>Drive</b> and CHIM can send them to cities, towns and homes. Letting CHIM move added NPCs automatically is experimental; make a separate save first.</li>
+                        <li><b>Moving NPCs:</b> each NPC has a <b>Control</b> setting. <b>Observe</b> (the default) keeps their normal routine. <b>Drive</b> lets CHIM send them to cities, towns and homes. Set it for one NPC on their page in the server's NPC editor, or for everyone under <b>World &amp; Lore</b> &gt; <b>Background Life NPC Defaults</b>. Letting CHIM move added NPCs automatically is experimental, so make a separate save first.</li>
                         <li><b>Economy:</b> NPCs can work jobs and trade, either simulated or with real gold and items.</li>
                         <li><b>Fights:</b> NPCs can fight each other. Both NPCs must agree, and deaths need a separate permission.</li>
                     </ul>

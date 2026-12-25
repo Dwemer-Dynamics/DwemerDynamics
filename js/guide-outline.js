@@ -53,7 +53,8 @@
         "skyrim-settings.html": "⚔️",
         "plugin-system.html": "🧩",
         "plugin-authors.html": "🛠️",
-        "two-machines.html": "🌐"
+        "two-machines.html": "🌐",
+        "troubleshooting.html": "🩺"
     };
     var PRODUCT_ICONS = {
         "chim": "🐉",
