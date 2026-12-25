@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Two-Machine Setup | Server On Another PC | Dwemer Dynamics</title>
+    <meta name="description" content="Run Skyrim and the CHIM server on different machines: point the game at the server, open the server pages from any browser, and keep it safe.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./two-machines.html" aria-current="page">Two-Machine Setup</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Two-Machine Setup sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#PointTheGame">Point the game at the server</a></li>
+                        <li><a href="#Browser">Server pages from any browser</a></li>
+                        <li><a href="#Wsl">WSL</a></li>
+                        <li><a href="#Safety">Keep it safe</a></li>
+                    </ol>
+                </li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimTwoMachineSetup" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Two-Machine Setup</h1>
+                    <p>The game PC and the CHIM server can be different machines, such as a second PC, a VM or WSL on your network.</p>
+                </div>
+
+                <div class="card" id="PointTheGame">
+                    <h2>Point The Game At The Server</h2>
+                    <ol>
+                        <li>Find the server's network address, for example <code>192.168.1.50</code>.</li>
+                        <li>In game, open CHIM Settings, then <b>CHIM MCM</b> &gt; <b>Status</b>.</li>
+                        <li>Under <b>Server Address</b>, set <b>Server</b> to <code>http://&lt;server address&gt;:8100/chim</code>. Leave <b>Live Updates</b> empty.</li>
+                        <li>Restart the game.</li>
+                    </ol>
+                    <p>With Magelight UI, the CHIM panel on the title screen has <b>Connection Settings</b> for the same address. You can also set <code>ApiUrl</code> in <code>chim.ini</code>.</p>
+                </div>
+
+                <div class="card" id="Browser">
+                    <h2>Server Pages From Any Browser</h2>
+                    <p>Open <code>http://&lt;server address&gt;:8100/chim/ui/</code> from any machine that can reach the server. Every page works there; nothing is limited to the server machine.</p>
+                </div>
+
+                <div class="card" id="Wsl">
+                    <h2>WSL</h2>
+                    <p>From another PC, forward TCP port 8100 to WSL, or use WSL mirrored networking. Only port 8100 is needed.</p>
+                </div>
+
+                <div class="card" id="Safety">
+                    <h2>Keep It Safe</h2>
+                    <blockquote class="guide-note note-warning">
+                        <p>Anyone who can reach port 8100 has full control of CHIM. They can change any setting, use the API keys saved in it and install server plugins, which run code on the server.</p>
+                    </blockquote>
+                    <ul>
+                        <li>Keep the server on a trusted network.</li>
+                        <li>Limit port 8100 to your game PC and trusted browsers with a firewall.</li>
+                        <li>For more, see section 9 of <a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/server/install.txt" target="_blank" rel="noopener noreferrer">server/install.txt</a>.</li>
+                    </ul>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./plugin-authors.html" rel="prev">&larr; Plugin Author Guide</a>
+                <a class="lo-next" href="./legacy/index.html" rel="next">Next: CHIM (Legacy) Guide &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

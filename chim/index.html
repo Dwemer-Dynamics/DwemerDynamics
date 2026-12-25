@@ -22,16 +22,8 @@
         "applicationCategory": "GameApplication",
         "operatingSystem": "Windows",
         "softwareVersion": "4.0.0 Beta",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Dwemer Dynamics",
-            "url": "https://dwemerdynamics.com/"
-        },
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "publisher": {"@type": "Organization", "name": "Dwemer Dynamics", "url": "https://dwemerdynamics.com/"},
         "applicationSubCategory": "Game mod for Skyrim Special Edition",
         "downloadUrl": "https://github.com/Dwemer-Dynamics/CHIM/releases"
     }
@@ -45,7 +37,7 @@
     <header class="lo-topbar">
         <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
         <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
-        <a class="lo-install" href="./installation.html">Install</a>
+        <a class="lo-install" href="./install.html">Install</a>
     </header>
     <div class="lo-scrim" id="lo-scrim"></div>
 
@@ -53,7 +45,7 @@
         <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
             <div class="lo-nav-head">
                 <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
-                <a class="lo-install" href="./installation.html">Install</a>
+                <a class="lo-install" href="./install.html">Install</a>
                 <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
             </div>
             <ul>
@@ -66,14 +58,31 @@
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
                         <li><a href="#StartHere">Choose a starting point</a></li>
                         <li><a href="#NewSave">Requires a new save</a></li>
+                        <li><a href="#GuidePages">Browse the guide</a></li>
                         <li><a href="#WhatCHIMIs">What CHIM is</a></li>
                         <li><a href="#FeatureTour">Features at a glance</a></li>
                         <li><a href="#Links">Download and links</a></li>
                         <li><a href="#Legacy">CHIM (Legacy)</a></li>
                     </ol>
                 </li>
-                <li><a class="lo-item" href="./installation.html">Installation</a></li>
-                <li><a class="lo-item" href="./features.html">Features</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -99,9 +108,9 @@
                 </header>
 
                 <nav class="ov-routes" id="StartHere" aria-label="Choose a starting point">
-                    <a href="./installation.html"><span>New to CHIM</span><strong>Install the beta&nbsp;&rarr;</strong><small>Requirements, DwemerDistro and the game mod</small></a>
-                    <a href="./features.html"><span>See what's new</span><strong>Explore features&nbsp;&rarr;</strong><small>Menus, chat, diaries, Background Life and more</small></a>
-                    <a href="./features.html#PluginsAuthors"><span>Make plugins</span><strong>For plugin authors&nbsp;&rarr;</strong><small>What plugins can add and where the docs are</small></a>
+                    <a href="./install.html"><span>New to CHIM</span><strong>Install the beta&nbsp;&rarr;</strong><small>Requirements, DwemerDistro and the game mod</small></a>
+                    <a href="./ingame-menus.html"><span>Ready to play</span><strong>In-game menus&nbsp;&rarr;</strong><small>The CHIM menu, NPC wheel and Interact</small></a>
+                    <a href="./plugin-authors.html"><span>Make plugins</span><strong>For plugin authors&nbsp;&rarr;</strong><small>What plugins can add and where the docs are</small></a>
                     <a href="./legacy/index.html"><span>Still on the old mod?</span><strong>CHIM (Legacy) guide&nbsp;&rarr;</strong><small>The full guide for CHIM (Legacy) and AIAgent</small></a>
                 </nav>
 
@@ -114,7 +123,104 @@
                         <li>Start a new game with a new, empty CHIM database.</li>
                     </ul>
                     <p>It is a beta: expect bugs, and back up your saves and database. Skyrim VR loads but is untested.</p>
-                    <p class="ov-more"><a href="./installation.html#NewSave">Full new-save checklist &rarr;</a></p>
+                    <p class="ov-more"><a href="./install.html#NewSave">Full new-save checklist &rarr;</a></p>
+                </section>
+
+                <section class="lo-section" id="GuidePages">
+                    <h2>Browse the guide</h2>
+                    <p>Every chapter, grouped as in the side navigation.</p>
+                    <div class="ov-directory">
+                        <section aria-labelledby="dir-start">
+                            <h3 id="dir-start">Get started</h3>
+                            <ul>
+                                <li><a href="./install.html">Installation</a>
+                                    <ul class="ov-sections" aria-label="Installation sections">
+                                        <li><a href="./install.html#Requirements">Requirements</a></li>
+                                        <li><a href="./install.html#InstallDistro">DwemerDistro</a></li>
+                                        <li><a href="./install.html#InstallMod">Game mod</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./server-setup.html">Server Setup</a>
+                                    <ul class="ov-sections" aria-label="Server Setup sections">
+                                        <li><a href="./server-setup.html#Quickstart">Quickstart</a></li>
+                                        <li><a href="./server-setup.html#Settings">Settings</a></li>
+                                        <li><a href="./server-setup.html#Voices">TTS Studio</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </section>
+                        <section aria-labelledby="dir-play">
+                            <h3 id="dir-play">Play</h3>
+                            <ul>
+                                <li><a href="./ingame-menus.html">In-Game Menus</a>
+                                    <ul class="ov-sections" aria-label="In-Game Menus sections">
+                                        <li><a href="./ingame-menus.html#ChimMenu">CHIM menu</a></li>
+                                        <li><a href="./ingame-menus.html#NpcWheel">NPC wheel</a></li>
+                                        <li><a href="./ingame-menus.html#Interact">Interact</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./characters.html">Characters</a>
+                                    <ul class="ov-sections" aria-label="Characters sections">
+                                        <li><a href="./characters.html#CreateCharacter">Create Character</a></li>
+                                        <li><a href="./characters.html#ItemNpc">Item NPC</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./chat-and-voice.html">Chat And Voice</a>
+                                    <ul class="ov-sections" aria-label="Chat And Voice sections">
+                                        <li><a href="./chat-and-voice.html#Scene">Groups</a></li>
+                                        <li><a href="./chat-and-voice.html#Narrators">Narrators</a></li>
+                                        <li><a href="./chat-and-voice.html#Voice">Voice input</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./diaries-and-sentiments.html">Diaries And Sentiments</a>
+                                    <ul class="ov-sections" aria-label="Diaries And Sentiments sections">
+                                        <li><a href="./diaries-and-sentiments.html#Sentiments">Sentiments</a></li>
+                                        <li><a href="./diaries-and-sentiments.html#Diaries">Diaries</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./living-world.html">Background Life</a>
+                                    <ul class="ov-sections" aria-label="Background Life sections">
+                                        <li><a href="./living-world.html#Window">In-game window</a></li>
+                                        <li><a href="./living-world.html#Server">Server page</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./oghma.html">Oghma Knowledge</a>
+                                    <ul class="ov-sections" aria-label="Oghma Knowledge sections">
+                                        <li><a href="./oghma.html#WorldOghma">World Oghma</a></li>
+                                        <li><a href="./oghma.html#DynamicOghma">Rumors</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./skyrim-settings.html">Skyrim Settings</a>
+                                    <ul class="ov-sections" aria-label="Skyrim Settings sections">
+                                        <li><a href="./skyrim-settings.html#Mcm">MCM</a></li>
+                                        <li><a href="./skyrim-settings.html#Themes">Themes</a></li>
+                                        <li><a href="./skyrim-settings.html#Portraits">Portraits</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./plugin-system.html">Plugins</a>
+                                    <ul class="ov-sections" aria-label="Plugins sections">
+                                        <li><a href="./plugin-system.html#Window">Plugins window</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </section>
+                        <section aria-labelledby="dir-help">
+                            <h3 id="dir-help">Help</h3>
+                            <ul>
+                                <li><a href="./plugin-authors.html">Plugin Author Guide</a>
+                                    <ul class="ov-sections" aria-label="Plugin Author Guide sections">
+                                        <li><a href="./plugin-authors.html#Docs">Docs and tutorials</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./two-machines.html">Two-Machine Setup</a>
+                                    <ul class="ov-sections" aria-label="Two-Machine Setup sections">
+                                        <li><a href="./two-machines.html#Safety">Keep it safe</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./legacy/index.html">CHIM (Legacy) Guide</a></li>
+                            </ul>
+                        </section>
+                    </div>
                 </section>
 
                 <section class="lo-section" id="WhatCHIMIs">
@@ -132,48 +238,60 @@
 
                 <section class="lo-section" id="FeatureTour">
                     <h2>Features at a glance</h2>
-                    <p>Each feature has more detail on the <a href="./features.html">Features</a> page.</p>
-
                     <section class="ov-feature" id="InGameMenus">
                         <h3>In-Game Menus And NPC Wheel</h3>
-                        <p>The CHIM menu opens every tool inside Skyrim. Look at an NPC and tap the menu key for the NPC wheel: Talk, Interact, Write Diary, Background Life and Profile. Magelight UI or PrismaUI draws every window.</p>
-                        <p class="ov-more"><a href="./features.html#InGame">In-game windows &rarr;</a></p>
+                        <p>The CHIM menu opens every tool inside Skyrim. Look at an NPC and tap the menu key for the NPC wheel: Talk, Interact, Write Diary, Background Life and Profile.</p>
+                        <figure class="guide-figure" style="max-width: 560px;">
+                            <img src="../img/chim/menu.webp" alt="The CHIM menu with its tool tiles" width="900" height="500" loading="lazy">
+                            <figcaption>The CHIM menu.</figcaption>
+                        </figure>
+                        <p class="ov-more"><a href="./ingame-menus.html">In-game menus &rarr;</a></p>
                     </section>
 
                     <section class="ov-feature" id="MakeCharacters">
                         <h3>Create Character And Item NPC</h3>
-                        <p>Describe a character and CHIM builds them, ready to spawn. Or turn a sword, a skull or any item into an NPC you can talk to.</p>
-                        <p class="ov-more"><a href="./features.html#Characters">Make characters &rarr;</a></p>
+                        <p>Describe a character and CHIM builds them, ready to spawn. Or turn any item into an NPC you can talk to.</p>
+                        <p class="ov-more"><a href="./characters.html">Make characters &rarr;</a></p>
                     </section>
 
                     <section class="ov-feature" id="Talk">
                         <h3>Chat And Voice</h3>
                         <p>Type or speak to one NPC or a group. NPCs answer aloud, or as timed text with lip sync if you skip voices. Narrators add a private voice to your story.</p>
-                        <p class="ov-more"><a href="./features.html#ChatAndVoice">Chat and voice &rarr;</a></p>
+                        <figure class="guide-figure" style="max-width: 480px;">
+                            <img src="../img/chim/chat.webp" alt="The CHIM Chat window" width="740" height="600" loading="lazy">
+                            <figcaption>CHIM Chat.</figcaption>
+                        </figure>
+                        <p class="ov-more"><a href="./chat-and-voice.html">Chat and voice &rarr;</a></p>
                     </section>
 
                     <section class="ov-feature" id="Memory">
                         <h3>Sentiments And Diaries</h3>
                         <p>NPCs build feelings about you, such as trust, respect or fear, from what you do together. They write diaries you can read, or hear read aloud, in game.</p>
-                        <p class="ov-more"><a href="./features.html#Sentiments">Sentiments &rarr;</a> &middot; <a href="./features.html#Diaries">Diaries &rarr;</a></p>
+                        <p class="ov-more"><a href="./diaries-and-sentiments.html">Diaries and sentiments &rarr;</a></p>
                     </section>
 
                     <section class="ov-feature" id="LivingWorld">
-                        <h3>Background Life And Oghma Knowledge</h3>
-                        <p>Chosen NPCs live their own day while you are away: they think, write letters and travel. Oghma gives each NPC the lore their background allows, and it grows with your quests and rumors.</p>
-                        <p class="ov-more"><a href="./features.html#BackgroundLife">Background Life &rarr;</a> &middot; <a href="./features.html#Oghma">Oghma &rarr;</a></p>
+                        <h3>Background Life</h3>
+                        <p>Chosen NPCs live their own day while you are away: they think, write letters, travel and trade.</p>
+                        <p class="ov-more"><a href="./living-world.html">Background Life &rarr;</a></p>
+                    </section>
+
+                    <section class="ov-feature" id="Lore">
+                        <h3>Oghma Knowledge</h3>
+                        <p>Each NPC knows the lore their background allows. It grows with your quests and spreads as rumors.</p>
+                        <p class="ov-more"><a href="./oghma.html">Oghma knowledge &rarr;</a></p>
                     </section>
 
                     <section class="ov-feature" id="MakeItYours">
                         <h3>Plugins, Themes And Settings</h3>
-                        <p>Add plugins and switch them in game. Pick a window theme to match your UI mod. Change settings in the MCM or in CHIM Settings, and get automatic portraits with Phantasm.</p>
-                        <p class="ov-more"><a href="./features.html#Plugins">Plugins &rarr;</a> &middot; <a href="./features.html#Themes">Themes &rarr;</a> &middot; <a href="./features.html#Settings">Settings &rarr;</a> &middot; <a href="./features.html#Portraits">Portraits &rarr;</a></p>
+                        <p>Add plugins and switch them in game. Pick a window theme to match your UI mod. Change settings in the MCM or CHIM Settings, and get automatic portraits with Phantasm.</p>
+                        <p class="ov-more"><a href="./skyrim-settings.html">Skyrim settings &rarr;</a></p>
                     </section>
 
                     <section class="ov-feature" id="ServerUi">
                         <h3>Server Pages And Two-Machine Setups</h3>
-                        <p>Quickstart connects your AI in a few clicks. The server pages hold your playthrough, NPCs and every setting. They work from any browser, so the game and server can be on different machines.</p>
-                        <p class="ov-more"><a href="./features.html#ServerPages">Server pages &rarr;</a> &middot; <a href="./features.html#MultiMachine">Two machines &rarr;</a></p>
+                        <p>Quickstart connects your AI in a few clicks. The server pages hold your playthrough, NPCs and every setting, and work from any browser.</p>
+                        <p class="ov-more"><a href="./server-setup.html">Server setup &rarr;</a></p>
                     </section>
                 </section>
 
@@ -199,7 +317,7 @@
                 </section>
             </article>
             <nav class="lo-pager" aria-label="Guide pages">
-                <a class="lo-next" href="./installation.html" rel="next">Next: Installation &rarr;</a>
+                <a class="lo-next" href="./install.html" rel="next">Next: Installation &rarr;</a>
             </nav>
             <footer class="lo-footer">Dwemer Dynamics 2026</footer>
         </main>

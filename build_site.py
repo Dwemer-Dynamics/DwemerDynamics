@@ -36,7 +36,7 @@ ENTRIES = [
 MOVED = {
     "chim/" + name + ".html": "chim/legacy/" + name + ".html"
     for name in (
-        "background-life", "configuration", "faq", "ingame-settings", "itt", "linux-setup-guide", "llm",
+        "background-life", "configuration", "faq", "ingame-settings", "installation", "itt", "linux-setup-guide", "llm",
         "local-llm-guide", "log-files-and-debugging", "modders-guide", "plugin-guide", "plugins",
         "remote-hosting-guide", "roleplay-settings", "stt", "tts",
     )

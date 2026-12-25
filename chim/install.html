@@ -20,7 +20,7 @@
     <header class="lo-topbar">
         <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
         <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
-        <a class="lo-install" href="./installation.html">Install</a>
+        <a class="lo-install" href="./install.html">Install</a>
     </header>
     <div class="lo-scrim" id="lo-scrim"></div>
 
@@ -28,7 +28,7 @@
         <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
             <div class="lo-nav-head">
                 <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
-                <a class="lo-install" href="./installation.html">Install</a>
+                <a class="lo-install" href="./install.html">Install</a>
                 <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
             </div>
             <ul>
@@ -36,7 +36,7 @@
                 <li><a class="lo-item" href="./index.html">Overview</a></li>
                 <li>
                     <div class="lo-current">
-                        <a class="lo-item" href="./installation.html" aria-current="page">Installation</a>
+                        <a class="lo-item" href="./install.html" aria-current="page">Installation</a>
                         <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Installation sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
                     </div>
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
@@ -50,7 +50,23 @@
                         <li><a href="#Updates">Updates and roll back</a></li>
                     </ol>
                 </li>
-                <li><a class="lo-item" href="./features.html">Features</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
             </ul>
             <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
             <ul aria-labelledby="lo-g-legacy">
@@ -69,7 +85,7 @@
 
         <main class="lo-main" id="lo-main" tabindex="-1">
             <div class="lo-article content">
-            <span id="Installation" class="section">
+            <span id="ChimInstallation" class="section">
                 <div class="card hero-card">
                     <h1>CHIM Installation</h1>
                     <p>CHIM has two parts: the Skyrim mod and the CHIM server. DwemerDistro runs the server for you. This page sets up both.</p>
@@ -162,6 +178,10 @@
                     </ol>
                     <p>OpenRouter is the recommended provider. Quickstart also lists Ploofy, Nano-GPT and DwemerDistro LLM (a model on your own PC).</p>
                     <p>Quickstart can also turn on the recommended speech services: PocketTTS for NPC voices and Parakeet for your microphone. Start both in DwemerDistro. Voices and the microphone are optional; typed chat works without them.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/server-quickstart.webp" alt="The CHIM Quickstart page with AI provider cards, the Connect OpenRouter step and Speech &amp; Microphone" width="1400" height="807" loading="lazy">
+                        <figcaption>Quickstart on the CHIM server.</figcaption>
+                    </figure>
                     <p>Come back any time with the <b>Quickstart</b> button on the server home page.</p>
                 </div>
 
@@ -172,7 +192,7 @@
                         <li>Disable or remove CHIM (Legacy) / AIAgent in your mod manager.</li>
                         <li>Download <code>CHIM_4.0.0_BETA.zip</code> from the <a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">CHIM releases page</a>.</li>
                         <li>Install it as a <b>new mod</b> with MO2 or Vortex. Never merge it into a CHIM (Legacy) mod folder.</li>
-                        <li>Choose a theme in the installer. See <a href="./features.html#Themes">Interface themes</a>.</li>
+                        <li>Choose a theme in the installer. See <a href="./skyrim-settings.html#Themes">Interface themes</a>.</li>
                         <li>Start a new game.</li>
                         <li>Bind your CHIM keys on the <b>Controls</b> page of the CHIM MCM. Every key starts unbound. With Magelight UI 1.11+, CHIM is also in the Magelight mod launcher.</li>
                     </ol>
@@ -198,6 +218,7 @@
                         <li><b>In a browser:</b> open <code>http://&lt;server LAN IP&gt;:8100/chim/ui/</code> from any machine that can reach the server. Every page works there.</li>
                         <li><b>WSL:</b> from another PC, forward TCP port 8100 to WSL or use WSL mirrored networking.</li>
                     </ul>
+                    <p>More detail: <a href="./two-machines.html">Two-Machine Setup</a>.</p>
                     <blockquote class="guide-note note-warning">
                         <p>Anyone who can reach port 8100 has full control of CHIM, including your saved API keys and server plugins. Keep it on a trusted network, and protect it with your firewall or web server.</p>
                     </blockquote>
@@ -218,7 +239,7 @@
         </div>
             <nav class="lo-pager" aria-label="Guide pages">
                 <a class="lo-prev" href="./index.html" rel="prev">&larr; Overview</a>
-                <a class="lo-next" href="./features.html" rel="next">Next: Features &rarr;</a>
+                <a class="lo-next" href="./server-setup.html" rel="next">Next: Server Setup &rarr;</a>
             </nav>
             <footer class="lo-footer">Dwemer Dynamics 2026</footer>
         </main>

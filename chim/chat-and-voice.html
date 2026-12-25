@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Chat And Voice | Talk To NPCs, Narrators And Voices | Dwemer Dynamics</title>
+    <meta name="description" content="Talk to Skyrim NPCs with CHIM: the chat window, groups, speech modes, narrators, push-to-talk, open mic and NPC voices.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./chat-and-voice.html" aria-current="page">Chat And Voice</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Chat And Voice sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#Chat">CHIM Chat</a></li>
+                        <li><a href="#Scene">Scene drawer and groups</a></li>
+                        <li><a href="#Modes">Modes, speech and mood</a></li>
+                        <li><a href="#Advanced">Advanced drawer</a></li>
+                        <li><a href="#Narrators">Narrators</a></li>
+                        <li><a href="#Voice">Voice input</a></li>
+                        <li><a href="#NpcVoices">NPC voices</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimChatAndVoice" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Chat And Voice</h1>
+                    <p>Talk to NPCs by typing or by voice. They answer aloud, or as timed text when no voice service is set up.</p>
+                </div>
+
+                <div class="card" id="Chat">
+                    <h2>CHIM Chat</h2>
+                    <p><b>What this does:</b> your conversation window. Open it with the Chat key, <b>Chat</b> in the CHIM menu, or <b>Talk</b> on the NPC wheel.</p>
+                    <figure class="guide-figure" style="max-width: 600px;">
+                        <img src="../img/chim/chat.webp" alt="The CHIM Chat window with lines from the player, Lydia, Brelyna Maryon and the Narrator" width="740" height="600" loading="lazy">
+                        <figcaption>CHIM Chat.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Who answers:</b> type a line and press Enter. The NPC you look at, or the nearest one, replies.</li>
+                        <li><b>Recent lines:</b> the window keeps the conversation. Delete a line with its &times; button.</li>
+                        <li><b>Shortcuts:</b> the <b>?</b> chip lists every line shortcut.</li>
+                        <li><b>Book open?</b> Press the Chat key and a nearby NPC sums it up.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Scene">
+                    <h2>Scene Drawer And Groups</h2>
+                    <p>The <b>Scene</b> drawer opens on the left of the chat.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/chat-scene.webp" alt="CHIM Chat with the Scene drawer showing nearby NPCs with group tick boxes, and the Advanced drawer" width="1340" height="580" loading="lazy">
+                        <figcaption>The Scene drawer (left) and Advanced drawer (right).</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Talking To:</b> <b>Auto</b> answers with the NPC you look at. <b>Pick</b> lets you choose from the list.</li>
+                        <li><b>Groups:</b> tick NPCs to talk to a group. Only ticked NPCs reply, but others nearby still hear. Give group orders such as "Both of you, wait here".</li>
+                        <li><b>Scene Note:</b> one standing scene description that every NPC in this game reads until you clear it.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Modes">
+                    <h2>Modes, Speech And Mood</h2>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/chat-mode.webp" alt="The chat Mode menu with Talk, Narrator, Director, Event Inject, Inject &amp; Chat, Cheat Mode, Auto Chat, Hypnosis and Smart Wait" width="1340" height="580" loading="lazy">
+                        <figcaption>The Mode menu.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Mode:</b> <b>Talk</b> normally, or use <b>Narrator</b>, <b>Director</b> (describe a scene for NPCs to act), <b>Event Inject</b>, <b>Auto Chat</b> (your character says it in their own words), <b>Hypnosis</b> (rewrite an NPC's profile, with undo) or <b>Smart Wait</b> (describe what happens while you wait).</li>
+                        <li><b>Speech Mode:</b> <b>Whisper</b>, <b>Close</b>, <b>Normal</b> or <b>Shout</b> sets who hears your next line.</li>
+                        <li><b>Mood:</b> pick how your character feels, or write your own.</li>
+                        <li><b>Continue Speaking:</b> let the NPC keep talking without you.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Advanced">
+                    <h2>Advanced Drawer</h2>
+                    <ul>
+                        <li><b>Model:</b> choose the AI model, or Random.</li>
+                        <li><b>Vanilla Dialogue</b> and <b>Spectator:</b> keep the game's own dialogue, or let NPCs ignore you and talk among themselves.</li>
+                        <li><b>Actions:</b> <b>Join Background Life</b>, <b>Wait Here</b>, <b>Follow Me</b>, <b>Soulgaze</b> (show NPCs the scene, or update a portrait), <b>Halt AI Actions</b> and <b>Delete Events</b>.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Narrators">
+                    <h2>Narrators</h2>
+                    <p><b>What this does:</b> a narrator is a private voice that comments on your adventure. Its lines stay out of NPC memory.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/chat-narrators.webp" alt="The Narrator tab in the Scene drawer with narrators to talk to and the Edit Narrators panel" width="1340" height="580" loading="lazy">
+                        <figcaption>The Narrator tab and Edit Narrators.</figcaption>
+                    </figure>
+                    <ul>
+                        <li>Pick a narrator on the <b>Narrator</b> tab of the Scene drawer.</li>
+                        <li><b>Edit Narrators:</b> create one with a name, personality, background, style and voice, then <b>Make Active</b>.</li>
+                        <li><b>Talk To Narrator:</b> send your typed lines and push-to-talk to the narrator.</li>
+                        <li><b>Comment On This Scene:</b> ask for a private comment on where you are.</li>
+                        <li>Several narrators can speak as a chorus. With a book open, a narrator can read it aloud.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Voice">
+                    <h2>Voice Input</h2>
+                    <ul>
+                        <li><b>Push-to-talk:</b> hold the key, speak, release. Recordings last up to 15 seconds. Needs a speech-to-text service on the server and a microphone allowed in Windows.</li>
+                        <li><b>Open mic:</b> talk without holding a key. Turn <b>Open mic</b> on in the server settings, then use the Open Mic key to mute or unmute. Hold it to calibrate.</li>
+                        <li><b>Services:</b> Parakeet is the default. LocalWhisper, Deepgram, Inworld and OpenAI also work.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="NpcVoices">
+                    <h2>NPC Voices</h2>
+                    <ul>
+                        <li><b>Services:</b> PocketTTS is the default. XTTS, Chatterbox, Higgs TTS, OmniVoice, Cartesia and Inworld also work.</li>
+                        <li><b>Their own voice:</b> run <b>Export Game Voices</b> in Utilities so cloning services can speak each game voice type.</li>
+                        <li><b>No voice service?</b> Replies show as timed text, and the speaker's mouth still moves with lip sync.</li>
+                        <li><b>Faces:</b> Better Facial Animations and DCMF emotions are optional and off by default.</li>
+                        <li><b>Playback:</b> volume, directional audio and muffling are on the <b>Voice &amp; Audio</b> page of the MCM.</li>
+                    </ul>
+                    <p>Preview and tune voices in <a href="./server-setup.html#Voices">TTS Studio</a>.</p>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./characters.html" rel="prev">&larr; Characters</a>
+                <a class="lo-next" href="./diaries-and-sentiments.html" rel="next">Next: Diaries And Sentiments &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

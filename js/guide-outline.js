@@ -42,7 +42,18 @@
         "browse.html": "🧭",
         "kosmokrator.html": "🗺️",
         "kenogenesis.html": "⚔️",
-        "features.html": "✨"
+        "install.html": "⚙️",
+        "server-setup.html": "🔧",
+        "ingame-menus.html": "🎮",
+        "characters.html": "👤",
+        "chat-and-voice.html": "💬",
+        "diaries-and-sentiments.html": "📔",
+        "living-world.html": "🌍",
+        "oghma.html": "📚",
+        "skyrim-settings.html": "⚔️",
+        "plugin-system.html": "🧩",
+        "plugin-authors.html": "🛠️",
+        "two-machines.html": "🌐"
     };
     var PRODUCT_ICONS = {
         "chim": "🐉",

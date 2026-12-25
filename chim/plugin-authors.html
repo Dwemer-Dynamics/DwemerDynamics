@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Plugin Author Guide | Build Plugins For CHIM | Dwemer Dynamics</title>
+    <meta name="description" content="What a CHIM plugin can add, how it is built and published, and where the full author docs and tutorials are.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li><a class="lo-item" href="./living-world.html">Background Life</a></li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./plugin-authors.html" aria-current="page">Plugin Author Guide</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Plugin Author Guide sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#WhatAPluginIs">What a plugin is</a></li>
+                        <li><a href="#WhatItCanAdd">What it can add</a></li>
+                        <li><a href="#Docs">Docs and tutorials</a></li>
+                        <li><a href="#Publish">Publishing</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimPluginAuthorGuide" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Plugin Author Guide</h1>
+                    <p>A short map of the CHIM plugin system. The full reference is in the CHIM repository.</p>
+                </div>
+
+                <div class="card" id="WhatAPluginIs">
+                    <h2>What A Plugin Is</h2>
+                    <ul>
+                        <li><b>Server part (required):</b> a <code>plugin.json</code> file plus content or PHP files.</li>
+                        <li><b>Game part (optional):</b> an ESP, Papyrus scripts or an SKSE DLL that calls the CHIM API.</li>
+                        <li><b>No code needed:</b> a content-only plugin needs no PHP at all.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="WhatItCanAdd">
+                    <h2>What It Can Add</h2>
+                    <ul>
+                        <li>Lore, NPC biographies, world rules and prompt text.</li>
+                        <li>NPC actions, with an optional "ask first" prompt for the player.</li>
+                        <li>Automations: when something happens, an NPC follows a saved script.</li>
+                        <li>Settings, shown in game and on the server.</li>
+                        <li>A web page, an in-game page and an NPC editor tab.</li>
+                        <li>Its own server routes, background workers and data.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Docs">
+                    <h2>Docs And Tutorials</h2>
+                    <ul>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin author docs</a>: start here.</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/tutorials/1-content-only.md" target="_blank" rel="noopener noreferrer">Tutorial 1: a content-only plugin</a>.</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/tutorials/2-php-and-papyrus.md" target="_blank" rel="noopener noreferrer">Tutorial 2: PHP and Papyrus</a>.</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/tutorials/3-translation.md" target="_blank" rel="noopener noreferrer">Tutorial 3: a translation plugin</a>.</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/author-kit.md" target="_blank" rel="noopener noreferrer">Author kit</a>: create, link, test, pack and publish.</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/tree/v4.0.0-beta.1/client/docs/plugins/examples" target="_blank" rel="noopener noreferrer">Example plugins</a>: Shrine Blessings, Riverwood Hearth and Camp Rest.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Publish">
+                    <h2>Publishing</h2>
+                    <ol>
+                        <li>Put the plugin in a public GitHub repository with the topic <code>chim4-plugin</code>.</li>
+                        <li>Set its homepage in <code>plugin.json</code>.</li>
+                        <li>Make a GitHub release that holds the mod ZIP.</li>
+                    </ol>
+                    <p>The Plugin Browser on every CHIM server then lists it.</p>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./plugin-system.html" rel="prev">&larr; Plugins</a>
+                <a class="lo-next" href="./two-machines.html" rel="next">Next: Two-Machine Setup &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>

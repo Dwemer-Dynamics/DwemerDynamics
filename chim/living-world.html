@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHIM Background Life | NPCs Who Live Their Own Lives | Dwemer Dynamics</title>
+    <meta name="description" content="CHIM Background Life: chosen Skyrim NPCs think, write diaries and letters, travel and trade while you are elsewhere.">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/guide.css">
+    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+</head>
+<body class="guide-outline chim-theme">
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
+    <div class="lo-progress" aria-hidden="true"></div>
+    <a class="lo-skip" href="#lo-main">Skip to article</a>
+
+    <header class="lo-topbar">
+        <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
+        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-install" href="./install.html">Install</a>
+    </header>
+    <div class="lo-scrim" id="lo-scrim"></div>
+
+    <div class="lo-shell">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+            <div class="lo-nav-head">
+                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-install" href="./install.html">Install</a>
+                <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
+            </div>
+            <ul>
+                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="./index.html">Overview</a></li>
+                <li><a class="lo-item" href="./install.html">Installation</a></li>
+                <li><a class="lo-item" href="./server-setup.html">Server Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-play">Play</p>
+            <ul aria-labelledby="lo-g-play">
+                <li><a class="lo-item" href="./ingame-menus.html">In-Game Menus</a></li>
+                <li><a class="lo-item" href="./characters.html">Characters</a></li>
+                <li><a class="lo-item" href="./chat-and-voice.html">Chat And Voice</a></li>
+                <li><a class="lo-item" href="./diaries-and-sentiments.html">Diaries And Sentiments</a></li>
+                <li>
+                    <div class="lo-current">
+                        <a class="lo-item" href="./living-world.html" aria-current="page">Background Life</a>
+                        <button type="button" id="lo-outline-toggle" aria-expanded="true" aria-controls="lo-outline" aria-label="Background Life sections"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                    </div>
+                    <ol class="lo-outline" id="lo-outline" aria-label="On this page">
+                        <li><a href="#GettingStarted">Getting started</a></li>
+                        <li><a href="#Window">In-game window</a></li>
+                        <li><a href="#WhatTheyDo">What NPCs do</a></li>
+                        <li><a href="#Server">Server page</a></li>
+                        <li><a href="#OptIn">Opt-in extras</a></li>
+                    </ol>
+                </li>
+                <li><a class="lo-item" href="./oghma.html">Oghma Knowledge</a></li>
+                <li><a class="lo-item" href="./skyrim-settings.html">Skyrim Settings</a></li>
+                <li><a class="lo-item" href="./plugin-system.html">Plugins</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-help">Help</p>
+            <ul aria-labelledby="lo-g-help">
+                <li><a class="lo-item" href="./plugin-authors.html">Plugin Author Guide</a></li>
+                <li><a class="lo-item" href="./two-machines.html">Two-Machine Setup</a></li>
+            </ul>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
+            </ul>
+            <ul class="lo-ext" aria-label="Links">
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
+                <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
+            </ul>
+        </nav>
+
+        <main class="lo-main" id="lo-main" tabindex="-1">
+            <div class="lo-article content">
+            <span id="ChimBackgroundLife" class="section">
+                <div class="card hero-card">
+                    <h1>CHIM Background Life</h1>
+                    <p>Chosen NPCs live their own day while you are elsewhere. They think, write diaries and letters, and can travel, work and trade.</p>
+                </div>
+
+                <div class="card" id="GettingStarted">
+                    <h2>Getting Started</h2>
+                    <ol>
+                        <li>Build the map once: open <b>Utilities</b> and run <b>Build Map Tiles</b> outdoors in each world.</li>
+                        <li>Add NPCs. People you get to know are added by themselves. To add one now, use <b>Enrol</b> in the Background Life window, the NPC wheel, or <b>Join Background Life</b> in chat.</li>
+                        <li>Play. NPCs run while you are away from them.</li>
+                    </ol>
+                    <p>Runs wait while the NPC is near you or the game is paused, so a paused game costs nothing.</p>
+                </div>
+
+                <div class="card" id="Window">
+                    <h2>The Background Life Window</h2>
+                    <p>Open <b>Background Life</b> from the CHIM menu. It has three tabs.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/background-life.webp" alt="The Background Life Roster tab listing NPCs with routine, state, last seen place and Run, History and Remove buttons" width="1200" height="605" loading="lazy">
+                        <figcaption>Roster tab.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Roster:</b> who is tracked, their routine, where they were last seen and their last run. <b>Run</b> runs an NPC now; <b>Remove</b> takes them off.</li>
+                        <li><b>Map:</b> a pin for each NPC on a map built from your own game. Click a town to see its local map.</li>
+                        <li><b>History:</b> one NPC's thoughts, diary entries, letters, deals, moves and conversations, newest first.</li>
+                    </ul>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/background-life-history.webp" alt="The Background Life History tab with Lydia&#x27;s thoughts, diary, moves, conversation, letter and deal entries" width="1200" height="765" loading="lazy">
+                        <figcaption>History tab.</figcaption>
+                    </figure>
+                </div>
+
+                <div class="card" id="WhatTheyDo">
+                    <h2>What NPCs Do</h2>
+                    <ul>
+                        <li><b>Thoughts:</b> each run writes a private thought about what they mean to do next. It feeds their later conversations.</li>
+                        <li><b>Diaries:</b> the first run of each game day writes a diary entry.</li>
+                        <li><b>Letters:</b> NPCs can write to you. A courier brings the letter in game.</li>
+                        <li><b>Schedule:</b> <b>Standard</b> runs every few game hours; <b>Daily</b> runs once a game day with thoughts and letters only.</li>
+                        <li><b>Conversations:</b> after a run, an NPC may talk with a merchant or people nearby.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="Server">
+                    <h2>The Server Page</h2>
+                    <p><b>Roleplay</b> &gt; <b>Background Life</b> on the server shows the same NPCs on a map of Skyrim's holds.</p>
+                    <figure class="guide-figure" style="max-width: 760px;">
+                        <img src="../img/chim/server-background-life.webp" alt="The server&#x27;s Background Life page with a map of Skyrim&#x27;s holds and the roster panel" width="1400" height="875" loading="lazy">
+                        <figcaption>Background Life on the server.</figcaption>
+                    </figure>
+                    <ul>
+                        <li><b>Run now:</b> queue a run for an NPC.</li>
+                        <li><b>Plant a thought:</b> nudge an NPC's next thought and action.</li>
+                        <li><b>Write a letter:</b> from the NPC's page, write to them. A courier collects it in game for a small fee, and they may write back.</li>
+                        <li><b>Refresh Positions:</b> ask the game where everyone is now.</li>
+                    </ul>
+                </div>
+
+                <div class="card" id="OptIn">
+                    <h2>Opt-In Extras</h2>
+                    <p>These change the game world, so they are off by default:</p>
+                    <ul>
+                        <li><b>Moving NPCs:</b> set an NPC's control to <b>Drive</b> and CHIM can send them to cities, towns and homes. Letting CHIM move added NPCs automatically is experimental; make a separate save first.</li>
+                        <li><b>Economy:</b> NPCs can work jobs and trade, either simulated or with real gold and items.</li>
+                        <li><b>Fights:</b> NPCs can fight each other. Both NPCs must agree, and deaths need a separate permission.</li>
+                    </ul>
+                    <p>Background Life settings are on the <b>World &amp; Lore</b> tab of the server's Settings.</p>
+                </div>
+            </span>
+        </div>
+            <nav class="lo-pager" aria-label="Guide pages">
+                <a class="lo-prev" href="./diaries-and-sentiments.html" rel="prev">&larr; Diaries And Sentiments</a>
+                <a class="lo-next" href="./oghma.html" rel="next">Next: Oghma Knowledge &rarr;</a>
+            </nav>
+            <footer class="lo-footer">Dwemer Dynamics 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
