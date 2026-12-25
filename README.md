@@ -2,6 +2,12 @@
 
 Guide-first website for Dwemer Dynamics projects, covering CHIM, STOBE, and Dialectic.
 
+## CHIM guide
+
+`chim/` covers the new CHIM, from the [Dwemer-Dynamics/CHIM](https://github.com/Dwemer-Dynamics/CHIM) repository: `index.html` (overview), `installation.html` (requirements and install) and `features.html` (grouped feature tour). Its text follows the released beta's `BETA.md`, `README.md` and code. The screenshots in `img/chim/` are mock renders of the release's in-game windows (`client/Data/PrismaUI/views/CHIM`) and its installer theme previews; recapture them when those windows change.
+
+`chim/legacy/` keeps the full CHIM (Legacy) guide (AIAgent, Nexus mod 126330, [CHIM-Legacy](https://github.com/Dwemer-Dynamics/CHIM-Legacy) and HerikaServer) with its own navigation. Those pages used to live in `chim/`; `MOVED` in `build_site.py` keeps their old addresses forwarding to `chim/legacy/`.
+
 ## Reign guide
 
 `reign/` contains The Player's Companion for Reign in Bannerlord, migrated from the supplied November 24, 2026 guide. Reign is released and downloadable from [Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/15175?tab=files); `getting-started.html` holds the download, video guide and install steps. The pages use the shared `guide-outline` layout and scoped `css/reign.css`. Keep the qualifications in `reign/edition-notes.html`.

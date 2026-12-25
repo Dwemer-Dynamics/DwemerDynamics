@@ -4,36 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>CHIM Modders Guide | Dwemer Dynamics</title>
+    <title>CHIM (Legacy) Modders Guide | Dwemer Dynamics</title>
     <meta name="description" content="How modders can ship CHIM support inside their own Skyrim mods so CHIM detects it automatically.">
-    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
-    <script src="../js/javascript.js?v=20261007-local-llm"></script>
-    <link rel="stylesheet" href="../css/styles.css">
-    <link rel="stylesheet" href="../css/cards.css">
-    <link rel="stylesheet" href="../css/guide.css?v=20261006-copy-page">
-    <link rel="stylesheet" href="../css/guide-outline.css?v=20261109-nav-icons">
+    <link rel="icon" type="image/x-icon" href="../../img/favicon.ico">
+    <script src="../../js/javascript.js?v=20261007-local-llm"></script>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/cards.css">
+    <link rel="stylesheet" href="../../css/guide.css?v=20261006-copy-page">
+    <link rel="stylesheet" href="../../css/guide-outline.css?v=20261109-nav-icons">
 </head>
 <body class="guide-outline chim-theme copyable-guide">
-    <script src="../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <script src="../../js/guide-outline.js?v=20261109-nav-icons"></script>
     <div class="lo-progress" aria-hidden="true"></div>
     <a class="lo-skip" href="#lo-main">Skip to article</a>
 
     <header class="lo-topbar">
         <button type="button" id="lo-nav-toggle" aria-expanded="false" aria-controls="lo-nav" aria-label="Open navigation">&#9776;</button>
-        <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+        <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
         <a class="lo-install" href="./installation.html">Install</a>
     </header>
     <div class="lo-scrim" id="lo-scrim"></div>
 
     <div class="lo-shell">
-        <nav class="lo-nav" id="lo-nav" aria-label="CHIM guides">
+        <nav class="lo-nav" id="lo-nav" aria-label="CHIM (Legacy) guides">
             <div class="lo-nav-head">
-                <a class="lo-brand" href="./index.html"><img src="../img/chim-icon.png" alt=""><b>CHIM</b></a>
+                <a class="lo-brand" href="./index.html"><img src="../../img/chim-icon.png" alt=""><b>CHIM (Legacy)</b></a>
                 <a class="lo-install" href="./installation.html">Install</a>
                 <button type="button" class="lo-nav-close" id="lo-nav-close" aria-label="Close navigation">&times;</button>
             </div>
             <ul>
-                <li><a class="lo-item" href="../index.html">Home</a></li>
+                <li><a class="lo-item" href="../../index.html">Home</a></li>
+                <li><a class="lo-item" href="../index.html">Back to CHIM</a></li>
                 <li><a class="lo-item" href="./index.html">Overview</a></li>
                 <li><a class="lo-item" href="./installation.html">Installation</a></li>
                 <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
@@ -89,7 +90,7 @@
             <div class="lo-article content">
             <span id="ModdersGuide" class="section">
                 <div class="card hero-card">
-                    <h1>CHIM Modders Guide</h1>
+                    <h1>CHIM (Legacy) Modders Guide</h1>
                     <p>
                         This page is for modders who want to package CHIM support directly into their own mod.
                         The main current workflow is simple: ship supported CHIM data files inside your mod, let CHIM detect them, and let the player install your mod like normal.
@@ -136,11 +137,11 @@
                     </p>
 
                     <figure class="guide-figure" style="max-width: 620px;">
-                        <img src="../img/modders-guide/bio_test1.jpg" alt="Example CHIM folder in a mod structure">
+                        <img src="../../img/modders-guide/bio_test1.jpg" alt="Example CHIM folder in a mod structure">
                     </figure>
 
                     <figure class="guide-figure" style="max-width: 620px;">
-                        <img src="../img/modders-guide/biotest2.jpg" alt="Example CSV placement inside a CHIM folder">
+                        <img src="../../img/modders-guide/biotest2.jpg" alt="Example CSV placement inside a CHIM folder">
                         <figcaption>Example mod structure for placing the CHIM CSV files.</figcaption>
                     </figure>
                     <h3>Practical Notes</h3>
@@ -165,7 +166,7 @@
                     <p><code>C:\Users\YOURUSER\Documents\My Games\Skyrim.INI\SKSE</code></p>
 
                     <figure class="guide-figure" style="max-width: 860px;">
-                        <img src="../img/modders-guide/csv_upload_log.jpg" alt="AIAgent log showing successful CSV imports">
+                        <img src="../../img/modders-guide/csv_upload_log.jpg" alt="AIAgent log showing successful CSV imports">
                         <figcaption>Example AIAgent log showing successful CHIM CSV imports.</figcaption>
                     </figure>
 

@@ -32,6 +32,15 @@ ENTRIES = [
     "lorkhan", "other-projects", "reign", "stobe",
     "index.html", "404.html", "styles.css", "CNAME", ".nojekyll", "THIRD_PARTY_NOTICES.md",
 ]
+# Pages that moved: the old address keeps a page that forwards to the new one, at both its clean URL and its .html path.
+MOVED = {
+    "chim/" + name + ".html": "chim/legacy/" + name + ".html"
+    for name in (
+        "background-life", "configuration", "faq", "ingame-settings", "itt", "linux-setup-guide", "llm",
+        "local-llm-guide", "log-files-and-debugging", "modders-guide", "plugin-guide", "plugins",
+        "remote-hosting-guide", "roleplay-settings", "stt", "tts",
+    )
+}
 MARKER = ".dwemer-site-build"
 ORIGIN = "https://" + (ROOT / "CNAME").read_text(encoding="utf-8").strip()
 # GitHub Pages serves this file for every missing path, so it stays at the root and is never indexed.
@@ -378,6 +387,14 @@ def build(out):
             legacy = out / rel
             legacy.write_text(legacy_page(rel, title.group(1).strip() if title else "Dwemer Dynamics"),
                               encoding="utf-8", newline="")
+    for old, new in MOVED.items():
+        if old in pages or new not in pages:
+            sys.exit("Moved page {} -> {} must not exist at the old path and must exist at the new one".format(old, new))
+        title = re.search(r"<title>(.*?)</title>", (ROOT / new).read_text(encoding="utf-8"), re.S)
+        forward = legacy_page(new, title.group(1).strip() if title else "Dwemer Dynamics")
+        for dest in (out / output_file(old), out / old):
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_text(forward, encoding="utf-8", newline="")
     urls = "".join("  <url><loc>{}</loc></url>\n".format(html.escape(ORIGIN + clean_path(p)))
                    for p in sorted(pages - {NOT_FOUND}, key=clean_path))
     (out / "sitemap.xml").write_text(

@@ -4,10 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>CHIM | AI NPC Mod for Skyrim | Dwemer Dynamics</title>
-    <meta name="description" content="CHIM is an AI NPC mod for Skyrim Special Edition and Skyrim VR, with dynamic dialogue, world awareness, lore-aware roleplay, narration and in-game actions.">
+    <title>CHIM | AI Roleplay Mod for Skyrim | Dwemer Dynamics</title>
+    <meta name="description" content="CHIM is an AI roleplay mod for Skyrim. NPCs talk by voice or text, remember you, act on what you say and live their own lives. The CHIM 4.0.0 beta is out now.">
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
-    <script src="../js/javascript.js?v=20261007-local-llm"></script>
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/cards.css">
     <link rel="stylesheet" href="../css/guide.css">
@@ -18,10 +17,11 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "CHIM",
-        "description": "CHIM is an AI NPC mod for Skyrim Special Edition and Skyrim VR, with dynamic dialogue, world awareness, lore-aware roleplay, narration and in-game actions.",
+        "description": "CHIM is an AI roleplay mod for Skyrim. NPCs talk by voice or text, remember you, act on what you say and live their own lives.",
         "url": "https://dwemerdynamics.com/chim/",
         "applicationCategory": "GameApplication",
         "operatingSystem": "Windows",
+        "softwareVersion": "4.0.0 Beta",
         "offers": {
             "@type": "Offer",
             "price": "0",
@@ -32,13 +32,13 @@
             "name": "Dwemer Dynamics",
             "url": "https://dwemerdynamics.com/"
         },
-        "applicationSubCategory": "Game mod for Skyrim Special Edition, Skyrim VR",
-        "downloadUrl": "https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files"
+        "applicationSubCategory": "Game mod for Skyrim Special Edition",
+        "downloadUrl": "https://github.com/Dwemer-Dynamics/CHIM/releases"
     }
     </script>
 </head>
 <body class="guide-outline chim-theme">
-    <script src="../js/guide-outline.js?v=20261109-nav-icons"></script>
+    <script src="../js/guide-outline.js?v=20261224-chim-legacy"></script>
     <div class="lo-progress" aria-hidden="true"></div>
     <a class="lo-skip" href="#lo-main">Skip to article</a>
 
@@ -65,53 +65,28 @@
                     </div>
                     <ol class="lo-outline" id="lo-outline" aria-label="On this page">
                         <li><a href="#StartHere">Choose a starting point</a></li>
-                        <li><a href="#GuidePages">Browse the guide</a></li>
-                        <li><a href="#WhatCHIMIsFor">What CHIM does</a></li>
-                        <li><a href="#AllNpcs">All NPCs</a></li>
-                        <li><a href="#BackgroundLife">Background Life</a></li>
-                        <li><a href="#RelationshipsAndGrowth">Relationships And Growth</a></li>
-                        <li><a href="#AiControl">Total AI Control</a></li>
-                        <li><a href="#LocalModels">Local Language Models</a></li>
-                        <li><a href="#DirectorMode">Director Mode And Actions</a></li>
-                        <li><a href="#OghmaAndNarrator">Oghma, Narrator, And Extra Systems</a></li>
-                        <li><a href="#ConversationAndSaves">Direct Scenes And Keep Your History</a></li>
+                        <li><a href="#NewSave">Requires a new save</a></li>
+                        <li><a href="#WhatCHIMIs">What CHIM is</a></li>
+                        <li><a href="#FeatureTour">Features at a glance</a></li>
+                        <li><a href="#Links">Download and links</a></li>
+                        <li><a href="#Legacy">CHIM (Legacy)</a></li>
                     </ol>
                 </li>
                 <li><a class="lo-item" href="./installation.html">Installation</a></li>
-                <li><a class="lo-item" href="./configuration.html">Configuration</a></li>
+                <li><a class="lo-item" href="./features.html">Features</a></li>
             </ul>
-            <p class="lo-group" id="lo-g-play">Play</p>
-            <ul aria-labelledby="lo-g-play">
-                <li><a class="lo-item" href="./roleplay-settings.html">Roleplay Settings</a></li>
-                <li><a class="lo-item" href="./background-life.html">Background Life</a></li>
-                <li><a class="lo-item" href="./ingame-settings.html">Skyrim Settings</a></li>
-                <li><a class="lo-item" href="./plugins.html">Plugins</a></li>
-            </ul>
-            <p class="lo-group" id="lo-g-ai">AI services</p>
-            <ul aria-labelledby="lo-g-ai">
-                <li><a class="lo-item" href="./llm.html">Large Language Models</a></li>
-                <li><a class="lo-item" href="./local-llm-guide.html">Local LLMs</a></li>
-                <li><a class="lo-item" href="./tts.html">Text-to-Speech</a></li>
-                <li><a class="lo-item" href="./stt.html">Speech-to-Text</a></li>
-                <li><a class="lo-item" href="./itt.html">Image-to-Text</a></li>
-            </ul>
-            <p class="lo-group" id="lo-g-help">Help</p>
-            <ul aria-labelledby="lo-g-help">
-                <li><a class="lo-item" href="./plugin-guide.html">Plugin Guide</a></li>
-                <li><a class="lo-item" href="./modders-guide.html">Modders Guide</a></li>
-                <li><a class="lo-item" href="./faq.html">FAQ</a></li>
-                <li><a class="lo-item" href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
-                <li><a class="lo-item" href="./linux-setup-guide.html">Linux Setup Guide</a></li>
-                <li><a class="lo-item" href="./log-files-and-debugging.html">Log Files</a></li>
+            <p class="lo-group" id="lo-g-legacy">CHIM (Legacy)</p>
+            <ul aria-labelledby="lo-g-legacy">
+                <li><a class="lo-item" href="./legacy/index.html">Legacy Guide</a></li>
             </ul>
             <ul class="lo-ext" aria-label="Links">
-                <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">Download</a></li>
-                <li><a href="https://www.youtube.com/watch?v=Sf0m0FIUZuw" target="_blank" rel="noopener noreferrer">Video Guide</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">Download</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta Notes</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin Author Docs</a></li>
                 <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a></li>
                 <li><a href="https://www.youtube.com/@DwemerDynamics" target="_blank" rel="noopener noreferrer">YouTube</a></li>
                 <li><a href="https://www.patreon.com/DwemerDynamics" target="_blank" rel="noopener noreferrer">Patreon</a></li>
-                <li><a href="https://github.com/Dwemer-Dynamics/HerikaServer" target="_blank" rel="noopener noreferrer">Server Code</a></li>
-                <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">Mod Code</a></li>
+                <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">Code</a></li>
             </ul>
         </nav>
 
@@ -119,169 +94,108 @@
             <article class="lo-article lo-overview" id="Overview">
                 <header class="lo-intro">
                     <h1>CHIM</h1>
-                    <p class="ov-tagline">Meaningful AI Gameplay</p>
-                    <p class="lo-standfirst">CHIM turns Skyrim NPC interaction into a broader AI gameplay layer with dynamic dialogue, world awareness, lore-aware roleplay, narration, and in-game actions.</p>
+                    <p class="ov-tagline">AI Framework for Skyrim</p>
+                    <p class="lo-standfirst">CHIM is an AI roleplay mod for Skyrim. NPCs talk with you by voice or text, remember what happened and act on what you say. They keep living their lives when you are not watching.</p>
                 </header>
 
                 <nav class="ov-routes" id="StartHere" aria-label="Choose a starting point">
-                    <a href="./installation.html"><span>New to CHIM</span><strong>Install and start&nbsp;&rarr;</strong><small>DwemerDistro, the Web Quickstart and the Skyrim mod</small></a>
-                    <a href="./configuration.html"><span>Make it yours</span><strong>Configure CHIM&nbsp;&rarr;</strong><small>Profiles, API keys, actions and playthrough saves</small></a>
-                    <a href="./roleplay-settings.html"><span>Ready to play</span><strong>Roleplay in Skyrim&nbsp;&rarr;</strong><small>NPCs, memories, diaries, quests and Director Scenes</small></a>
-                    <a href="./faq.html"><span>Need a hand?</span><strong>Find help&nbsp;&rarr;</strong><small>Common problems, log files and fixes</small></a>
+                    <a href="./installation.html"><span>New to CHIM</span><strong>Install the beta&nbsp;&rarr;</strong><small>Requirements, DwemerDistro and the game mod</small></a>
+                    <a href="./features.html"><span>See what's new</span><strong>Explore features&nbsp;&rarr;</strong><small>Menus, chat, diaries, Background Life and more</small></a>
+                    <a href="./features.html#PluginsAuthors"><span>Make plugins</span><strong>For plugin authors&nbsp;&rarr;</strong><small>What plugins can add and where the docs are</small></a>
+                    <a href="./legacy/index.html"><span>Still on the old mod?</span><strong>CHIM (Legacy) guide&nbsp;&rarr;</strong><small>The full guide for CHIM (Legacy) and AIAgent</small></a>
                 </nav>
 
-                <section class="lo-section" id="GuidePages">
-                    <h2>Browse the guide</h2>
-                    <p>Every chapter, grouped as in the side navigation, with a few sections worth knowing about.</p>
-                    <div class="ov-directory">
-                        <section aria-labelledby="dir-start">
-                            <h3 id="dir-start">Get started</h3>
-                            <ul>
-                                <li><a href="./installation.html">Installation</a>
-                                    <ul class="ov-sections" aria-label="Installation sections">
-                                        <li><a href="./installation.html#InstallDistro">Install DwemerDistro</a></li>
-                                        <li><a href="./installation.html#ProfileSetup">Web Quickstart</a></li>
-                                        <li><a href="./installation.html#RequiredMods">Skyrim mod setup</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="./configuration.html">Configuration</a>
-                                    <ul class="ov-sections" aria-label="Configuration sections">
-                                        <li><a href="./configuration.html#Profiles">Profiles</a></li>
-                                        <li><a href="./configuration.html#ActionEditor">Action Editor</a></li>
-                                        <li><a href="./configuration.html#PlaythroughSaves">Playthrough Saves</a></li>
-                                    </ul>
-                                </li>
-                            </ul>
-                        </section>
-                        <section aria-labelledby="dir-play">
-                            <h3 id="dir-play">Play</h3>
-                            <ul>
-                                <li><a href="./roleplay-settings.html">Roleplay Settings</a>
-                                    <ul class="ov-sections" aria-label="Roleplay Settings sections">
-                                        <li><a href="./roleplay-settings.html#ChimNpcsMenu">CHIM NPCs menu</a></li>
-                                        <li><a href="./roleplay-settings.html#VanillaQuestDialogue">Traditional Quests</a></li>
-                                        <li><a href="./roleplay-settings.html#Memories">Memories</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="./background-life.html">Background Life</a>
-                                    <ul class="ov-sections" aria-label="Background Life sections">
-                                        <li><a href="./background-life.html#GettingStarted">Getting started</a></li>
-                                        <li><a href="./background-life.html#Rumors">Rumors</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="./ingame-settings.html">Skyrim Settings</a>
-                                    <ul class="ov-sections" aria-label="Skyrim Settings sections">
-                                        <li><a href="./ingame-settings.html#ChimInteract">CHIM Interact</a></li>
-                                        <li><a href="./ingame-settings.html#PrismaUi">Prisma UI</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="./plugins.html">Plugins</a></li>
-                            </ul>
-                        </section>
-                        <section aria-labelledby="dir-ai">
-                            <h3 id="dir-ai">AI services</h3>
-                            <ul>
-                                <li><a href="./llm.html">Large Language Models</a></li>
-                                <li><a href="./local-llm-guide.html">Local LLMs</a></li>
-                                <li><a href="./tts.html">Text-to-Speech</a>
-                                    <ul class="ov-sections" aria-label="Text-to-Speech sections">
-                                        <li><a href="./tts.html#VoiceTools">Voice Tools</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="./stt.html">Speech-to-Text</a></li>
-                                <li><a href="./itt.html">Image-to-Text</a>
-                                    <ul class="ov-sections" aria-label="Image-to-Text sections">
-                                        <li><a href="./itt.html#HowSoulgazeWorks">How Soulgaze works</a></li>
-                                    </ul>
-                                </li>
-                            </ul>
-                        </section>
-                        <section aria-labelledby="dir-help">
-                            <h3 id="dir-help">Help</h3>
-                            <ul>
-                                <li><a href="./faq.html">FAQ</a></li>
-                                <li><a href="./log-files-and-debugging.html">Log Files</a>
-                                    <ul class="ov-sections" aria-label="Log Files sections">
-                                        <li><a href="./log-files-and-debugging.html#GenerateLogs">Generate logs in game</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="./remote-hosting-guide.html">Remote Hosting Guide</a></li>
-                                <li><a href="./linux-setup-guide.html">Linux Setup Guide</a></li>
-                                <li><a href="./plugin-guide.html">Plugin Guide</a></li>
-                                <li><a href="./modders-guide.html">Modders Guide</a></li>
-                            </ul>
-                        </section>
-                    </div>
+                <section class="lo-section" id="NewSave">
+                    <h2>Requires a new save</h2>
+                    <p>This is the <b>CHIM 4.0.0 Beta Release</b>. CHIM is a new mod, not an update of CHIM (Legacy).</p>
+                    <ul>
+                        <li>Disable or remove CHIM (Legacy) / AIAgent first.</li>
+                        <li>Saves from CHIM (Legacy) or earlier CHIM betas are not supported.</li>
+                        <li>Start a new game with a new, empty CHIM database.</li>
+                    </ul>
+                    <p>It is a beta: expect bugs, and back up your saves and database. Skyrim VR loads but is untested.</p>
+                    <p class="ov-more"><a href="./installation.html#NewSave">Full new-save checklist &rarr;</a></p>
                 </section>
 
-                <section class="lo-section" id="WhatCHIMIsFor">
-                    <h2>What CHIM does</h2>
-                    <p>CHIM is a large AI framework for Skyrim built around meaningful gameplay with NPCs rather than isolated chatbot conversations.</p>
+                <section class="lo-section" id="WhatCHIMIs">
+                    <h2>What CHIM is</h2>
+                    <p>CHIM has two parts: a Skyrim mod and the CHIM server, which DwemerDistro runs for you. You need Skyrim Special Edition or Anniversary Edition 1.6.1170 and an AI service such as OpenRouter.</p>
                     <ul>
-                        <li>Talk to vanilla NPCs, modded NPCs, followers, and even stranger edge cases like creatures or horses.</li>
-                        <li>Use voice or chat-box input while CHIM tracks live world context around the conversation.</li>
-                        <li>Customize personalities, voices, and behavior per NPC or per profile.</li>
-                        <li>Integrate your own mods into the framework with custom biographies, Oghma data, and roleplay rules.</li>
-                        <li>Start and advance supported vanilla quests through natural dialogue instead of navigating quest menus.</li>
+                        <li><b>NPCs talk.</b> Type in the chat, or use push-to-talk or open mic. Talk to one NPC or a group.</li>
+                        <li><b>They remember you.</b> NPCs keep memories and diaries, and their feelings about you change over time.</li>
+                        <li><b>NPCs act, not just talk.</b> They can follow you, wait, trade and more, from the conversation.</li>
+                        <li><b>The world keeps living.</b> With Background Life, NPCs think, write diaries and letters, and go about their day.</li>
+                        <li><b>Make your own characters.</b> Create new NPCs in game, or turn an item into an NPC.</li>
+                        <li><b>Your AI, your rules.</b> Tune everything in game or on the server pages, and add plugins.</li>
                     </ul>
+                </section>
 
-                    <section class="ov-feature" id="AllNpcs">
-                        <h3>All NPCs</h3>
-                        <p>AI control is not limited to one hand-picked companion. NPCs around the player can be brought into the system automatically, with biographies and profile data keeping their roleplay grounded.</p>
-                        <p>Generic NPCs also benefit from naming support like Real Names Extended and Tamrielic Names, so CHIM can treat them as characters rather than disposable background actors.</p>
+                <section class="lo-section" id="FeatureTour">
+                    <h2>Features at a glance</h2>
+                    <p>Each feature has more detail on the <a href="./features.html">Features</a> page.</p>
+
+                    <section class="ov-feature" id="InGameMenus">
+                        <h3>In-Game Menus And NPC Wheel</h3>
+                        <p>The CHIM menu opens every tool inside Skyrim. Look at an NPC and tap the menu key for the NPC wheel: Talk, Interact, Write Diary, Background Life and Profile. Magelight UI or PrismaUI draws every window.</p>
+                        <p class="ov-more"><a href="./features.html#InGame">In-game windows &rarr;</a></p>
                     </section>
 
-                    <section class="ov-feature" id="BackgroundLife">
-                        <h3>Background Life</h3>
-                        <p>NPCs keep doing things when you are not talking to them. They can form inner thoughts, send letters, spread rumors, and move between major locations based on what is happening in the world. They can also work, rest, trade, spend time with other characters, and use what they carry; when they are close by, that behavior can play out in front of you instead of only appearing in the log.</p>
-                        <p>Use the web or in-game Background Life dashboard to choose who is tracked, view the map and history, send letters, trigger new actions, and manage rumors without leaving your playthrough.</p>
-                        <p class="ov-more"><a href="./background-life.html">Get started with Background Life &rarr;</a></p>
+                    <section class="ov-feature" id="MakeCharacters">
+                        <h3>Create Character And Item NPC</h3>
+                        <p>Describe a character and CHIM builds them, ready to spawn. Or turn a sword, a skull or any item into an NPC you can talk to.</p>
+                        <p class="ov-more"><a href="./features.html#Characters">Make characters &rarr;</a></p>
                     </section>
 
-                    <section class="ov-feature" id="RelationshipsAndGrowth">
-                        <h3>Relationships And Growth</h3>
-                        <p>NPCs can build and lose trust, change their view of people and groups, and evolve over time through memories, diaries, relationship tracking, and ongoing interaction. NPC diaries can also become readable books in the game when that profile option is enabled.</p>
-                        <p class="ov-more"><a href="./roleplay-settings.html#Diaries">Diary options &rarr;</a></p>
+                    <section class="ov-feature" id="Talk">
+                        <h3>Chat And Voice</h3>
+                        <p>Type or speak to one NPC or a group. NPCs answer aloud, or as timed text with lip sync if you skip voices. Narrators add a private voice to your story.</p>
+                        <p class="ov-more"><a href="./features.html#ChatAndVoice">Chat and voice &rarr;</a></p>
                     </section>
 
-                    <section class="ov-feature" id="AiControl">
-                        <h3>Total AI Control</h3>
-                        <p>Pick different service providers, tune settings deeply, and assign different rules or model behavior to different NPC groups or profiles, from grounded roleplay to faster combat-friendly setups to stranger experimental behavior. Most of it can be adjusted without leaving the game, through the in-game Settings hub.</p>
-                        <p>Action permissions are configurable per action. You can allow an action to run automatically, require an in-game Prisma confirmation, or disable it entirely.</p>
-                        <p class="ov-more"><a href="./ingame-settings.html">What the Skyrim Settings hub covers &rarr;</a></p>
+                    <section class="ov-feature" id="Memory">
+                        <h3>Sentiments And Diaries</h3>
+                        <p>NPCs build feelings about you, such as trust, respect or fear, from what you do together. They write diaries you can read, or hear read aloud, in game.</p>
+                        <p class="ov-more"><a href="./features.html#Sentiments">Sentiments &rarr;</a> &middot; <a href="./features.html#Diaries">Diaries &rarr;</a></p>
                     </section>
 
-                    <section class="ov-feature" id="LocalModels">
-                        <h3>Local Language Models</h3>
-                        <p>Use the launcher's <b>LLM Studio</b> component to run a language model inside DwemerDistro, or connect CHIM to a model app on another computer.</p>
-                        <p class="ov-more"><a href="./local-llm-guide.html">Connect and test a local model &rarr;</a></p>
+                    <section class="ov-feature" id="LivingWorld">
+                        <h3>Background Life And Oghma Knowledge</h3>
+                        <p>Chosen NPCs live their own day while you are away: they think, write letters and travel. Oghma gives each NPC the lore their background allows, and it grows with your quests and rumors.</p>
+                        <p class="ov-more"><a href="./features.html#BackgroundLife">Background Life &rarr;</a> &middot; <a href="./features.html#Oghma">Oghma &rarr;</a></p>
                     </section>
 
-                    <section class="ov-feature" id="DirectorMode">
-                        <h3>Director Mode And Actions</h3>
-                        <p>Through actions and Director Mode, NPCs can carry out requests, react to situations, and create unscripted moments: social scenes, follower behavior changes, movement requests, or broader player-directed chaos using nearby NPCs.</p>
-                        <p>NPCs can also reason from richer game state, including modded equipment slots, inventory keywords, recently collected items, and objects held in a VR player's hands.</p>
-                        <p>Act on the world yourself with the CHIM Interact power: aim at a person or object, add an item or magic if you want, and describe what you do.</p>
-                        <p class="ov-more"><a href="./ingame-settings.html#ChimInteract">How CHIM Interact works &rarr;</a></p>
+                    <section class="ov-feature" id="MakeItYours">
+                        <h3>Plugins, Themes And Settings</h3>
+                        <p>Add plugins and switch them in game. Pick a window theme to match your UI mod. Change settings in the MCM or in CHIM Settings, and get automatic portraits with Phantasm.</p>
+                        <p class="ov-more"><a href="./features.html#Plugins">Plugins &rarr;</a> &middot; <a href="./features.html#Themes">Themes &rarr;</a> &middot; <a href="./features.html#Settings">Settings &rarr;</a> &middot; <a href="./features.html#Portraits">Portraits &rarr;</a></p>
                     </section>
 
-                    <section class="ov-feature" id="OghmaAndNarrator">
-                        <h3>Oghma, Narrator, And Extra Systems</h3>
-                        <p>Oghma Infinium gives NPCs lore knowledge that fits their background instead of making everyone equally omniscient. The Narrator adds a separate AI presence that can recap, guide, and comment on your adventure.</p>
-                        <p>CHIM also supports speech, voice generation, persistent Soulgaze scene descriptions, Prisma UI, server plugins, custom Skyrim mod integrations, and tiny-model helpers like Minime-T5.</p>
-                        <p class="ov-more"><a href="./roleplay-settings.html#OghmaInfinium">Oghma Infinium settings &rarr;</a></p>
+                    <section class="ov-feature" id="ServerUi">
+                        <h3>Server Pages And Two-Machine Setups</h3>
+                        <p>Quickstart connects your AI in a few clicks. The server pages hold your playthrough, NPCs and every setting. They work from any browser, so the game and server can be on different machines.</p>
+                        <p class="ov-more"><a href="./features.html#ServerPages">Server pages &rarr;</a> &middot; <a href="./features.html#MultiMachine">Two machines &rarr;</a></p>
                     </section>
+                </section>
 
-                    <section class="ov-feature" id="ConversationAndSaves">
-                        <h3>Direct Scenes And Keep Your History</h3>
-                        <p>Guide a scene or keep separate AI histories for different games.</p>
-                        <ul>
-                            <li><a href="./roleplay-settings.html#DirectorScenes">Director Scenes</a> lets you describe a scene for nearby NPCs to perform.</li>
-                            <li><a href="./roleplay-settings.html#SmartWait">Smart Wait</a> lets you describe what happens while you wait, then the Narrator tells the scene.</li>
-                            <li><a href="./configuration.html#PlaythroughSaves">Playthrough Saves</a> keeps AI history organized by character.</li>
-                            <li><a href="./tts.html#VoiceTools">Voice Tools</a> lets you preview effects and adjust pronunciation.</li>
-                        </ul>
-                    </section>
+                <section class="lo-section" id="Links">
+                    <h2>Download and links</h2>
+                    <ul>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/releases" target="_blank" rel="noopener noreferrer">CHIM releases on GitHub</a>: the CHIM 4.0.0 Beta Release is a pre-release.</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/BETA.md" target="_blank" rel="noopener noreferrer">Beta notes</a>: settings file, updates, known issues and uninstall.</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM" target="_blank" rel="noopener noreferrer">CHIM on GitHub</a>: source code for the mod and server (GPL-3.0).</li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM/blob/v4.0.0-beta.1/client/docs/plugins/README.md" target="_blank" rel="noopener noreferrer">Plugin author docs</a>: build your own CHIM plugin.</li>
+                        <li><a href="https://discord.gg/NDn9qud2ug" target="_blank" rel="noopener noreferrer">Discord</a>: help and news.</li>
+                    </ul>
+                </section>
+
+                <section class="lo-section" id="Legacy">
+                    <h2>CHIM (Legacy)</h2>
+                    <p>CHIM (Legacy) is the earlier mod, also known as AIAgent. Its full guide is still here, with its own navigation.</p>
+                    <ul>
+                        <li><a href="./legacy/index.html">CHIM (Legacy) guide</a></li>
+                        <li><a href="https://www.nexusmods.com/skyrimspecialedition/mods/126330?tab=files" target="_blank" rel="noopener noreferrer">CHIM (Legacy) on Nexus Mods</a></li>
+                        <li><a href="https://github.com/Dwemer-Dynamics/CHIM-Legacy" target="_blank" rel="noopener noreferrer">CHIM (Legacy) mod code</a></li>
+                    </ul>
                 </section>
             </article>
             <nav class="lo-pager" aria-label="Guide pages">
@@ -292,5 +206,3 @@
     </div>
 </body>
 </html>
-
-
