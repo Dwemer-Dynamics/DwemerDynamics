@@ -150,7 +150,7 @@ const leftSidebarConfigs = {
             { href: "https://www.youtube.com/@DwemerDynamics", title: "YouTube", label: "YouTube", icon: "../img/youtube.png" },
             { href: "https://www.patreon.com/DwemerDynamics", title: "Patreon", label: "Patreon", icon: "../img/patreon.png" },
             { href: "https://github.com/Dwemer-Dynamics/HerikaServer", title: "Server Code", label: "Server Code", emoji: "\uD83D\uDCBB" },
-            { href: "https://github.com/Dwemer-Dynamics/CHIM", title: "Mod Code", label: "Mod Code", emoji: "\uD83D\uDCBB" }
+            { href: "https://github.com/Dwemer-Dynamics/CHIM-Legacy", title: "Mod Code", label: "Mod Code", emoji: "\uD83D\uDCBB" }
         ]
     },
     stobe: {
